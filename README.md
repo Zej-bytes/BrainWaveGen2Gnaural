@@ -1,10 +1,11 @@
 # bwg2gnaural
 
 A CLI tool and native Windows GUI application written in **Ada 2022 / SPARK 2014** for converting **BrainWave Generator** (`.bwg`) preset files into **Gnaural** (`.gnaural` XML) schedules or **16-bit 44.1 kHz stereo PCM WAV** (`.wav`) audio files.
+Create with AI assistance (Gemini 4 Neon).
 
 ## What Was Done
 
-This converter was developed independently to support interoperability with .bwg preset formats, and its generated schedules were cross-checked for compatibility with Gnaural (1.0.20110606):
+This converter was developed to support interoperability with .bwg preset formats, and its generated schedules were cross-checked for compatibility with Gnaural (1.0.20110606):
 
 - **BWG Binary Parser (`src/bwg_parser.ads`, `src/bwg_parser.adb`)**: Parses both v2 and v3 `.bwg` files, skips deleted tombstone records, scans multi-preset banks, and recovers from CRLF-stripped `.bwg` files (0x87-byte headers and text-corrupted descriptions).
 - **Exact Curve Evaluation (`src/bwg_types.ads`, `src/bwg_curve_math.adb`)**: Reproduces `Bwgen.exe` curve interpolation using the extracted 21×21 `Shape_Table`, supporting non-linear segment shapes, split left/right carrier pitches, and amplitude modulation curves.
