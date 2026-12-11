@@ -1,0 +1,27 @@
+project Run_Tests is
+
+   for Source_Dirs use ("../src/core", "../src/app", ".");
+   for Object_Dir  use "../obj/tests";
+   for Exec_Dir    use "../bin";
+   for Main        use ("test_bwg2gnaural.adb");
+
+   package Builder is
+      for Executable ("test_bwg2gnaural.adb") use "test_bwg2gnaural";
+   end Builder;
+
+   package Compiler is
+      for Default_Switches ("Ada") use
+        ("-gnat2022",
+         "-O2",
+         "-gnata",
+         "-gnatwa",
+         "-gnatw.X",
+         "-gnatwC",
+         "-fstack-check");
+   end Compiler;
+
+   package Binder is
+      for Default_Switches ("Ada") use ("-Es");
+   end Binder;
+
+end Run_Tests;

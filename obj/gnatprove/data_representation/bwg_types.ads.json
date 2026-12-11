@@ -110,7 +110,7 @@
 ,
 {
   "name": "Bwg_Types.Stage_Count",
-  "location": "bwg_types.ads:41:12",
+  "location": "bwg_types.ads:45:12",
   "Object_Size": 32,
   "Value_Size": 5,
   "Alignment": 4
@@ -118,7 +118,7 @@
 ,
 {
   "name": "Bwg_Types.Stage_Index",
-  "location": "bwg_types.ads:42:12",
+  "location": "bwg_types.ads:46:12",
   "Object_Size": 32,
   "Value_Size": 5,
   "Alignment": 4
@@ -126,7 +126,7 @@
 ,
 {
   "name": "Bwg_Types.Voice_Count",
-  "location": "bwg_types.ads:43:12",
+  "location": "bwg_types.ads:47:12",
   "Object_Size": 32,
   "Value_Size": 4,
   "Alignment": 4
@@ -134,7 +134,7 @@
 ,
 {
   "name": "Bwg_Types.Voice_Index",
-  "location": "bwg_types.ads:44:12",
+  "location": "bwg_types.ads:48:12",
   "Object_Size": 32,
   "Value_Size": 4,
   "Alignment": 4
@@ -142,7 +142,7 @@
 ,
 {
   "name": "Bwg_Types.Curve_Point_Count",
-  "location": "bwg_types.ads:46:12",
+  "location": "bwg_types.ads:50:12",
   "Object_Size": 32,
   "Value_Size": 7,
   "Alignment": 4
@@ -150,7 +150,7 @@
 ,
 {
   "name": "Bwg_Types.Curve_Point_Index",
-  "location": "bwg_types.ads:47:12",
+  "location": "bwg_types.ads:51:12",
   "Object_Size": 32,
   "Value_Size": 7,
   "Alignment": 4
@@ -158,7 +158,7 @@
 ,
 {
   "name": "Bwg_Types.Curve_X",
-  "location": "bwg_types.ads:48:12",
+  "location": "bwg_types.ads:52:12",
   "Object_Size": 32,
   "Value_Size": 14,
   "Alignment": 4
@@ -166,7 +166,7 @@
 ,
 {
   "name": "Bwg_Types.Curve_Shape",
-  "location": "bwg_types.ads:49:12",
+  "location": "bwg_types.ads:53:12",
   "Object_Size": 32,
   "Value_Size": 5,
   "Alignment": 4
@@ -174,7 +174,7 @@
 ,
 {
   "name": "Bwg_Types.Bwg_Point",
-  "location": "bwg_types.ads:51:9",
+  "location": "bwg_types.ads:55:9",
   "Size": 96,
   "Alignment": 4,
   "record": [
@@ -201,7 +201,7 @@
 ,
 {
   "name": "Bwg_Types.Bwg_Point_Array",
-  "location": "bwg_types.ads:57:9",
+  "location": "bwg_types.ads:61:9",
   "Size": 9600,
   "Alignment": 4,
   "Component_Size": 96
@@ -209,7 +209,7 @@
 ,
 {
   "name": "Bwg_Types.Bwg_Curve",
-  "location": "bwg_types.ads:59:9",
+  "location": "bwg_types.ads:63:9",
   "Size": 9664,
   "Alignment": 4,
   "record": [
@@ -236,7 +236,7 @@
 ,
 {
   "name": "Bwg_Types.Bwg_Voice_Curves",
-  "location": "bwg_types.ads:66:9",
+  "location": "bwg_types.ads:70:9",
   "Size": 86976,
   "Alignment": 4,
   "record": [
@@ -299,7 +299,7 @@
 ,
 {
   "name": "Bwg_Types.Bwg_Voice_Array",
-  "location": "bwg_types.ads:78:9",
+  "location": "bwg_types.ads:82:9",
   "Size": 869760,
   "Alignment": 4,
   "Component_Size": 86976
@@ -307,7 +307,7 @@
 ,
 {
   "name": "Bwg_Types.Bwg_Stage",
-  "location": "bwg_types.ads:80:9",
+  "location": "bwg_types.ads:84:9",
   "Size": 966496,
   "Alignment": 4,
   "record": [
@@ -400,7 +400,7 @@
 ,
 {
   "name": "Bwg_Types.Bwg_Stage_Array",
-  "location": "bwg_types.ads:97:9",
+  "location": "bwg_types.ads:101:9",
   "Size": 24162400,
   "Alignment": 4,
   "Component_Size": 966496
@@ -408,21 +408,21 @@
 ,
 {
   "name": "Bwg_Types.Bg_Id_None",
-  "location": "bwg_types.ads:99:4",
+  "location": "bwg_types.ads:103:4",
   "Size": 32,
   "Alignment": 4
 }
 ,
 {
   "name": "Bwg_Types.Bg_Id_Wav",
-  "location": "bwg_types.ads:100:4",
+  "location": "bwg_types.ads:104:4",
   "Size": 32,
   "Alignment": 4
 }
 ,
 {
   "name": "Bwg_Types.Bwg_Preset",
-  "location": "bwg_types.ads:102:9",
+  "location": "bwg_types.ads:106:9",
   "Size": 24199456,
   "Alignment": 4,
   "record": [
@@ -473,7 +473,7 @@
 ,
 {
   "name": "Bwg_Types.Bwg_Version",
-  "location": "bwg_types.ads:113:9",
+  "location": "bwg_types.ads:117:9",
   "Object_Size": 8,
   "Value_Size": 1,
   "Alignment": 1
@@ -481,7 +481,7 @@
 ,
 {
   "name": "Bwg_Types.Bwg_Header",
-  "location": "bwg_types.ads:115:9",
+  "location": "bwg_types.ads:119:9",
   "Object_Size": 128,
   "Value_Size": 104,
   "Alignment": 4,
@@ -515,7 +515,7 @@
 ,
 {
   "name": "Bwg_Types.Preset_Catalog_Item",
-  "location": "bwg_types.ads:122:9",
+  "location": "bwg_types.ads:126:9",
   "Size": 2144,
   "Alignment": 4,
   "record": [
@@ -542,7 +542,7 @@
 ,
 {
   "name": "Bwg_Types.Catalog_Count",
-  "location": "bwg_types.ads:128:12",
+  "location": "bwg_types.ads:132:12",
   "Object_Size": 32,
   "Value_Size": 9,
   "Alignment": 4
@@ -550,7 +550,7 @@
 ,
 {
   "name": "Bwg_Types.Catalog_Index",
-  "location": "bwg_types.ads:129:12",
+  "location": "bwg_types.ads:133:12",
   "Object_Size": 32,
   "Value_Size": 9,
   "Alignment": 4
@@ -558,7 +558,7 @@
 ,
 {
   "name": "Bwg_Types.Catalog_Array",
-  "location": "bwg_types.ads:130:9",
+  "location": "bwg_types.ads:134:9",
   "Size": 548864,
   "Alignment": 4,
   "Component_Size": 2144
@@ -566,8 +566,8 @@
 ,
 {
   "name": "Bwg_Types.Preset_Catalog",
-  "location": "bwg_types.ads:132:9",
-  "Size": 548896,
+  "location": "bwg_types.ads:136:9",
+  "Size": 548928,
   "Alignment": 4,
   "record": [
     {
@@ -577,8 +577,14 @@
       "Size": 32
     },
     {
-      "name": "Items",
+      "name": "Truncated",
       "Position": 4,
+      "First_Bit": 0,
+      "Size": 8
+    },
+    {
+      "name": "Items",
+      "Position": 8,
       "First_Bit": 0,
       "Size": 548864
     }
@@ -587,7 +593,7 @@
 ,
 {
   "name": "Bwg_Types.Shape_Step",
-  "location": "bwg_types.ads:138:12",
+  "location": "bwg_types.ads:143:12",
   "Object_Size": 32,
   "Value_Size": 5,
   "Alignment": 4
@@ -595,7 +601,7 @@
 ,
 {
   "name": "Bwg_Types.Shape_Percent",
-  "location": "bwg_types.ads:139:12",
+  "location": "bwg_types.ads:144:12",
   "Object_Size": 32,
   "Value_Size": 7,
   "Alignment": 4
@@ -603,7 +609,7 @@
 ,
 {
   "name": "Bwg_Types.Shape_Table_Type",
-  "location": "bwg_types.ads:140:9",
+  "location": "bwg_types.ads:145:9",
   "Size": 14112,
   "Alignment": 4,
   "Component_Size": 32
@@ -611,14 +617,14 @@
 ,
 {
   "name": "Bwg_Types.Shape_Table",
-  "location": "bwg_types.ads:142:4",
+  "location": "bwg_types.ads:147:4",
   "Size": 14112,
   "Alignment": 4
 }
 ,
 {
   "name": "Bwg_Types.Gnaural_Voice_Count",
-  "location": "bwg_types.ads:169:12",
+  "location": "bwg_types.ads:174:12",
   "Object_Size": 32,
   "Value_Size": 4,
   "Alignment": 4
@@ -626,7 +632,7 @@
 ,
 {
   "name": "Bwg_Types.Gnaural_Voice_Index",
-  "location": "bwg_types.ads:170:12",
+  "location": "bwg_types.ads:175:12",
   "Object_Size": 32,
   "Value_Size": 4,
   "Alignment": 4
@@ -634,7 +640,7 @@
 ,
 {
   "name": "Bwg_Types.Gnaural_Entry_Count",
-  "location": "bwg_types.ads:171:12",
+  "location": "bwg_types.ads:176:12",
   "Object_Size": 32,
   "Value_Size": 12,
   "Alignment": 4
@@ -642,7 +648,7 @@
 ,
 {
   "name": "Bwg_Types.Gnaural_Entry_Index",
-  "location": "bwg_types.ads:172:12",
+  "location": "bwg_types.ads:177:12",
   "Object_Size": 32,
   "Value_Size": 12,
   "Alignment": 4
@@ -650,7 +656,7 @@
 ,
 {
   "name": "Bwg_Types.Volume_Bps",
-  "location": "bwg_types.ads:174:12",
+  "location": "bwg_types.ads:179:12",
   "Object_Size": 32,
   "Value_Size": 14,
   "Alignment": 4
@@ -658,7 +664,7 @@
 ,
 {
   "name": "Bwg_Types.Freq_Mhz",
-  "location": "bwg_types.ads:175:12",
+  "location": "bwg_types.ads:180:12",
   "Object_Size": 64,
   "Value_Size": 26,
   "Alignment": 8
@@ -666,7 +672,7 @@
 ,
 {
   "name": "Bwg_Types.Base_Freq_Mhz_T",
-  "location": "bwg_types.ads:176:12",
+  "location": "bwg_types.ads:181:12",
   "Object_Size": 64,
   "Value_Size": 25,
   "Alignment": 8
@@ -674,7 +680,7 @@
 ,
 {
   "name": "Bwg_Types.Duration_Ms_T",
-  "location": "bwg_types.ads:177:12",
+  "location": "bwg_types.ads:182:12",
   "Object_Size": 64,
   "Value_Size": 37,
   "Alignment": 8
@@ -682,7 +688,7 @@
 ,
 {
   "name": "Bwg_Types.Gnaural_Voice_Kind",
-  "location": "bwg_types.ads:180:9",
+  "location": "bwg_types.ads:185:9",
   "Object_Size": 8,
   "Value_Size": 2,
   "Alignment": 1
@@ -690,7 +696,7 @@
 ,
 {
   "name": "Bwg_Types.Gnaural_Entry",
-  "location": "bwg_types.ads:191:9",
+  "location": "bwg_types.ads:197:9",
   "Size": 256,
   "Alignment": 8,
   "record": [
@@ -729,7 +735,7 @@
 ,
 {
   "name": "Bwg_Types.Gnaural_Entry_Array",
-  "location": "bwg_types.ads:199:9",
+  "location": "bwg_types.ads:205:9",
   "Size": 524288,
   "Alignment": 8,
   "Component_Size": 256
@@ -737,7 +743,7 @@
 ,
 {
   "name": "Bwg_Types.Gnaural_Voice",
-  "location": "bwg_types.ads:201:9",
+  "location": "bwg_types.ads:207:9",
   "Size": 526464,
   "Alignment": 8,
   "record": [
@@ -776,7 +782,7 @@
 ,
 {
   "name": "Bwg_Types.Gnaural_Voice_Array",
-  "location": "bwg_types.ads:209:9",
+  "location": "bwg_types.ads:215:9",
   "Size": 6317568,
   "Alignment": 8,
   "Component_Size": 526464
@@ -784,7 +790,7 @@
 ,
 {
   "name": "Bwg_Types.Gnaural_Schedule",
-  "location": "bwg_types.ads:211:9",
+  "location": "bwg_types.ads:217:9",
   "Size": 6352640,
   "Alignment": 8,
   "record": [
@@ -825,6 +831,12 @@
       "Size": 32
     },
     {
+      "name": "Breakpoints_Truncated",
+      "Position": 4380,
+      "First_Bit": 0,
+      "Size": 8
+    },
+    {
       "name": "Voices",
       "Position": 4384,
       "First_Bit": 0,
@@ -835,7 +847,7 @@
 ,
 {
   "name": "Bwg_Types.Parse_Status",
-  "location": "bwg_types.ads:221:9",
+  "location": "bwg_types.ads:228:9",
   "Object_Size": 8,
   "Value_Size": 3,
   "Alignment": 1
@@ -843,7 +855,7 @@
 ,
 {
   "name": "Bwg_Types.Convert_Status",
-  "location": "bwg_types.ads:231:9",
+  "location": "bwg_types.ads:238:9",
   "Object_Size": 8,
   "Value_Size": 3,
   "Alignment": 1

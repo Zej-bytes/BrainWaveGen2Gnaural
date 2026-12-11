@@ -358,22 +358,22 @@
   <proof prover="1"><result status="timeout"/></proof>
   <proof prover="2"><result status="valid" steps="1779215"/></proof>
   </goal>
-  <goal name="def&#39;vc.52">
-  <proof prover="0"><result status="highfailure"/></proof>
-  <proof prover="1"><result status="outofmemory" steps="10275"/></proof>
-  <proof prover="2"><result status="timeout"/></proof>
-  <transf name="introduce_premises" >
-   <goal name="def&#39;vc.52.0">
-   <proof prover="4"><result status="timeout"/></proof>
-   </goal>
-  </transf>
-  </goal>
   <goal name="def&#39;vc.57">
   <proof prover="0"><result status="timeout"/></proof>
   <proof prover="1"><result status="timeout"/></proof>
   <proof prover="2"><result status="timeout"/></proof>
   <transf name="introduce_premises" >
    <goal name="def&#39;vc.57.0">
+   <proof prover="4"><result status="timeout"/></proof>
+   </goal>
+  </transf>
+  </goal>
+  <goal name="def&#39;vc.52">
+  <proof prover="0"><result status="highfailure"/></proof>
+  <proof prover="1"><result status="outofmemory" steps="10275"/></proof>
+  <proof prover="2"><result status="timeout"/></proof>
+  <transf name="introduce_premises" >
+   <goal name="def&#39;vc.52.0">
    <proof prover="4"><result status="timeout"/></proof>
    </goal>
   </transf>

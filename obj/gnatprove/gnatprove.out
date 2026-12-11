@@ -2,39 +2,39 @@
 Summary of SPARK analysis
 =========================
 
--------------------------------------------------------------------------------------------------------------------------
-SPARK Analysis results        Total         Flow                                           Provers   Justified   Unproved
--------------------------------------------------------------------------------------------------------------------------
-Data Dependencies                 .            .                                                 .           .          .
-Flow Dependencies                 .            .                                                 .           .          .
-Initialization                  112          112                                                 .           .          .
-Non-Aliasing                     20           20                                                 .           .          .
-Run-time Checks                 781            .                781 (CVC5 64%, Z3 26%, altergo 9%)           .          .
-Assertions                      198            .    198 (CVC5 58%, Trivial 1%, Z3 36%, altergo 5%)           .          .
-Functional Contracts            148            .                 148 (CVC5 89%, Trivial 1%, Z3 9%)           .          .
-LSP Verification                  .            .                                                 .           .          .
-Termination                      25           25                                                 .           .          .
-Concurrency                       .            .                                                 .           .          .
--------------------------------------------------------------------------------------------------------------------------
-Total                          1284    157 (12%)                                        1127 (88%)           .          .
+--------------------------------------------------------------------------------------------------------------------------
+SPARK Analysis results        Total         Flow                                            Provers   Justified   Unproved
+--------------------------------------------------------------------------------------------------------------------------
+Data Dependencies                37           37                                                  .           .          .
+Flow Dependencies                 .            .                                                  .           .          .
+Initialization                  125          125                                                  .           .          .
+Non-Aliasing                     22           22                                                  .           .          .
+Run-time Checks                 694            .                694 (CVC5 76%, Z3 12%, altergo 12%)           .          .
+Assertions                      154            .    154 (CVC5 71%, Trivial 2%, Z3 16%, altergo 11%)           .          .
+Functional Contracts            180            .      180 (CVC5 82%, Trivial 3%, Z3 8%, altergo 8%)           .          .
+LSP Verification                  .            .                                                  .           .          .
+Termination                      40           32                               8 (CVC5 75%, Z3 25%)           .          .
+Concurrency                       .            .                                                  .           .          .
+--------------------------------------------------------------------------------------------------------------------------
+Total                          1252    216 (17%)                                         1036 (83%)           .          .
 
 
-max steps used for successful proof: 177275
+max steps used for successful proof: 100952
 
 ============================
 Most difficult proved checks
 ============================
 
-bwg_wav_synth.adb:667:43: overflow check proved in max 21 seconds
-bwg_wav_synth.adb:668:43: overflow check proved in max 20 seconds
-bwg_wav_synth.adb:683:62: overflow check proved in max 17 seconds
-bwg_wav_synth.adb:684:62: overflow check proved in max 17 seconds
-bwg_wav_synth.adb:658:71: overflow check proved in max 14 seconds
-bwg_wav_synth.adb:683:55: overflow check proved in max 11 seconds
-bwg_wav_synth.adb:649:71: overflow check proved in max 10 seconds
-bwg_wav_synth.adb:684:55: overflow check proved in max 7 seconds
-bwg_wav_synth.adb:621:78: range check proved in max 6 seconds
-bwg_wav_synth.ads:94:17: postcondition proved in max 5 seconds
+bwg_wav_synth.adb:860:43: overflow check proved in max 14 seconds
+bwg_wav_synth.adb:861:43: overflow check proved in max 14 seconds
+bwg_wav_synth.adb:788:25: loop invariant after first iteration proved in max 13 seconds
+bwg_wav_synth.adb:786:25: loop invariant after first iteration proved in max 12 seconds
+bwg_wav_synth.adb:822:43: overflow check proved in max 11 seconds
+bwg_wav_synth.adb:823:43: overflow check proved in max 11 seconds
+bwg_wav_synth.ads:107:19: postcondition proved in max 8 seconds
+bwg_wav_synth.adb:819:59: overflow check proved in max 5 seconds
+bwg_wav_synth.adb:820:59: overflow check proved in max 5 seconds
+bwg_wav_synth.adb:799:27: precondition proved in max 3 seconds
 
 ========================
 Detailed analysis report
@@ -43,73 +43,88 @@ Detailed analysis report
 Analyzed 9 units
 in unit bwg_curve_math, 8 subprograms and packages out of 8 analyzed
   Bwg_Curve_Math at bwg_curve_math.ads:5 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
-  Bwg_Curve_Math.Clamp_Base_Freq at bwg_curve_math.ads:18 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (1 checks)
-  Bwg_Curve_Math.Clamp_Beat_Freq at bwg_curve_math.ads:21 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (1 checks)
+  Bwg_Curve_Math.Clamp_Base_Freq at bwg_curve_math.ads:21 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (1 checks)
+  Bwg_Curve_Math.Clamp_Beat_Freq at bwg_curve_math.ads:25 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (1 checks)
   Bwg_Curve_Math.Clamp_I32 at bwg_curve_math.adb:23 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
-  Bwg_Curve_Math.Clamp_Volume at bwg_curve_math.ads:15 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (1 checks)
-  Bwg_Curve_Math.Curve_Has_Nonzero at bwg_curve_math.ads:12 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Bwg_Curve_Math.Clamp_Volume at bwg_curve_math.ads:17 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (1 checks)
+  Bwg_Curve_Math.Curve_Has_Nonzero at bwg_curve_math.ads:13 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
   Bwg_Curve_Math.Eval_Curve at bwg_curve_math.ads:9 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (28 checks)
   Bwg_Curve_Math.Lerp_Scaled at bwg_curve_math.adb:11 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (4 checks)
 in unit bwg_file_io, 0 subprograms and packages out of 0 analyzed
-in unit bwg_parser, 16 subprograms and packages out of 16 analyzed
+in unit bwg_parser, 20 subprograms and packages out of 20 analyzed
   Bwg_Parser at bwg_parser.ads:5 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
-  Bwg_Parser.Clamp_Curve_X at bwg_parser.adb:154 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
-  Bwg_Parser.Parse_Header at bwg_parser.ads:9 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (10 checks)
-  Bwg_Parser.Parse_Preset at bwg_parser.ads:28 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (2 checks)
-  Bwg_Parser.Parse_V2_Preset at bwg_parser.adb:597 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (62 checks)
-  Bwg_Parser.Parse_V3_Preset at bwg_parser.adb:404 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (73 checks)
-  Bwg_Parser.Read_CString_Desc at bwg_parser.adb:107 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (11 checks)
+  Bwg_Parser.Clamp_Curve_X at bwg_parser.adb:185 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Bwg_Parser.Parse_Header at bwg_parser.ads:9 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (11 checks)
+  Bwg_Parser.Parse_Preset at bwg_parser.ads:32 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (4 checks)
+  Bwg_Parser.Parse_V2_Preset at bwg_parser.adb:698 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (72 checks)
+  Bwg_Parser.Parse_V3_Preset at bwg_parser.adb:502 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (83 checks)
+  Bwg_Parser.Read_CString_Desc at bwg_parser.adb:107 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (14 checks)
   Bwg_Parser.Read_CString_Name at bwg_parser.adb:69 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (19 checks)
   Bwg_Parser.Read_I16_LE at bwg_parser.adb:20 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (2 checks)
   Bwg_Parser.Read_I32_LE at bwg_parser.adb:60 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (5 checks)
   Bwg_Parser.Read_U16_LE at bwg_parser.adb:9 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (4 checks)
   Bwg_Parser.Read_U32_LE at bwg_parser.adb:34 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (8 checks)
-  Bwg_Parser.Read_V2_Curve at bwg_parser.adb:309 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (26 checks)
-  Bwg_Parser.Read_V3_Curve at bwg_parser.adb:237 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (26 checks)
-  Bwg_Parser.Scan_Presets at bwg_parser.ads:17 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (34 checks)
+  Bwg_Parser.Read_V2_Curve at bwg_parser.adb:349 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (28 checks)
+  Bwg_Parser.Read_V3_Curve at bwg_parser.adb:268 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (28 checks)
+  Bwg_Parser.Reset_Curve at bwg_parser.adb:453 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Bwg_Parser.Reset_Preset at bwg_parser.adb:464 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Bwg_Parser.Scan_Presets at bwg_parser.ads:19 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (36 checks)
+  Bwg_Parser.Skip_CString_Desc at bwg_parser.adb:152 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (10 checks)
+  Bwg_Parser.Skip_Preset_Record at bwg_parser.adb:885 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (29 checks)
   Bwg_Parser.U32_To_I32 at bwg_parser.adb:50 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
 in unit bwg_types, 2 subprograms and packages out of 2 analyzed
   Bwg_Types at bwg_types.ads:5 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (21 checks)
-  Bwg_Types.Voice_Kind_Code at bwg_types.ads:185 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
-in unit bwg_wav_synth, 17 subprograms and packages out of 17 analyzed
+  Bwg_Types.Voice_Kind_Code at bwg_types.ads:190 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+in unit bwg_wav_synth, 25 subprograms and packages out of 25 analyzed
   Bwg_Wav_Synth at bwg_wav_synth.ads:6 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
-  Bwg_Wav_Synth.Clamp_Bps at bwg_wav_synth.adb:63 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (1 checks)
-  Bwg_Wav_Synth.Clamp_Freq at bwg_wav_synth.adb:69 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (1 checks)
-  Bwg_Wav_Synth.Clamp_I32 at bwg_wav_synth.adb:66 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (2 checks)
-  Bwg_Wav_Synth.Compute_Fade_Envelope at bwg_wav_synth.adb:422 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
-  Bwg_Wav_Synth.Freq_To_Inc at bwg_wav_synth.adb:103 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (3 checks)
-  Bwg_Wav_Synth.Init_Synth at bwg_wav_synth.ads:75 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (1 checks)
-  Bwg_Wav_Synth.Lookup_Sine_2048 at bwg_wav_synth.adb:72 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (8 checks)
-  Bwg_Wav_Synth.Make_Wav_Header at bwg_wav_synth.ads:79 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (12 checks)
-  Bwg_Wav_Synth.Period_To_Am_Inc at bwg_wav_synth.adb:117 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (2 checks)
-  Bwg_Wav_Synth.Plan_Wav_Render at bwg_wav_synth.ads:69 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (28 checks)
-  Bwg_Wav_Synth.Put_I16_LE at bwg_wav_synth.adb:376 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (7 checks)
-  Bwg_Wav_Synth.Put_U16_LE at bwg_wav_synth.adb:357 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (5 checks)
-  Bwg_Wav_Synth.Put_U32_LE at bwg_wav_synth.adb:365 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (12 checks)
-  Bwg_Wav_Synth.Render_Wav_Chunk at bwg_wav_synth.ads:83 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (94 checks)
-  Bwg_Wav_Synth.Sine_At at bwg_wav_synth.adb:90 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (11 checks)
-  Bwg_Wav_Synth.Step_Channel_Noise at bwg_wav_synth.adb:129 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (24 checks)
-in unit gnaural_converter, 10 subprograms and packages out of 10 analyzed
-  Gnaural_Converter at gnaural_converter.ads:5 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
-  Gnaural_Converter.Collect_Curve_Breakpoints at gnaural_converter.adb:115 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
-  Gnaural_Converter.Collect_Stage_Breakpoints at gnaural_converter.adb:154 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (225 checks)
-  Gnaural_Converter.Convert_Preset at gnaural_converter.ads:11 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (61 checks)
+  Bwg_Wav_Synth.Clamp_Bps at bwg_wav_synth.adb:62 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (1 checks)
+  Bwg_Wav_Synth.Clamp_Freq at bwg_wav_synth.adb:68 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (1 checks)
+  Bwg_Wav_Synth.Clamp_I32 at bwg_wav_synth.adb:65 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (2 checks)
+  Bwg_Wav_Synth.Compute_Am_Gain at bwg_wav_synth.adb:130 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (1 checks)
+  Bwg_Wav_Synth.Compute_Fade_Envelope at bwg_wav_synth.adb:525 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (3 checks)
+  Bwg_Wav_Synth.Freq_To_Inc at bwg_wav_synth.adb:104 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (2 checks)
+  Bwg_Wav_Synth.Init_Synth at bwg_wav_synth.ads:85 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (1 checks)
+  Bwg_Wav_Synth.Lerp_Bps at bwg_wav_synth.adb:548 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (3 checks)
+  Bwg_Wav_Synth.Lerp_Inc at bwg_wav_synth.adb:561 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (5 checks)
+  Bwg_Wav_Synth.Lookup_Sine_2048 at bwg_wav_synth.adb:71 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (8 checks)
+  Bwg_Wav_Synth.Make_Wav_Header at bwg_wav_synth.ads:90 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (12 checks)
+  Bwg_Wav_Synth.Period_To_Am_Inc at bwg_wav_synth.adb:118 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (1 checks)
+  Bwg_Wav_Synth.Plan_Wav_Render at bwg_wav_synth.ads:75 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (32 checks)
+  Bwg_Wav_Synth.Put_I16_LE at bwg_wav_synth.adb:479 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (7 checks)
+  Bwg_Wav_Synth.Put_U16_LE at bwg_wav_synth.adb:460 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (5 checks)
+  Bwg_Wav_Synth.Put_U32_LE at bwg_wav_synth.adb:468 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (12 checks)
+  Bwg_Wav_Synth.Quantize_Dithered_16 at bwg_wav_synth.adb:166 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (8 checks)
+  Bwg_Wav_Synth.Render_Wav_Chunk at bwg_wav_synth.ads:95 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (83 checks)
+  Bwg_Wav_Synth.Sample_Curve_Peaks at bwg_wav_synth.adb:274 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (4 checks)
+  Bwg_Wav_Synth.Scale_Bps at bwg_wav_synth.adb:137 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (1 checks)
+  Bwg_Wav_Synth.Sine_At at bwg_wav_synth.adb:89 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (10 checks)
+  Bwg_Wav_Synth.Step_Channel_Noise at bwg_wav_synth.adb:187 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (25 checks)
+  Bwg_Wav_Synth.Step_Hp_Tpdf_Dither at bwg_wav_synth.adb:146 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (4 checks)
+  Bwg_Wav_Synth.Update_Peak_At_X at bwg_wav_synth.adb:246 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (5 checks)
+in unit gnaural_converter, 11 subprograms and packages out of 11 analyzed
+  Gnaural_Converter at gnaural_converter.ads:6 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Gnaural_Converter.Collect_Curve_Breakpoints at gnaural_converter.adb:128 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (10 checks)
+  Gnaural_Converter.Collect_Stage_Breakpoints at gnaural_converter.adb:172 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Gnaural_Converter.Convert_Preset at gnaural_converter.ads:12 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (62 checks)
   Gnaural_Converter.Copy_Name_Literal at gnaural_converter.adb:22 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (7 checks)
-  Gnaural_Converter.Insert_Sorted_Unique at gnaural_converter.adb:78 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Gnaural_Converter.Insert_Sorted_Unique at gnaural_converter.adb:86 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (10 checks)
   Gnaural_Converter.Make_Voice_Label at gnaural_converter.adb:33 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
-  Gnaural_Converter.Preset_Duration_Ms at gnaural_converter.ads:18 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (9 checks)
-  Gnaural_Converter.Sample_Voice_At at gnaural_converter.adb:192 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (9 checks)
+  Gnaural_Converter.Preset_Duration_Ms at gnaural_converter.ads:26 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (9 checks)
+  Gnaural_Converter.Reset_Schedule at gnaural_converter.adb:288 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (1 checks)
+  Gnaural_Converter.Sample_Voice_At at gnaural_converter.adb:212 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (9 checks)
   Gnaural_Converter.Stage_Duration_Ms at gnaural_converter.adb:44 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
-in unit gnaural_xml, 10 subprograms and packages out of 10 analyzed
+in unit gnaural_xml, 12 subprograms and packages out of 12 analyzed
   Gnaural_Xml at gnaural_xml.ads:6 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
-  Gnaural_Xml.Append_Char at gnaural_xml.adb:7 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (3 checks)
-  Gnaural_Xml.Append_Natural at gnaural_xml.adb:35 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (17 checks)
-  Gnaural_Xml.Append_Str at gnaural_xml.adb:21 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (4 checks)
-  Gnaural_Xml.Append_Xml_Escaped at gnaural_xml.adb:71 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (13 checks)
-  Gnaural_Xml.Format_Entry at gnaural_xml.ads:40 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (39 checks)
-  Gnaural_Xml.Format_Scaled at gnaural_xml.ads:14 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (24 checks)
-  Gnaural_Xml.Format_Schedule_Header at gnaural_xml.ads:28 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (95 checks)
-  Gnaural_Xml.Format_Voice_Header at gnaural_xml.ads:34 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (64 checks)
-  Gnaural_Xml.Sanitize_Filename at gnaural_xml.ads:47 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (8 checks)
+  Gnaural_Xml.Append_Char at gnaural_xml.adb:19 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (3 checks)
+  Gnaural_Xml.Append_Natural at gnaural_xml.adb:47 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (18 checks)
+  Gnaural_Xml.Append_Str at gnaural_xml.adb:33 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (4 checks)
+  Gnaural_Xml.Append_Xml_Escaped at gnaural_xml.adb:84 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (17 checks)
+  Gnaural_Xml.Format_Entry at gnaural_xml.ads:48 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (39 checks)
+  Gnaural_Xml.Format_Scaled at gnaural_xml.ads:18 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (25 checks)
+  Gnaural_Xml.Format_Schedule_Header at gnaural_xml.ads:33 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (95 checks)
+  Gnaural_Xml.Format_Voice_Header at gnaural_xml.ads:40 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (64 checks)
+  Gnaural_Xml.Is_Windows_Reserved_Stem at gnaural_xml.adb:313 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Gnaural_Xml.Sanitize_Filename at gnaural_xml.ads:57 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (17 checks)
+  Gnaural_Xml.Upper_Ascii at gnaural_xml.adb:308 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (1 checks)
 in unit gui_main, 0 subprograms and packages out of 0 analyzed
 in unit main, 0 subprograms and packages out of 0 analyzed

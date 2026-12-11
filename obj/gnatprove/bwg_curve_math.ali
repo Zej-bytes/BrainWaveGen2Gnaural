@@ -14,35 +14,36 @@ A -gnatis
 P GP
 
 RN
+RV NO_IMPLEMENTATION_ASPECT_SPECIFICATIONS
 RV NO_IMPLEMENTATION_PRAGMAS
 RV NO_ELABORATION_CODE
 
-U bwg_curve_math%b	bwg_curve_math.adb	b6d2791d OO PK
+U bwg_curve_math%b	bwg_curve_math.adb	975f1750 OO PK
 W interfaces%s		interfac.ads		interfac.ali
 
-U bwg_curve_math%s	bwg_curve_math.ads	358d9636 OO PK
+U bwg_curve_math%s	bwg_curve_math.ads	33154a31 OO PK
 W bwg_types%s		bwg_types.ads		bwg_types.ali
 
-D bwg_curve_math.ads	20261123235026 d17899db bwg_curve_math%s
+D bwg_curve_math.ads	20261211153810 f0f5f796 bwg_curve_math%s
 D bwg_curve_math.adb	20261124001438 f6bb1907 bwg_curve_math%b
-D bwg_types.ads		20261125173606 e4f50fed bwg_types%s
+D bwg_types.ads		20261211153810 c3e0bda7 bwg_types%s
 D interfac.ads		20260430083320 9111f9c1 interfaces%s
 D system.ads		20260430083320 898beeee system%s
 G a Z
 X 1 bwg_curve_math.ads
-5K9*Bwg_Curve_Math 23l5 23e19 2|5b14 138l5 138t19
+5K9*Bwg_Curve_Math 28l5 28e19 2|5b14 138l5 138t19
 9V13*Eval_Curve{3|10I12} 9>25 9>44 2|34b13 93l8 93t18
-9r25 Curve{3|59R9} 2|34b25 37r10 41r10 42r17 45r19 47r15 48r17 51r15 52r17
+9r25 Curve{3|63R9} 2|34b25 37r10 41r10 42r17 45r19 47r15 48r17 51r15 52r17
 . 57r38 58r38 65r53 66r53 67r51 92r14
-9i44 X{3|48I12} 2|34b44 47r10 51r10 60r22 60r33 63r48
-12V13*Curve_Has_Nonzero{boolean} 12>32 2|95b13 103l8 103t25
-12r32 Curve{3|59R9} 2|95b32 97r21 98r13
-15V13*Clamp_Volume{3|174I12} 15>27 2|105b13 114l8 114t20
-15i27 V{3|12I12} 2|105b27 107r10 109r13 112r29
-18V13*Clamp_Base_Freq{3|176I12} 18>30 2|116b13 125l8 125t23
-18i30 V{3|12I12} 2|116b30 118r10 120r13 123r34
-21V13*Clamp_Beat_Freq{3|175I12} 21>30 2|127b13 136l8 136t23
-21i30 V{3|12I12} 2|127b30 129r10 131r13 134r27
+9i44 X{3|52I12} 2|34b44 47r10 51r10 60r22 60r33 63r48
+13V13*Curve_Has_Nonzero{boolean} 13>32 2|95b13 103l8 103t25
+13r32 Curve{3|63R9} 2|95b32 97r21 98r13
+17V13*Clamp_Volume{3|179I12} 17>27 2|105b13 114l8 114t20
+17i27 V{3|12I12} 2|105b27 107r10 109r13 112r29
+21V13*Clamp_Base_Freq{3|181I12} 21>30 2|116b13 125l8 125t23
+21i30 V{3|12I12} 2|116b30 118r10 120r13 123r34
+25V13*Clamp_Beat_Freq{3|180I12} 25>30 2|127b13 136l8 136t23
+25i30 V{3|12I12} 2|127b30 129r10 131r13 134r27
 X 2 bwg_curve_math.adb
 7I12 Safe_Val{3|12I12} 12r13 13r13 15r30 65r36 66r36 74r36 75r36
 8I12 Safe_Num{3|12I12} 14r13 72r36 73r36
@@ -56,17 +57,17 @@ X 2 bwg_curve_math.adb
 18i7 D{3|12I12} 20r19
 23V13 Clamp_I32{3|10I12} 32l8 32t17 86s26
 23i24 V{3|12I12} 25r10 27r13 30r22
-35i7 Last_Idx{3|47I12} 45m7 51r29 52r31 55r45 92r28
+35i7 Last_Idx{3|51I12} 45m7 51r29 52r31 55r45 92r28
 55i11 I{integer} 57r52 58r52 65r67 66r67 67r65
-57i13 X0{3|48I12} 60r16 62r59 63r58
-58i13 X1{3|48I12} 60r37 62r48
+57i13 X0{3|52I12} 60r16 62r59 63r58
+58i13 X1{3|52I12} 60r37 62r48
 62i19 DX{3|12I12} 64r56 76r45 77r45
 63i19 Rel{3|12I12} 64r44 81r41 81r64 82r50
 64i19 Bin{3|12I12} 69r25 70r28 71r39
 65i19 Y0{7I12} 74r61 75r61
 66i19 Y1{7I12} 74r65 75r65
-67i19 Sh{3|49I12} 72r66 73r66
-68i19 B_Idx{3|138I12} 72r70 73r70 76r55 77r55
+67i19 Sh{3|53I12} 72r66 73r66
+68i19 B_Idx{3|143I12} 72r70 73r70 76r55 77r55
 72i19 P0{8I12} 74r69
 73i19 P1{8I12} 75r69
 74i19 V0{7I12} 82r42 84r29
@@ -77,30 +78,30 @@ X 2 bwg_curve_math.adb
 79i19 Res{3|12I12} 82m22 84m22 86r37
 97i11 I{integer} 98r27
 X 3 bwg_types.ads
-5K9*Bwg_Types 1|3w6 3r21 3|238e14
+5K9*Bwg_Types 1|3w6 3r21 3|245e14
 10I12*I32{4|65I9} 1|9r64 2|23r40 25r19 26r17 27r22 28r17 30r17 34r64
-12I12*I64{4|68I9} 1|15r31 18r34 21r34 2|7r24 8r24 9r24 18r20 23r28 25r14
+12I12*I64{4|68I9} 1|17r31 21r34 25r34 2|7r24 8r24 9r24 18r20 23r28 25r14
 . 27r17 62r36 62r43 62r54 63r36 63r43 63r53 64r36 65r48 66r48 72r48 73r48
 . 76r37 76r50 77r37 77r50 78r37 79r28 105r31 116r34 127r34
-46I12*Curve_Point_Count{natural}
-47I12*Curve_Point_Index{positive} 2|35r18 55r16
-48I12*Curve_X{integer} 1|9r48 2|34r48 57r27 58r27
-49I12*Curve_Shape{integer} 2|67r36
-52i7*Value{10I12} 2|42r34 48r34 52r41 65r70 66r74 92r38 98r30
-53i7*X{48I12} 2|47r32 51r39 57r55 58r59
-54i7*Shape{49I12} 2|67r68
-57A9*Bwg_Point_Array(51R9)<integer>
-59R9*Bwg_Curve 1|9r33 12r40 2|34r33 95r40 3|63e14
-60i7*Count{46I12} 2|37r16 41r16 45r25 97r27
-62a7*Points{57A9} 2|42r23 47r21 48r23 51r21 52r23 57r44 58r44 65r59 66r59
+50I12*Curve_Point_Count{natural}
+51I12*Curve_Point_Index{positive} 2|35r18 55r16
+52I12*Curve_X{integer} 1|9r48 2|34r48 57r27 58r27
+53I12*Curve_Shape{integer} 2|67r36
+56i7*Value{10I12} 2|42r34 48r34 52r41 65r70 66r74 92r38 98r30
+57i7*X{52I12} 2|47r32 51r39 57r55 58r59
+58i7*Shape{53I12} 2|67r68
+61A9*Bwg_Point_Array(55R9)<integer>
+63R9*Bwg_Curve 1|9r33 13r40 2|34r33 95r40 3|67e14
+64i7*Count{50I12} 2|37r16 41r16 45r25 97r27
+66a7*Points{61A9} 2|42r23 47r21 48r23 51r21 52r23 57r44 58r44 65r59 66r59
 . 67r57 92r20 98r19
-138I12*Shape_Step{integer} 2|68r36 71r27
-139I12*Shape_Percent{integer}
-140A9*Shape_Table_Type(139I12)<integer><integer>
-142a4*Shape_Table{140A9} 2|72r53 73r53
-174I12*Volume_Bps{integer} 1|15r43 2|105r43 112r17
-175I12*Freq_MHz{12I12} 1|21r46 2|127r46 129r15 130r17 131r18 132r17 134r17
-176I12*Base_Freq_MHz_T{12I12} 1|18r46 2|116r46 120r18 121r17 123r17
+143I12*Shape_Step{integer} 2|68r36 71r27
+144I12*Shape_Percent{integer}
+145A9*Shape_Table_Type(144I12)<integer><integer>
+147a4*Shape_Table{145A9} 2|72r53 73r53
+179I12*Volume_Bps{integer} 1|17r43 2|105r43 112r17
+180I12*Freq_MHz{12I12} 1|25r46 2|127r46 129r15 130r17 131r18 132r17 134r17
+181I12*Base_Freq_MHz_T{12I12} 1|21r46 2|116r46 120r18 121r17 123r17
 X 4 interfac.ads
 47K9*Interfaces 2|3w6 3r22 4|247e15
 65I9*Integer_32<integer>
@@ -131,40 +132,40 @@ GG EK_GLOBALS bwg_curve_math__clamp_i32 local TRUE E_FUNCTION FALSE ORIGIN_FLOW 
 GG EK_DIRECT_CALLS bwg_curve_math 0
 GG EK_PROOF_DEPENDENCIES bwg_curve_math 0
 GG EK_GLOBALS bwg_curve_math local FALSE E_PACKAGE TRUE ORIGIN_FLOW 0 proper_proof_in 0 proper_input 0 proper_output 0 refined_proof_in 0 refined_input 0 refined_output 0 initializes 0 refined_initializes 0 calls_proof 0 calls 0 calls_conditional 0 local_packages 0 local_var 0 TRUE FALSE FALSE FALSE FALSE FALSE ENTRY_CALLS 0 SUSPENDS_ON 0 UNSYNCH_ACCESSES 0
-GG EK_FLOW_SCOPE interfaces__shift_right_arithmetic FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
-GG EK_FLOW_SCOPE interfaces__shift_right__4 FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
-GG EK_FLOW_SCOPE bwg_types TRUE FALSE FALSE FALSE FALSE __standard
-GG EK_FLOW_SCOPE bwg_curve_math__clamp_i32 FALSE FALSE FALSE FALSE TRUE bwg_curve_math BODY_PART
 GG EK_FLOW_SCOPE interfaces__shift_left__2 FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
 GG EK_FLOW_SCOPE interfaces__rotate_right__4 FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
 GG EK_FLOW_SCOPE interfaces__rotate_left__2 FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
-GG EK_FLOW_SCOPE bwg_curve_math__curve_has_nonzero FALSE FALSE FALSE FALSE TRUE bwg_curve_math VISIBLE_PART
 GG EK_FLOW_SCOPE interfaces__shift_right_arithmetic__5 FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
 GG EK_FLOW_SCOPE interfaces__shift_right__3 FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
 GG EK_FLOW_SCOPE interfaces__shift_left FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
-GG EK_FLOW_SCOPE bwg_curve_math__clamp_volume FALSE FALSE FALSE FALSE TRUE bwg_curve_math VISIBLE_PART
+GG EK_FLOW_SCOPE bwg_curve_math__curve_has_nonzero FALSE FALSE FALSE FALSE TRUE bwg_curve_math VISIBLE_PART
 GG EK_FLOW_SCOPE interfaces__rotate_right__3 FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
 GG EK_FLOW_SCOPE interfaces__rotate_left FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
 GG EK_FLOW_SCOPE interfaces__shift_right_arithmetic__4 FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
-GG EK_FLOW_SCOPE bwg_curve_math__clamp_base_freq FALSE FALSE FALSE FALSE TRUE bwg_curve_math VISIBLE_PART
+GG EK_FLOW_SCOPE bwg_types__voice_kind_code FALSE FALSE FALSE FALSE TRUE bwg_types VISIBLE_PART
 GG EK_FLOW_SCOPE interfaces__shift_right__2 FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
 GG EK_FLOW_SCOPE interfaces__shift_left__5 FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
 GG EK_FLOW_SCOPE interfaces TRUE FALSE FALSE FALSE FALSE __standard
-GG EK_FLOW_SCOPE bwg_curve_math__lerp_scaled FALSE FALSE FALSE FALSE TRUE bwg_curve_math BODY_PART
 GG EK_FLOW_SCOPE interfaces__rotate_right__2 FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
+GG EK_FLOW_SCOPE bwg_curve_math__clamp_volume FALSE FALSE FALSE FALSE TRUE bwg_curve_math VISIBLE_PART
+GG EK_FLOW_SCOPE bwg_curve_math__lerp_scaled FALSE FALSE FALSE FALSE TRUE bwg_curve_math BODY_PART
 GG EK_FLOW_SCOPE interfaces__rotate_left__5 FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
-GG EK_FLOW_SCOPE bwg_curve_math__clamp_beat_freq FALSE FALSE FALSE FALSE TRUE bwg_curve_math VISIBLE_PART
-GG EK_FLOW_SCOPE bwg_types__voice_kind_code FALSE FALSE FALSE FALSE TRUE bwg_types VISIBLE_PART
+GG EK_FLOW_SCOPE bwg_types TRUE FALSE FALSE FALSE FALSE __standard
 GG EK_FLOW_SCOPE interfaces__shift_right_arithmetic__3 FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
 GG EK_FLOW_SCOPE interfaces__shift_right FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
 GG EK_FLOW_SCOPE interfaces__shift_left__4 FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
 GG EK_FLOW_SCOPE interfaces__rotate_right FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
 GG EK_FLOW_SCOPE interfaces__rotate_left__4 FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
+GG EK_FLOW_SCOPE bwg_curve_math__clamp_base_freq FALSE FALSE FALSE FALSE TRUE bwg_curve_math VISIBLE_PART
 GG EK_FLOW_SCOPE interfaces__shift_right_arithmetic__2 FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
 GG EK_FLOW_SCOPE interfaces__shift_right__5 FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
+GG EK_FLOW_SCOPE bwg_curve_math__clamp_i32 FALSE FALSE FALSE FALSE TRUE bwg_curve_math BODY_PART
 GG EK_FLOW_SCOPE interfaces__shift_left__3 FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
 GG EK_FLOW_SCOPE interfaces__rotate_right__5 FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
-GG EK_FLOW_SCOPE bwg_curve_math TRUE FALSE FALSE FALSE FALSE __standard
 GG EK_FLOW_SCOPE interfaces__rotate_left__3 FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
+GG EK_FLOW_SCOPE bwg_curve_math__clamp_beat_freq FALSE FALSE FALSE FALSE TRUE bwg_curve_math VISIBLE_PART
+GG EK_FLOW_SCOPE bwg_curve_math TRUE FALSE FALSE FALSE FALSE __standard
+GG EK_FLOW_SCOPE interfaces__shift_right_arithmetic FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
 GG EK_FLOW_SCOPE bwg_curve_math__eval_curve FALSE FALSE FALSE FALSE TRUE bwg_curve_math VISIBLE_PART
+GG EK_FLOW_SCOPE interfaces__shift_right__4 FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
 GG EK_END_MARKER

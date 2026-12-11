@@ -1064,14 +1064,15 @@ bwg_types__preset_catalogIP:
 	movd	%r9d, %xmm0
 	pshufd	$0, %xmm0, %xmm0
 	movl	$0, (%rcx)
-	leaq	8(%rcx), %rax
+	leaq	12(%rcx), %rax
+	movb	$0, 4(%rcx)
 	.p2align 4
 	.p2align 3
 .L110:
 	leaq	-1(%rdx), %r8
 	addq	$268, %rax
 	imulq	$268, %r8, %r8
-	movl	$0, 4(%rcx,%r8)
+	movl	$0, 8(%rcx,%r8)
 	imulq	$268, %rdx, %r8
 	addq	$1, %rdx
 	movups	%xmm0, -44(%rax)
@@ -1091,7 +1092,7 @@ bwg_types__preset_catalogIP:
 	movups	%xmm0, -60(%rax)
 	movups	%xmm0, -29(%rax)
 	movl	$0, -12(%rax)
-	movl	$0, (%rcx,%r8)
+	movl	$0, 4(%rcx,%r8)
 	cmpq	$257, %rdx
 	jne	.L110
 	nop
@@ -1318,11 +1319,12 @@ bwg_types__gnaural_scheduleIP:
 	movups	%xmm6, -52(%rcx)
 	movups	%xmm6, -21(%rcx)
 	call	memset
+	movb	$0, 4380(%rbx)
 	movl	$1, %r10d
-	pxor	%xmm0, %xmm0
-	movq	$0, 4356(%rbx)
-	movq	$0, 4372(%rbx)
 	movabsq	$4294967296, %rax
+	movq	$0, 4356(%rbx)
+	pxor	%xmm0, %xmm0
+	movq	$0, 4372(%rbx)
 	movq	%rax, 4364(%rbx)
 	leaq	4392(%rbx), %rax
 	.p2align 4
@@ -1604,7 +1606,7 @@ bwg_types__voice_kind_code:
 	addq	$40, %rsp
 	ret
 .L151:
-	movl	$186, %edx
+	movl	$191, %edx
 	leaq	.LC11(%rip), %rcx
 	call	__gnat_rcheck_CE_Invalid_Data
 	nop

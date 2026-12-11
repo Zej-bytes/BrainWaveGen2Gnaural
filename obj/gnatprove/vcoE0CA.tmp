@@ -1,0 +1,32 @@
+unsat
+(error "Can't get-info :reason-unknown when the last result wasn't unknown!")
+DefaultModel::ee::termsCount = 2
+arith::ee::termsCount = 2
+driver::filename = C:\Users\V\AppData\Local\Temp\why_da4140_gnaural_converter-T-defqtvc.smt2
+global::totalTime = 328ms
+preprocessing::apply-substs = 307ms
+prop::CnfStream::cnfConversionTime = 0ms
+resource::resourceUnitsUsed = 138281
+resource::spendResourceCalls = 138281
+resource::steps::resource = { CnfStep: 4, PreprocessStep: 66, RewriteStep: 138211 }
+shared::ee::termsCount = 2
+smt::SolverEngine::processAssertionsTime = 307ms
+smt::SolverEngine::simplifiedToFalse = 1
+theory::arith::presolveTime = 0ms
+theory::arrays::ee::termsCount = 2
+theory::arrays::mayEqual::termsCount = 2
+theory::arrays::pp::termsCount = 2
+theory::bags::ee::termsCount = 2
+theory::bv::BVSolverBitblast::cadical::variables = 2
+theory::bv::ee::termsCount = 2
+theory::datatypes::ee::termsCount = 2
+theory::ff::ee::termsCount = 2
+theory::fp::ee::termsCount = 2
+theory::master::termsCount = 2
+theory::sep::ee::termsCount = 2
+theory::sets::ee::termsCount = 2
+theory::strings::ee::termsCount = 2
+theory::uf::ee::termsCount = 2
+cvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 65, integer type: 26 }
+cvc5::TERM = { ADD: 121, AND: 2964, APPLY_SELECTOR: 482, APPLY_UF: 1305, EQUAL: 2702, EXISTS: 929, FORALL: 90, GEQ: 2, IMPLIES: 98, INST_PATTERN: 29, INST_PATTERN_LIST: 28, INTS_DIVISION: 2, INTS_MODULUS: 2, ITE: 958, LEQ: 667, LT: 213, MULT: 18, NEG: 7, NOT: 106, OR: 48, SUB: 33, VARIABLE_LIST: 1019 }
+cvc5::VARIABLE = { Boolean type: 51, UNKNOWN_TYPE_CONSTANT: 46, integer type: 173 }

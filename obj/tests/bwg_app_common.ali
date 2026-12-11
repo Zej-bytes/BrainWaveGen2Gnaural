@@ -1,0 +1,200 @@
+V "GNAT Lib v16"
+A -O2
+A -gnatA
+A -gnat2022
+A -gnata
+A -gnatwa
+A -gnatw.X
+A -gnatwC
+A -fstack-check=specific
+A -mtune=generic
+A -march=x86-64
+P DB SS ZX
+
+RN
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTION_PROPAGATION
+RV NO_EXCEPTIONS
+RV NO_IO
+RV NO_IMPLICIT_CONDITIONALS
+RV NO_PROTECTED_TYPES
+RV NO_SECONDARY_STACK
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U bwg_app_common%b	bwg_app_common.adb	8f49eb78 NE OO PK
+W ada%s			ada.ads			ada.ali
+W ada.characters%s	a-charac.ads		a-charac.ali
+W ada.characters.handling%s  a-chahan.adb	a-chahan.ali
+W ada.directories%s	a-direct.adb		a-direct.ali
+W ada.strings%s		a-string.ads		a-string.ali
+W ada.strings.fixed%s	a-strfix.adb		a-strfix.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W interfaces%s		interfac.ads		interfac.ali
+Z system%s		system.ads		system.ali
+Z system.atomic_primitives%s  s-atopri.adb	s-atopri.ali
+Z system.img_int%s	s-imgint.ads		s-imgint.ali
+Z system.img_lli%s	s-imglli.ads		s-imglli.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+Z system.tasking.protected_objects%s  s-taprob.adb  s-taprob.ali
+
+U bwg_app_common%s	bwg_app_common.ads	0842ace1 EE NE OO PK
+W ada%s			ada.ads			ada.ali
+Z ada.exceptions%s	a-except.adb		a-except.ali
+W ada.strings%s		a-string.ads		a-string.ali
+W ada.strings.unbounded%s  a-strunb.adb		a-strunb.ali
+Z ada.tags%s		a-tags.adb		a-tags.ali
+W bwg_types%s		bwg_types.ads		bwg_types.ali
+Z system%s		system.ads		system.ali
+Z system.tasking%s	s-taskin.adb		s-taskin.ali
+Z system.tasking.protected_objects%s  s-taprob.adb  s-taprob.ali
+
+D ada.ads		20260430083320 76789da1 ada%s
+D a-calend.ads		20260430083320 bf7f3cc9 ada.calendar%s
+D a-charac.ads		20260430083320 2d3ec45b ada.characters%s
+D a-chahan.ads		20260430083320 bf752ff6 ada.characters.handling%s
+D a-chlat1.ads		20260430083320 e0d72e76 ada.characters.latin_1%s
+D a-direct.ads		20260430083320 467e87a1 ada.directories%s
+D a-except.ads		20260430083320 8699d7ff ada.exceptions%s
+D a-finali.ads		20260430083320 099c16e4 ada.finalization%s
+D a-ioexce.ads		20260430083320 40018c65 ada.io_exceptions%s
+D a-stream.ads		20260430083320 cb01a8f8 ada.streams%s
+D a-string.ads		20260430083320 90ac6797 ada.strings%s
+D a-strfix.ads		20260430083320 8648dedb ada.strings.fixed%s
+D a-strmap.ads		20260430083320 f7e6ca10 ada.strings.maps%s
+D a-strsea.ads		20260430083320 18c3c634 ada.strings.search%s
+D a-sttebu.ads		20260430083320 f1ad67a2 ada.strings.text_buffers%s
+D a-strunb.ads		20260430083320 8d6ccba7 ada.strings.unbounded%s
+D a-stuten.ads		20260430083320 c6ced0ae ada.strings.utf_encoding%s
+D a-tags.ads		20260430083320 2dbf449c ada.tags%s
+D a-unccon.ads		20260430083320 0e9b276f ada.unchecked_conversion%s
+D bwg_app_common.ads	20261211165054 46cedae1 bwg_app_common%s
+D bwg_app_common.adb	20261211164504 27d5bed4 bwg_app_common%b
+D bwg_types.ads		20261211153810 c3e0bda7 bwg_types%s
+D interfac.ads		20260430083320 9111f9c1 interfaces%s
+D i-c.ads		20260430083320 dbdd3be7 interfaces.c%s
+D i-cstrin.ads		20260430083320 49eced87 interfaces.c.strings%s
+D system.ads		20260430083320 898beeee system%s
+D s-atacco.ads		20260430083320 5868e3ba system.address_to_access_conversions%s
+D s-atocou.ads		20260430083320 dc18efc3 system.atomic_counters%s
+D s-atopri.ads		20260430083320 e19c1d89 system.atomic_primitives%s
+D s-exctab.ads		20260430083320 91bef6ef system.exception_table%s
+D s-finpri.ads		20260430083320 5970d55a system.finalization_primitives%s
+D s-finroo.ads		20260430083320 0a7c3ed4 system.finalization_root%s
+D s-imagei.ads		20260430083320 11a376a2 system.image_i%s
+D s-imgint.ads		20260430083320 86836590 system.img_int%s
+D s-imglli.ads		20260430083320 29d6e8e4 system.img_lli%s
+D s-multip.ads		20260430083320 38ac9f73 system.multiprocessors%s
+D s-osinte.ads		20260430083320 35a74841 system.os_interface%s
+D s-oslock.ads		20260430083320 88eb514b system.os_locks%s
+D s-parame.ads		20260430083320 a1aeab5c system.parameters%s
+D s-putima.ads		20260430083320 1b989439 system.put_images%s
+D s-retsta.ads		20260430083320 0f6b06cb system.return_stack%s
+D s-secsta.ads		20260430083320 578279f5 system.secondary_stack%s
+D s-soflin.ads		20260430083320 5d88fdea system.soft_links%s
+D s-stache.ads		20260430083320 0b81c1fe system.stack_checking%s
+D s-stausa.ads		20260430083320 f470ae2d system.stack_usage%s
+D s-stalib.ads		20260430083320 1c9580f6 system.standard_library%s
+D s-stoele.ads		20260430083320 ccded4e8 system.storage_elements%s
+D s-stratt.ads		20260430083320 80b8dafb system.stream_attributes%s
+D s-tasinf.ads		20260430083320 601f6b72 system.task_info%s
+D s-taspri.ads		20260430083320 af22d192 system.task_primitives%s
+D s-taskin.ads		20260430083320 e3b5765b system.tasking%s
+D s-taprob.ads		20260430083320 acd6094d system.tasking.protected_objects%s
+D s-traent.ads		20260430083320 c81cbf8c system.traceback_entries%s
+D s-unstyp.ads		20260430083320 fa2a7f59 system.unsigned_types%s
+D s-win32.ads		20260430083320 f77987dc system.win32%s
+G a e
+G c Z s b [request_cancel bwg_app_common__cancel_token 12 17 none]
+G c Z s b [reset bwg_app_common__cancel_token 13 17 none]
+G c Z s b [is_cancelled bwg_app_common__cancel_token 14 16 none]
+G c Z s b [cancel_token__request_cancelN bwg_app_common 12 7 none]
+G c Z s b [cancel_token__request_cancelP bwg_app_common 12 7 none]
+G c Z s b [cancel_token__resetN bwg_app_common 13 7 none]
+G c Z s b [cancel_token__resetP bwg_app_common 13 7 none]
+G c Z s b [cancel_token__is_cancelledN bwg_app_common 14 7 none]
+G c Z s b [cancel_token__is_cancelledP bwg_app_common 14 7 none]
+G c Z s b [trim bwg_app_common 30 13 none]
+G c Z s b [pad2 bwg_app_common 31 13 none]
+G c Z s b [format_duration bwg_app_common 32 13 none]
+G c Z s b [strip_extension bwg_app_common 33 13 none]
+G c Z s b [has_wav_extension bwg_app_common 34 13 none]
+G c Z s b [paths_equal_windows bwg_app_common 35 13 none]
+G c Z s s [cancel_tokenVIP bwg_app_common 11 4 none]
+G c Z s s [convert_resultDI bwg_app_common 21 9 none]
+G c Z s s [convert_resultDA bwg_app_common 21 9 none]
+G c Z s s [convert_resultDF bwg_app_common 21 9 none]
+G c Z s s [convert_resultIP bwg_app_common 21 9 none]
+X 1 ada.ads
+18K9*Ada 22e8 20|4r6 4r33 21|3r6 4r6 5r6 29r14 29r41 57r33 74r34 85r14 85r53
+X 3 a-charac.ads
+16K13*Characters 18e19 21|3r10 74r38 85r18 85r57
+X 4 a-chahan.ads
+43K24*Handling 454e28 21|3w21 74r49 85r29 85r68
+274V13*To_Lower{string} 21|74s58 85s38 85s77
+X 6 a-direct.ads
+76K13*Directories 524e20 21|4w10 57r37
+245V13*Simple_Name{string} 21|57s49
+X 11 a-string.ads
+16K13*Strings 35e16 20|4r10 4r37 21|5r10 29r18 29r45
+33n37*Both{33E9} 21|29r53
+X 12 a-strfix.ads
+49K21*Fixed 1390e22 21|5w18 29r26
+1133V13*Trim{string} 21|29s32
+X 16 a-strunb.ads
+91K21*Unbounded 1641e26 20|4w18 4r45
+105R9*Unbounded_String<8|43R9> 1620e15 20|26r28 27r28
+109r4*Null_Unbounded_String{105R9} 20|26r48 27r48
+X 20 bwg_app_common.ads
+7K9*Bwg_App_Common 37l5 37e19 21|8b14 88l5 88t19
+9E9*Export_Format 9e48
+9n27*Fmt_Gnaural{9E9}
+9n40*Fmt_Wav{9E9}
+11W19*Cancel_Token 16E7 17l8 17e20 19r43 21|10b19 25l8 25t20
+12U17 Request_Cancel 21|11b17 14l11 14t25
+13U17 Reset 21|16b17 19l11 19t16
+14V16 Is_Cancelled{boolean} 21|21b16 24l11 24t23
+16b7 Cancelled{boolean} 21|13r10 18r10 23r17
+19P9*Cancel_Token_Access(11W19)
+21R9*Convert_Result 28e14
+22b7*Ok{boolean}
+23b7*Was_Cancelled{boolean}
+24b7*Has_Unrendered_Bg{boolean}
+25b7*Truncated_Points{boolean}
+26r7*Detail{16|105R9}
+27r7*Err_Text{16|105R9}
+30V13*Trim{string} 30>19 21|27b13 30l8 30t12 33s30 47s38 50s17 52s17
+30a19 S{string} 21|27b19 29r38
+31V13*Pad2{string} 31>19 21|32b13 40l8 40t12
+31i19 N{positive} 21|32b19 33r52 35r10
+32V13*Format_Duration{string} 32>30 21|42b13 54l8 54t23
+32i30 Ms{22|182I12} 21|42b30 44r40
+33V13*Strip_Extension{string} 33>30 21|56b13 71l8 71t23
+33a30 Path{string} 21|56b30 57r62
+34V13*Has_Wav_Extension{boolean} 34>32 21|73b13 78l8 78t25
+34a32 Path{string} 21|73b32 74r68
+35V13*Paths_Equal_Windows{boolean} 35>34 35>37 21|80b13 86l8 86t27
+35a34 A{string} 21|80b34 82r10 85r48
+35a37 B{string} 21|80b37 82r22 85r87
+X 21 bwg_app_common.adb
+33a7 S{string} 36r23 38r17
+44i7 Total_Sec{22|12I12} 45r35 46r35
+45i7 Mins{22|12I12} 50r34 52r34
+46i7 Secs{22|12I12} 47r55 49r10
+47a7 Sec_Str{string} 50r50 52r49
+57a7 Base{string} 60r24 61r13 66r16 67r17 67r23 69r17
+58i7 Dot{natural} 62m13 66r10 67r37
+60i11 I{integer} 61r19 62r20
+74a7 Lower{string} 76r14 77r18 77r25 77r43
+X 22 bwg_types.ads
+5K9*Bwg_Types 20|5w6 5r33 22|245e14
+12I12*I64{23|68I9} 21|44r28 44r35 45r28 46r28 47r44 50r23 52r23
+182I12*Duration_Ms_T{12I12} 20|32r35 21|42r35
+X 23 interfac.ads
+47K9*Interfaces 21|6w6 43r11 23|247e15
+68I9*Integer_64<long_long_integer>
+X 45 s-stausa.ads
+206U14*Initialize 207i<c,__gnat_stack_usage_initialize>22
+265U14*Output_Results 269i<c,__gnat_stack_usage_output_results>22
+

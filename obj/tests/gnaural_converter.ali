@@ -1,0 +1,346 @@
+V "GNAT Lib v16"
+A -O2
+A -gnatA
+A -gnat2022
+A -gnata
+A -gnatwa
+A -gnatw.X
+A -gnatwC
+A -fstack-check=specific
+A -mtune=generic
+A -march=x86-64
+P ZX
+
+RN
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_ASPECT_SPECIFICATIONS
+RV NO_IMPLEMENTATION_ATTRIBUTES
+RV NO_IMPLEMENTATION_PRAGMAS
+RV NO_IMPLICIT_LOOPS
+
+U gnaural_converter%b	gnaural_converter.adb	0f75c125 NE OO PK
+W bwg_curve_math%s	bwg_curve_math.adb	bwg_curve_math.ali
+W interfaces%s		interfac.ads		interfac.ali
+Z system.assertions%s	s-assert.adb		s-assert.ali
+
+U gnaural_converter%s	gnaural_converter.ads	9372ca6c EE NE OO PK
+W bwg_types%s		bwg_types.ads		bwg_types.ali
+W interfaces%s		interfac.ads		interfac.ali
+
+D ada.ads		20260430083320 76789da1 ada%s
+D a-assert.ads		20260430083320 ba465f5c ada.assertions%s
+D a-unccon.ads		20260430083320 0e9b276f ada.unchecked_conversion%s
+D bwg_curve_math.ads	20261211153810 f0f5f796 bwg_curve_math%s
+D bwg_types.ads		20261211153810 c3e0bda7 bwg_types%s
+D gnaural_converter.ads	20261211165510 c1838e0a gnaural_converter%s
+D gnaural_converter.adb	20261211165510 af124178 gnaural_converter%b
+D interfac.ads		20260430083320 9111f9c1 interfaces%s
+D system.ads		20260430083320 898beeee system%s
+D s-assert.ads		20260430083320 9c4520c7 system.assertions%s
+D s-exctab.ads		20260430083320 91bef6ef system.exception_table%s
+D s-stalib.ads		20260430083320 1c9580f6 system.standard_library%s
+G a e
+G c Z s b [convert_preset gnaural_converter 12 14 none]
+G c Z s b [preset_duration_ms gnaural_converter 26 13 none]
+G c Z b b [Tstage_x_arrayBIP gnaural_converter 11 4 none]
+G c Z b b [voice_specIP gnaural_converter 15 9 none]
+G c Z b b [Tvoice_spec_arrayBIP gnaural_converter 20 4 none]
+G c Z b b [copy_name_literal gnaural_converter 22 14 none]
+G c Z b b [make_voice_label gnaural_converter 33 14 none]
+G c Z b b [stage_duration_ms gnaural_converter 44 13 none]
+G c Z b b [insert_sorted_unique gnaural_converter 86 14 none]
+G c Z b b [collect_curve_breakpoints gnaural_converter 128 14 none]
+G c Z b b [collect_stage_breakpoints gnaural_converter 172 14 none]
+G c Z b b [sample_voice_at gnaural_converter 212 14 none]
+G c Z b b [reset_schedule gnaural_converter 288 14 none]
+G r c none [sample_voice_at gnaural_converter 212 14 none] [eval_curve bwg_curve_math 9 13 none]
+G r c none [sample_voice_at gnaural_converter 212 14 none] [clamp_volume bwg_curve_math 17 13 none]
+G r c none [sample_voice_at gnaural_converter 212 14 none] [clamp_base_freq bwg_curve_math 21 13 none]
+G r c none [sample_voice_at gnaural_converter 212 14 none] [clamp_beat_freq bwg_curve_math 25 13 none]
+X 4 bwg_curve_math.ads
+5K9*Bwg_Curve_Math 28e19 7|4w6 4r26
+9V13*Eval_Curve{5|10I12} 7|230s45 231s45 238s54 239s54 248s54 249s54 266s42
+. 267s42 277s42 278s42
+13V13*Curve_Has_Nonzero{boolean} 7|351s19 352s26 359s16 360s23 367s25 368s33
+17V13*Clamp_Volume{5|179I12} 7|233s32 234s32 269s29 270s29 280s29 281s29
+21V13*Clamp_Base_Freq{5|181I12} 7|243s37 251s37
+25V13*Clamp_Beat_Freq{5|180I12} 7|244s37 252s37
+X 5 bwg_types.ads
+5K9*Bwg_Types 245e14 6|4w6 4r22
+10I12*I32{8|65I9}
+11M12*U32{8|92M9} 7|46r22 58r26 418r28
+12I12*I64{8|68I9} 7|47r25 48r53 57r17 67r28 67r35 68r28 70r68 71r21 72r28
+. 223r22 223r29 230r33 230r40 231r33 231r40 238r42 238r49 239r42 239r49 248r42
+. 248r49 249r42 249r49 266r30 266r37 267r30 267r37 277r30 277r37 278r30 278r37
+. 331r21 428r22 434r31 434r38 435r31 438r21 439r24 440r31 508r39 512r92 518r58
+. 519r64 520r46 520r60 521r58
+15N4*Max_Name_Len 7|23r30
+18I12*Name_Length{natural}
+19A12*Name_Buffer{string}<integer>
+21R9*Bounded_Name 24e14 7|22r57 33r63
+22a7*Data{19A12} 7|26m15 29m14 293m35 303m40
+23i7*Len{18I12} 7|26m40 293m60 303m65 366r39
+26I12*Desc_Length{natural}
+27A12*Desc_Buffer{string}<integer>
+30a7*Data{27A12} 7|294m35
+31i7*Len{26I12} 7|294m60
+41N4*Max_Repeat_Count 7|62r12
+42N4*Max_Multi_Stage_Repeats 7|60r12 437r58 438r26 495r46 496r24
+43N4*Max_Single_Stage_Loops 7|422r25 423r34
+45I12*Stage_Count{natural}
+46I12*Stage_Index{positive} 7|470r34
+47I12*Voice_Count{natural} 7|328r21
+48I12*Voice_Index{positive} 7|17r19 33r40 324r28
+50I12*Curve_Point_Count{natural}
+52I12*Curve_X{integer} 7|11r51 89r19 162r62 215r26 516r58 517r58
+53I12*Curve_Shape{integer}
+55R9*Bwg_Point 59e14 7|148r30 149r30
+56i7*Value{10I12} 7|152r30 152r42
+57i7*X{52I12} 7|140r61 153r30 153r37 154r30 154r37 158r55 158r62 159r55 161r37
+. 161r57
+58i7*Shape{53I12} 7|151r22
+61A9*Bwg_Point_Array(55R9)<integer>
+63R9*Bwg_Curve 67e14 7|129r19
+64i7*Count{50I12} 7|138r27 144r16 145r30
+65b7*Split_LR{boolean} 7|194r35 236r35
+66a7*Points{61A9} 7|140r50 148r49 149r49
+70R9*Bwg_Voice_Curves 80e14 7|190r23 229r24
+71r7*Beat_Freq{63R9} 7|192r48 249r68
+72r7*Pitch_Left{63R9} 7|193r48 194r24 236r24 238r68 248r68
+73r7*Pitch_Right{63R9} 7|195r51 239r68
+74r7*Vol_Left{63R9} 7|197r48 230r59 351r52
+75r7*Vol_Right{63R9} 7|198r48 231r59 352r59
+82A9*Bwg_Voice_Array(70R9)<integer>
+84R9*Bwg_Stage 99e14 7|44r40 173r19 213r26 344r18 490r30
+85i7*Num_Voices{47I12} 7|188r40 227r40 346r19 347r33 350r30
+86m7*Duration_Centimin{11M12} 7|46r35
+87m7*Repeat_Count{11M12} 7|69r37 70r40 71r44 418r53 436r40 437r43 439r47
+. 494r31 495r31 497r40
+88r7*Bg_Vol_Left{63R9} 7|207r46 277r60 367r47
+89r7*Bg_Vol_Right{63R9} 7|208r46 278r60 368r55
+90r7*Noise_Vol_Left{63R9} 7|203r46 266r60 359r38
+91r7*Noise_Vol_Right{63R9} 7|204r46 267r60 360r45
+98a7*Voices{82A9} 7|190m54 229m55 351r41 352r48
+101A9*Bwg_Stage_Array(84R9)<integer>
+104m4*Bg_Id_Wav{11M12} 7|365r31
+106R9*Bwg_Preset 114e14 6|13r26 27r30 7|54r30 317r26
+107r7*Name{21R9} 7|412r38
+108r7*Description{29R9} 7|413r38
+109i7*Num_Stages{45I12} 7|59r50 64r28 330r48 335r17 341r28 342r45 431r31
+. 470r56 485r34 486r51
+111m7*Bg_Id{11M12} 7|365r23
+112r7*Bg_Name{21R9} 7|366r31 482r62
+113a7*Stages{101A9} 7|67r66 69r26 70r29 71r33 344m43 418r42 428r53 434r69
+. 436r29 437r32 439r36 490m55 575r44
+171N4*Max_Gnaural_Voices 7|221r31 390r41 395r42 463r71
+172N4*Max_Entries_Per_Voice 7|465r54 487r50 506r59 513r68 529r54 564r48
+174I12*Gnaural_Voice_Count{natural} 7|323r21
+175I12*Gnaural_Voice_Index{positive} 7|20r36 300r17
+176I12*Gnaural_Entry_Count{natural} 7|469r25
+177I12*Gnaural_Entry_Index{positive} 7|305r20
+179I12*Volume_Bps{integer} 7|217r30 218r30 523r49 524r49 566r30 567r30
+180I12*Freq_MHz{12I12} 7|219r30 525r49 568r30
+181I12*Base_Freq_MHz_T{12I12} 7|220r30 526r49 569r30
+182I12*Duration_Ms_T{12I12} 6|28r55 7|44r58 50r14 55r55 65r62 73r24 73r54
+. 76r24 77r25 83r14 432r71 441r27 441r57 444r30 445r31 458r37 491r39 546r60
+186n7*Voice_Binaural{185E9} 7|302r39 475r48
+187n7*Voice_Pink_Noise{185E9} 7|478r48
+188n7*Voice_Audio_File{185E9} 7|481r55
+197R9*Gnaural_Entry 203e14 7|570r39 571r39
+198i7*Duration_Ms{182I12} 7|307m16 546m43 590r46 591m61 592r31 595m25
+199i7*Vol_Left_Bps{179I12} 7|308m16 547m43 585r39 596m25
+200i7*Vol_Right_Bps{179I12} 7|309m16 548m43 586r47 597m25
+201i7*Beat_Freq_MHz{180I12} 7|310m16 549m43 587r49 598m25
+202i7*Base_Freq_MHz{181I12} 7|311m16 550m43 588r49 599m25
+205A9*Gnaural_Entry_Array(197R9)<integer>
+208i7*Id{natural} 7|301m24 472m34
+209e7*Kind{185E9} 7|302m24 475m40 478m40 481m40
+210r7*Description{21R9} 7|303m24 476m74 479m85 482m40
+211i7*Entry_Count{176I12} 7|304m24 604m34
+212a7*Entries{205A9} 7|306m27 545m61 570r77 571r77 591m43 594m43
+215A9*Gnaural_Voice_Array(207R9)<integer>
+217R9*Gnaural_Schedule 226e14 6|15r33 7|288r41 319r33
+218r7*Title{21R9} 7|293m9 412m16
+219r7*Description{29R9} 7|294m9 413m16
+220i7*Total_Time_Ms{182I12} 6|20r40 7|295m9 458m16
+221i7*Loops{positive} 7|296m9 421m25 423m25 425m25 430m19
+222i7*Voice_Count{174I12} 6|19r31 7|297m9 414m16
+223i7*Total_Entry_Count{natural} 7|298m9 459m16 465r22 605m22 605r58
+224b7*Breakpoints_Truncated{boolean} 7|290r25 299m9 503m57
+225a7*Voices{215A9} 7|301m12 302m12 303m12 304m12 306m15 472m22 475m28 476m62
+. 478m28 479m73 481m28 482m28 545m49 570r65 571r65 591m31 594m31 604m22
+238E9*Convert_Status 243e32 6|16r30 7|320r30
+239n7*Convert_Ok{238E9} 6|18r32 7|609r17
+240n7*Convert_No_Stages{238E9} 7|336r20
+241n7*Convert_No_Voices{238E9} 7|401r20
+242n7*Convert_Zero_Duration{238E9} 7|454r20
+243n7*Convert_Too_Many_Entries{238E9} 7|530r53
+X 6 gnaural_converter.ads
+6K9*Gnaural_Converter 31l5 31e22 7|6b14 612l5 612t22
+12U14*Convert_Preset 13>7 14>7 15=7 16<7 7|316b14
+13r7 Preset{5|106R9} 7|317b7 330r41 335r10 341r21 342r38 344r36 365r16 366r24
+. 412r31 413r31 418r35 428r46 431r24 434r62 436r22 437r25 439r29 470r49 482r55
+. 485r27 486r44 490r48 575r37
+14b7 Normalize_Volume{boolean} 7|318b7 405r10
+15r7 Schedule{5|217R9} 19r22 20r31 7|319b7 333m23 412m7 413m7 414m7 421m16
+. 423m16 425m16 430m10 458m7 459m7 465r13 472m13 475m19 476m53 476r53 478m19
+. 479m64 479r64 481m19 482m19 503m48 503r48 545m40 570r56 571r56 591m22 594m22
+. 604m13 605m13 605r49
+16e7 Status{5|238E9} 18r23 7|320b7 336m10 401m10 454m10 530m43 609m7
+26V13*Preset_Duration_Ms{5|182I12} 27>7 28>7 7|53b13 84l8 84t26
+27r7 Preset{5|106R9} 7|54b7 59r43 64r21 67r59 69r19 70r22 71r26
+28b7 For_Gnaural_Schedule{boolean} 7|55b7 59r13
+X 7 gnaural_converter.adb
+8N4 Max_Stage_X_Points 9r48 10r49 102r20 113r19 120r79
+9I12 Stage_X_Count{natural} 88r26 131r26 176r23 499r30
+10I12 Stage_X_Index{positive} 11r33 94r13
+11A9 Stage_X_Array(5|52I12)<integer> 87r26 130r26 175r23 498r30
+13E9 Voice_Spec_Kind 13e77 16r19
+13n29 Spec_Binaural{13E9} 16r38 187r15 226r15 322r53 380r43 387r32 474r21
+13n44 Spec_Pink_Noise{13E9} 202r15 264r15 392r40 477r21
+13n61 Spec_Audio_File{13E9} 206r15 275r15 397r40 480r21
+15R9 Voice_Spec 18e14 20r60 174r19 214r26 468r34
+16e7*Kind{13E9} 186r17 225r17 380m35 387m24 392m32 397m32 473r23
+17i7*Bwg_Voice{5|48I12} 188r21 190r67 227r21 229r68 380m58 387m47 392m57
+. 397m57 476r42
+20A9 Voice_Spec_Array(15R9)<integer> 322r21
+22U14 Copy_Name_Literal 22b14 22>33 22<47 31l8 31t25 38s10 40s10 479s19
+22a33 Src{string} 23r16 26r47 27r16 28r38 29r24 29r42
+22r47 Dst{5|21R9} 26m7 29m10
+27i11 I{integer} 28r33 29r20 29r47
+33U14 Make_Voice_Label 33b14 33>32 33<53 42l8 42t24 476s19
+33i32 V_Num{5|48I12} 35r13 35r75 37r10
+33r53 Dst{5|21R9} 38m47 40m54
+34e7 Digit1{character} 40r46
+44V13 Stage_Duration_Ms{5|182I12} 44b13 44>32 51l8 51t25 67s40 428s27 434s43
+. 491s56
+44r32 Stage{5|84R9} 46r29
+46m7 Raw{5|11M12} 48r13 48r58
+47i7 Capped{5|12I12} 50r29
+57i7 Total{5|12I12} 65r33 65r53 76r16 77m16 79m16 79r25 83r29
+58m7 Rep_Cap{5|11M12} 70r55 70r73
+64i11 S{integer} 67r74 69r34 70r37 71r41
+67i13 SD{5|12I12} 73r19 74r21
+68i13 Rep{5|12I12} 73r45 74r26
+72i13 Add{5|12I12} 76r45 79r33
+86U14 Insert_Sorted_Unique 86b14 87=7 88=7 89>7 90=7 140s10 162s28 183s7
+. 184s7
+87a7 Arr{11A9} 99r13 101r16 121m10 121r25 124m7
+88i7 Count{9I12} 92r19 92r28 97r21 113r10 119r31 120r56 120r71 125m7 125r20
+89i7 Val{5|52I12} 99r23 101r26 124r20
+90b7 Truncated{boolean} 105m16 114m10
+94i7 Pos{10I12} 98r33 103m16 119r24 120r38 124r12
+97i11 I{integer} 98r40 99r18 101r21 102r16 103r23
+119i11 J{integer} 120r33 120r51 121r15 121r30
+128U14 Collect_Curve_Breakpoints 128b14 129>7 130=7 131=7 132=7 192s19 193s19
+. 195s22 197s19 198s19 203s13 204s13 207s13 208s13
+129r7 Curve{5|63R9} 138r21 140r44 144r10 145r24 148r43 149r43
+130a7 Arr{11A9} 140m32 162m50
+131i7 Count{9I12} 134r19 134r28 139r33 139r42 140m37 146r36 146r45 162m55
+132b7 Truncated{boolean} 140m64 162m77
+136N7 Sub_Divs 156r36 159r75
+138i11 K{integer} 140r58
+145i14 K{integer} 148r57 149r57
+148r16 P0{5|55R9} 151r19 152r27 153r34 154r34 158r59 159r52 161r34
+149r16 P1{5|55R9} 152r39 153r27 154r27 158r52 161r54
+156i23 Step{integer} 159r67
+158i25 Span{integer} 159r60
+159i25 Mid{integer} 161r28 161r48 162r71
+172U14 Collect_Stage_Breakpoints 172b14 173>7 174>7 175<7 176<7 177=7 210l8
+. 210t33 502s22
+173r7 Stage{5|84R9} 188r34 190r48 203r40 204r40 207r40 208r40
+174r7 Spec{15R9} 186r12 188r16 190r62
+175a7 Arr{11A9} 181m7 183m29 184m29 192m59 193m60 195m64 197m58 198m59 203m62
+. 204m63 207m59 208m60
+176i7 Count{9I12} 182m7 183m34 184m34 192m64 193m65 195m69 197m63 198m64
+. 203m67 204m68 207m64 208m65
+177b7 Truncated{boolean} 183m44 184m49 192m71 193m72 195m76 197m70 198m71
+. 203m74 204m75 207m71 208m72
+190r19 V{5|70R9} 192r46 193r46 194r22 195r49 197r46 198r46
+212U14 Sample_Voice_At 212b14 213>7 214>7 215>7 216>7 217<7 218<7 219<7 220<7
+. 286l8 286t23 534s40 574s19
+213r7 Stage{5|84R9} 227r34 229r49 266r54 267r54 277r54 278r54 535r43 575r22
+214r7 Spec{15R9} 225r12 227r16 229r63 536r43 576r22
+215i7 X{5|52I12} 230r69 231r70 238r80 239r81 248r80 249r79 266r76 267r77
+. 277r73 278r74 537r43 577r22
+216i7 Vol_Divisor{positive} 221r16 223r34 538r43 578r22
+217i7 Vol_Left{5|179I12} 233m19 258m16 269m16 280m16 539r43 579r22
+218i7 Vol_Right{5|179I12} 234m19 259m16 270m16 281m16 540r43 580r22
+219i7 Beat_MHz{5|180I12} 244m25 252m25 261m16 272m16 283m16 541r43 581r22
+220i7 Base_MHz{5|181I12} 243m25 251m25 260m16 271m16 282m16 542r43 582r22
+223i7 Div{5|12I12} 230r75 231r76 266r82 267r83 277r79 278r80
+229r19 V{5|70R9} 230r57 231r57 236r22 238r66 239r66 248r66 249r66
+230i19 VL{5|12I12} 233r46
+231i19 VR{5|12I12} 234r46
+238i25 L_MHz{5|12I12} 243r55 244r54
+239i25 R_MHz{5|12I12} 243r63 244r62
+248i25 P_MHz{5|12I12} 251r54
+249i25 B_MHz{5|12I12} 252r54
+266i16 VL{5|12I12} 269r43
+267i16 VR{5|12I12} 270r43
+277i16 VL{5|12I12} 280r43
+278i16 VR{5|12I12} 281r43
+288U14 Reset_Schedule 288b14 288=30 333s7
+288r30 S{5|217R9} 290r23 293m7 294m7 295m7 296m7 297m7 298m7 299m7 301m10
+. 302m10 303m10 304m10 306m13
+300i11 VI{5|175I12} 301r20 302r20 303r20 304r20 306r23
+305i14 EI{5|177I12} 306r36
+322a7 Specs{20A9} 380m13 387m10 392m10 397m10 468r48
+323i7 Num_Specs{5|174I12} 377r33 379m13 379r26 380r20 386m10 390r29 391m10
+. 391r23 392r17 395r30 396m10 396r23 397r17 400r10 406r21 414r31 462r22 463r39
+. 463r58
+324a7 Voice_Used(boolean) 354m19 378r13
+325b7 Any_Binaural{boolean} 355m19 385r14
+326b7 Has_Noise{boolean} 362m16 385r40 390r10
+327b7 Has_Bg_Wav{boolean} 370m16 385r63 395r10
+328i7 Max_Voices{5|47I12} 346r32 347m16 376r21 385r83
+329i7 Vol_Div{positive} 406m10 408m10 538r58 578r37
+330b7 Single_Stg{boolean} 416r10 493r25
+331i7 Total_Ms{5|12I12} 428m10 432r36 432r59 444r19 445m19 447m19 447r31
+. 453r10 458r52
+341i11 S{integer} 342r33 344r51
+344r13 St{5|84R9} 346r16 347r30 350r27 351r38 352r45 359r35 360r42 367r44
+. 368r52
+350i17 V{integer} 351r49 352r56 354r31
+376i11 V{integer} 377r45 378r25 380r71
+418m13 Rep{5|11M12} 420r16 422r19 425r44
+431i14 S{integer} 434r77 436r37 437r40 439r44
+434i16 SD{5|12I12} 441r22 442r24
+435i16 Rep{5|12I12} 441r48 442r29
+440i16 Add{5|12I12} 444r51 447r42
+462i11 VI{integer} 463r33 465r44 468r55 472r30 472r40 475r36 476r70 478r36
+. 479r81 481r36 482r36 545r57 570r73 571r73 591r39 594r39 604r30
+468r13 Spec{15R9} 473r18 476r37 503r29 536r58 576r37
+469i13 E_Count{5|176I12} 487r39 506r48 513r57 529r43 544m40 544r51 545r70
+. 564r16 564r38 571r86 591r52 593m22 593r33 594r52 604r49 605r78
+470i13 Last_Stg{5|46I12} 575r52
+485i17 S{integer} 486r39 490r63
+490r19 St{5|84R9} 491r75 494r28 495r28 497r37 503r25 535r58
+491i19 SD_Ms{5|182I12} 501r22 512r97 519r69 520r51
+492i19 Unroll{positive} 505r36
+498a19 Xs{11A9} 503m35 516r69 517r69
+499i19 X_Count{9I12} 503m39 510r31 511r45 519r47
+505i26 R{integer}
+508i28 Cur_T_Ms{5|12I12} 512r57 512r80 522r55 522r81 551m40
+511i35 K{integer} 516r73 517r73 519r43
+516i37 X_Start{5|52I12} 537r58
+517i37 X_End{5|52I12} 520r65
+518i37 Next_T_Ms{5|12I12} 522r43 522r69 551r52
+521i37 Seg_Ms{5|12I12} 528r40 546r75
+523i37 VL{5|179I12} 539m58 547r60
+524i37 VR{5|179I12} 540m58 548r60
+525i37 Beat{5|180I12} 541m58 549r60
+526i37 Base{5|181I12} 542m58 550r60
+566i19 End_VL{5|179I12} 579m37 585r21 596r42
+567i19 End_VR{5|179I12} 580m37 586r29 597r42
+568i19 End_Beat{5|180I12} 581m37 587r29 598r42
+569i19 End_Base{5|181I12} 582m37 588r29 599r42
+570r19 First_E{5|197R9} 585r31 586r39 587r41 588r41
+571r19 Last_E{5|197R9} 590r39 592r24
+572b19 Differs{boolean} 584m19 590r22
+X 8 interfac.ads
+47K9*Interfaces 6|3w6 3r27 7|3w6 3r26 8|247e15
+65I9*Integer_32<integer>
+68I9*Integer_64<long_long_integer> 6|3r38
+92M9*Unsigned_32
+

@@ -9,15 +9,17 @@ A -gnatwC
 A -fstack-check=specific
 A -mtune=generic
 A -march=x86-64
-P SS ZX
+P DB SS ZX
 
 RN
 RV NO_ALLOCATORS
+RV NO_ENUMERATION_MAPS
 RV NO_EXCEPTION_HANDLERS
 RV NO_EXCEPTIONS
 RV NO_IO
 RV NO_IMPLICIT_CONDITIONALS
 RV NO_LOCAL_ALLOCATORS
+RV NO_NESTED_FINALIZATION
 RV NO_SECONDARY_STACK
 RV NO_STANDARD_STORAGE_POOLS
 RV NO_UNCHECKED_DEALLOCATION
@@ -25,19 +27,32 @@ RV NO_DEFAULT_INITIALIZATION
 RV NO_DYNAMIC_SIZED_OBJECTS
 RV NO_IMPLEMENTATION_ASPECT_SPECIFICATIONS
 RV NO_IMPLEMENTATION_PRAGMAS
+RV MAX_ENTRY_QUEUE_LENGTH=1+
 
-U bwg_file_io%b		bwg_file_io.adb		ad3c6f7d NE OO PK
+U bwg_file_io%b		bwg_file_io.adb		fa6ea635 NE OO PK
 W ada%s			ada.ads			ada.ali
 W ada.directories%s	a-direct.adb		a-direct.ali
+Z ada.exceptions%s	a-except.adb		a-except.ali
 W ada.streams%s		a-stream.adb		a-stream.ali
 W ada.streams.stream_io%s  a-ststio.adb		a-ststio.ali
+W ada.strings%s		a-string.ads		a-string.ali
 Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W ada.strings.unbounded%s  a-strunb.adb		a-strunb.ali
+Z ada.tags%s		a-tags.adb		a-tags.ali
 W ada.unchecked_deallocation%s
+W gnaural_converter%s	gnaural_converter.adb	gnaural_converter.ali
 W gnaural_xml%s		gnaural_xml.adb		gnaural_xml.ali
 W interfaces%s		interfac.ads		interfac.ali
+Z system%s		system.ads		system.ali
+Z system.finalization_primitives%s  s-finpri.adb  s-finpri.ali
+Z system.img_int%s	s-imgint.ads		s-imgint.ali
+Z system.img_lli%s	s-imglli.ads		s-imglli.ali
 Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+Z system.soft_links%s	s-soflin.adb		s-soflin.ali
+Z system.standard_library%s  s-stalib.adb	s-stalib.ali
 
-U bwg_file_io%s		bwg_file_io.ads		0c19977a EE NE OO PK
+U bwg_file_io%s		bwg_file_io.ads		89bc21d8 EE NE OO PK
+W bwg_app_common%s	bwg_app_common.adb	bwg_app_common.ali
 W bwg_types%s		bwg_types.ads		bwg_types.ali
 W bwg_wav_synth%s	bwg_wav_synth.adb	bwg_wav_synth.ali
 
@@ -60,21 +75,31 @@ D a-stuten.ads		20260430083320 c6ced0ae ada.strings.utf_encoding%s
 D a-tags.ads		20260430083320 2dbf449c ada.tags%s
 D a-unccon.ads		20260430083320 0e9b276f ada.unchecked_conversion%s
 D a-uncdea.ads		20260430083320 c3a8ac65 ada.unchecked_deallocation%s
-D bwg_file_io.ads	20261125173810 36364ead bwg_file_io%s
-D bwg_file_io.adb	20261125173826 a3c4b084 bwg_file_io%b
-D bwg_types.ads		20261125173606 e4f50fed bwg_types%s
-D bwg_wav_synth.ads	20261125175316 dedad63a bwg_wav_synth%s
-D gnaural_xml.ads	20261123235032 f4f72f7b gnaural_xml%s
+D bwg_app_common.ads	20261211165054 46cedae1 bwg_app_common%s
+D bwg_file_io.ads	20261211164504 5e7d490b bwg_file_io%s
+D bwg_file_io.adb	20261211164504 1971f8f0 bwg_file_io%b
+D bwg_types.ads		20261211153810 c3e0bda7 bwg_types%s
+D bwg_wav_synth.ads	20261211154246 52ef0f95 bwg_wav_synth%s
+D gnaural_converter.ads	20261211165510 c1838e0a gnaural_converter%s
+D gnaural_xml.ads	20261211154036 3db4ec4c gnaural_xml%s
 D interfac.ads		20260430083320 9111f9c1 interfaces%s
 D i-c.ads		20260430083320 dbdd3be7 interfaces.c%s
+D i-cstrin.ads		20260430083320 49eced87 interfaces.c.strings%s
 D i-cstrea.ads		20260430083320 ffd01b9d interfaces.c_streams%s
 D system.ads		20260430083320 898beeee system%s
+D s-atacco.ads		20260430083320 5868e3ba system.address_to_access_conversions%s
 D s-atocou.ads		20260430083320 dc18efc3 system.atomic_counters%s
 D s-crtl.ads		20260430083320 823b6536 system.crtl%s
 D s-exctab.ads		20260430083320 91bef6ef system.exception_table%s
 D s-ficobl.ads		20260430083320 dc5161d4 system.file_control_block%s
 D s-finpri.ads		20260430083320 5970d55a system.finalization_primitives%s
 D s-finroo.ads		20260430083320 0a7c3ed4 system.finalization_root%s
+D s-imagei.ads		20260430083320 11a376a2 system.image_i%s
+D s-imgint.ads		20260430083320 86836590 system.img_int%s
+D s-imglli.ads		20260430083320 29d6e8e4 system.img_lli%s
+D s-memory.ads		20260430083320 18949c1a system.memory%s
+D s-multip.ads		20260430083320 38ac9f73 system.multiprocessors%s
+D s-osinte.ads		20260430083320 35a74841 system.os_interface%s
 D s-oslock.ads		20260430083320 88eb514b system.os_locks%s
 D s-parame.ads		20260430083320 a1aeab5c system.parameters%s
 D s-putima.ads		20260430083320 1b989439 system.put_images%s
@@ -82,154 +107,265 @@ D s-retsta.ads		20260430083320 0f6b06cb system.return_stack%s
 D s-secsta.ads		20260430083320 578279f5 system.secondary_stack%s
 D s-soflin.ads		20260430083320 5d88fdea system.soft_links%s
 D s-stache.ads		20260430083320 0b81c1fe system.stack_checking%s
+D s-stausa.ads		20260430083320 f470ae2d system.stack_usage%s
 D s-stalib.ads		20260430083320 1c9580f6 system.standard_library%s
+D s-stalib.adb		20260430083320 eb464a47 system.standard_library%b
 D s-stoele.ads		20260430083320 ccded4e8 system.storage_elements%s
 D s-stratt.ads		20260430083320 80b8dafb system.stream_attributes%s
+D s-tasinf.ads		20260430083320 601f6b72 system.task_info%s
+D s-taspri.ads		20260430083320 af22d192 system.task_primitives%s
+D s-taskin.ads		20260430083320 e3b5765b system.tasking%s
+D s-taprob.ads		20260430083320 acd6094d system.tasking.protected_objects%s
 D s-traent.ads		20260430083320 c81cbf8c system.traceback_entries%s
 D s-unstyp.ads		20260430083320 fa2a7f59 system.unsigned_types%s
 D s-win32.ads		20260430083320 f77987dc system.win32%s
 G a e
-G c Z s b [free_bytes bwg_file_io 10 14 none]
-G c Z s b [read_file_bytes bwg_file_io 13 14 none]
-G c Z s b [write_gnaural_file bwg_file_io 19 14 none]
-G c Z s b [write_wav_file bwg_file_io 25 14 none]
-G c Z b b [deallocate bwg_file_io 12 14 none]
-G c Z b b [write_chunk bwg_file_io 83 14 none]
-G c Z b b [write_raw_bytes bwg_file_io 142 14 none]
-G r c none [write_gnaural_file bwg_file_io 19 14 none] [format_schedule_header gnaural_xml 28 14 none]
-G r c none [write_gnaural_file bwg_file_io 19 14 none] [format_voice_header gnaural_xml 34 14 none]
-G r c none [write_gnaural_file bwg_file_io 19 14 none] [format_entry gnaural_xml 40 14 none]
-G r c none [write_wav_file bwg_file_io 25 14 none] [plan_wav_render bwg_wav_synth 69 14 none]
-G r c none [write_wav_file bwg_file_io 25 14 none] [make_wav_header bwg_wav_synth 79 13 none]
-G r c none [write_wav_file bwg_file_io 25 14 none] [init_synth bwg_wav_synth 75 14 none]
-G r c none [write_wav_file bwg_file_io 25 14 none] [render_wav_chunk bwg_wav_synth 83 14 none]
+G c Z s b [free_bytes bwg_file_io 11 14 none]
+G c Z s b [read_file_bytes bwg_file_io 15 14 none]
+G c Z s b [write_gnaural_file bwg_file_io 22 14 none]
+G c Z s b [write_wav_file bwg_file_io 29 14 none]
+G c Z s b [convert_preset_to_file bwg_file_io 39 14 none]
+G c Z b b [deallocate bwg_file_io 17 14 none]
+G c Z b b [try_delete_file bwg_file_io 27 14 none]
+G c Z b b [commit_temp_file bwg_file_io 38 14 none]
+G c Z b b [write_chunk bwg_file_io 132 14 none]
+G c Z b b [write_raw_bytes bwg_file_io 226 14 none]
+G r c none [write_gnaural_file bwg_file_io 22 14 none] [format_schedule_header gnaural_xml 33 14 none]
+G r c none [write_gnaural_file bwg_file_io 22 14 none] [format_voice_header gnaural_xml 40 14 none]
+G r c none [write_gnaural_file bwg_file_io 22 14 none] [format_entry gnaural_xml 48 14 none]
+G r c none [write_wav_file bwg_file_io 29 14 none] [plan_wav_render bwg_wav_synth 75 14 none]
+G r p none [write_wav_file bwg_file_io 29 14 none] [is_cancelled bwg_app_common__cancel_token 14 16 none]
+G r c none [write_wav_file bwg_file_io 29 14 none] [make_wav_header bwg_wav_synth 90 13 none]
+G r c none [write_wav_file bwg_file_io 29 14 none] [init_synth bwg_wav_synth 85 14 none]
+G r c none [write_wav_file bwg_file_io 29 14 none] [render_wav_chunk bwg_wav_synth 95 14 none]
+G r s wav_render_plan [convert_preset_to_file bwg_file_io 39 14 none] [wav_render_planIP bwg_wav_synth 36 9 none]
+G r k convert_result [convert_preset_to_file bwg_file_io 39 14 none] [convert_resultDF bwg_app_common 21 9 none]
+G r j convert_result [convert_preset_to_file bwg_file_io 39 14 none] [convert_resultDA bwg_app_common 21 9 none]
+G r p none [convert_preset_to_file bwg_file_io 39 14 none] [is_cancelled bwg_app_common__cancel_token 14 16 none]
+G r c none [convert_preset_to_file bwg_file_io 39 14 none] [convert_preset gnaural_converter 12 14 none]
+G r c none [convert_preset_to_file bwg_file_io 39 14 none] [format_schedule_header gnaural_xml 33 14 none]
+G r c none [convert_preset_to_file bwg_file_io 39 14 none] [format_voice_header gnaural_xml 40 14 none]
+G r c none [convert_preset_to_file bwg_file_io 39 14 none] [format_entry gnaural_xml 48 14 none]
+G r c none [convert_preset_to_file bwg_file_io 39 14 none] [trim bwg_app_common 30 13 none]
+G r c none [convert_preset_to_file bwg_file_io 39 14 none] [plan_wav_render bwg_wav_synth 75 14 none]
+G r c none [convert_preset_to_file bwg_file_io 39 14 none] [make_wav_header bwg_wav_synth 90 13 none]
+G r c none [convert_preset_to_file bwg_file_io 39 14 none] [init_synth bwg_wav_synth 85 14 none]
+G r c none [convert_preset_to_file bwg_file_io 39 14 none] [render_wav_chunk bwg_wav_synth 95 14 none]
 X 1 ada.ads
-18K9*Ada 22e8 21|3r6 4r6 5r6 6r6 12r32 27r11 28r11 29r16 32r19 33r28 38r14
-. 42r20 84r14 87r11 94r7 102r11 143r15 147r11 157r7 168r11
+18K9*Ada 22e8 22|3r6 4r6 5r6 6r6 6r33 7r6 17r32 29r10 30r10 45r10 46r10 48r7
+. 61r11 62r11 63r16 66r19 67r28 68r9 73r14 77r20 133r14 136r11 146r7 154r11
+. 227r15 231r11 241r7 253r11
 X 5 a-direct.ads
-76K13*Directories 524e20 21|3w10 29r20 32r23 33r32 38r18 42r24
-307I9*File_Size<long_long_integer> 21|29r32 32r35 33r44
-310V13*Exists{boolean} 21|38s30
-321V13*Size{307I9} 21|42s36
+76K13*Directories 524e20 22|3w10 29r14 30r14 45r14 46r14 48r11 63r20 66r23
+. 67r32 68r13 73r18 77r24
+147U14*Delete_File 22|30s26 46s26
+154U14*Rename 22|48s23
+307I9*File_Size<long_long_integer> 22|63r32 66r35 67r44 68r25
+310V13*Exists{boolean} 22|29s26 45s26 73s30
+321V13*Size{307I9} 22|77s36
 X 9 a-stream.ads
-36K13*Streams 90e16 21|4w10 5r10 27r15 28r15 84r18 87r15 94r11 102r15 143r19
-. 147r15 157r11 168r15
-42M9*Stream_Element 21|92r12 155r12
-44I9*Stream_Element_Offset<long_long_integer> 21|49r46 50r19 63r38 88r40
-. 91r15 148r44 154r19
-54A9*Stream_Element_Array(42M9)<44I9> 21|49r19 88r13 148r17
+36K13*Streams 90e16 22|4w10 5r10 61r15 62r15 133r18 136r15 146r11 154r15
+. 227r19 231r15 241r11 253r15
+42M9*Stream_Element 22|144r12 239r12
+44I9*Stream_Element_Offset<long_long_integer> 22|84r46 85r19 94r37 95r18
+. 137r40 143r15 232r44 238r19
+54A9*Stream_Element_Array(42M9)<44I9> 22|84r19 137r13 232r17
 X 10 a-ststio.ads
-39K21*Stream_IO 225e26 21|5w18 28r23 84r26 94r19 102r23 143r27 157r19 168r23
-44P9*File_Type 21|31r19 84r36 105r14 143r37 171r20
-48n23*In_File{48E9} 21|53r22
-48n32*Out_File{48E9} 21|110r21 182r21
-69U14*Create 21|110s7 182s7
-75U14*Open 21|53s10
-81U14*Close 21|55s10 71s16 132s7 137s13 197s7 202s13
-90V13*Is_Open{boolean} 21|70s16 136s13 201s13
-105U14*Read 21|54s10
-115U14*Write 21|94s29 157s29
+39K21*Stream_IO 225e26 22|5w18 62r23 133r26 146r19 154r23 227r27 241r19 253r23
+44P9*File_Type 22|65r19 133r36 158r18 227r37 257r20
+48n23*In_File{48E9} 22|89r22
+48n32*Out_File{48E9} 22|192r21 272r21
+69U14*Create 22|192s7 272s7
+75U14*Open 22|89s10
+81U14*Close 22|108s10 120s16 215s7 220s13 282s13 293s7 298s13
+90V13*Is_Open{boolean} 22|119s16 219s13 297s13
+105U14*Read 22|97s16
+115U14*Write 22|146s29 241s29
+X 11 a-string.ads
+16K13*Strings 35e16 22|6r10 6r37
+X 15 a-strunb.ads
+91K21*Unbounded 1641e26 22|6w18 6r45
+122V13*To_Unbounded_String{105R9} 22|323s34 331s15 337s32 343s37 351s37 356s15
+. 360s32 369s41
 X 19 a-uncdea.ads
-20+9 Object 21|13r7
-21P9 Name(20+9) 21|13r29
-23u15*Unchecked_Deallocation 21|6w10 12r36
-X 20 bwg_file_io.ads
-6K9*Bwg_File_IO 33l5 33e16 21|10b14 207l5 207t16
-8P9*Byte_Array_Access(22|8A9) 10r39 15r21 21|13r37 15r39 24r21 51r19
-10U14*Free_Bytes 10=26 21|15b14 20l8 20t18
-10p26 Ptr{8P9} 21|15b26 17r10 18m22
-13U14*Read_File_Bytes 14>7 15<7 16<7 21|22b14 81l8 81t23
-14a7 Path{string} 21|23b7 38r38 42r42 53r31
-15p7 Data{8P9} 21|24b7 35m7 66m10 74m13 79m10
-16b7 Success{boolean} 21|25b7 36m7 67m10 75m13 80m10
-19U14*Write_Gnaural_File 20>7 21>7 22<7 21|97b14 140l8 140t26
-20a7 Path{string} 21|98b7 110r31
-21r7 Schedule{22|211R9} 21|99b7 112r31 115r22 116r31 119r25 121r29 122r29
-22b7 Success{boolean} 21|100b7 109m7 133m7 139m10
-25U14*Write_Wav_File 26>7 27>7 28>7 29>7 30<7 31<7 21|160b14 205l8 205t22
-26a7 Path{string} 21|161b7 182r31
-27r7 Preset{22|102R9} 21|162b7 177r24 192r28
-28b7 Normalize{boolean} 21|163b7 177r32
-29i7 Max_Seconds{natural} 21|164b7 177r43
-30r7 Plan{23|36R9} 21|165b7 177m56 178r10 184r59 191r39 192r36
-31b7 Success{boolean} 21|166b7 176m7 198m7 204m10
-X 21 bwg_file_io.adb
-12U14 Deallocate[19|23] 18s10 58s13 73s13
-31p7 File{10|44P9} 53m16 53r16 54r16 55m17 55r17 70r25 71m23 71r23
-32i7 File_Size{5|307I9} 42m7 43r10 43r32 48r48
-33i7 Max_Bytes{5|307I9} 43r44
-48i10 Len{natural} 49r69 51r61 62r24
-49a10 Buf{9|54A9} 54m22 57r21 63r33
-50i10 Last{9|44I9} 54m27 57r13
-51p10 Result{20|8P9} 58m25 58r25 63r13 66r21 73m25 73r25
-62i14 I{integer} 63r21 63r61
-83U14 Write_Chunk 83b14 84>7 85>7 95l8 95t19 113s7 117s10 125s13 128s10 131s7
-84p7 File{10|44P9} 94r36
-85a7 S{string} 88r63 90r16 91r42 92r43
-88a7 Buf{9|54A9} 91m10 94r42
-90i11 I{integer} 91r38 92r46
-104e7 LF{character} 128r44 128r62 131r42
-105p7 File{10|44P9} 110m15 110r15 113r20 117r23 125r26 128r23 131r20 132m14
-. 132r14 136r22 137m20 137r20
-106a7 Buf{24|9A12} 112m41 113r26 116m53 117r29 123m29 125r32
-107i7 Last{24|10I12} 112m46 113r36 116m58 117r39 124m29 125r42
-115i11 VI{integer} 116r48 119r42 121r46 122r46
-119i14 EI{integer} 122r59
-142U14 Write_Raw_Bytes 142b14 143>7 144>7 145>7 158l8 158t23 186s10 194s10
-143p7 File{10|44P9} 157r36
-144a7 Bytes{22|8A9} 155r28 155r35
-145i7 Count{natural} 148r67 150r10 153r21
-148a7 Out_Buf{9|54A9} 154m10 157r42
-153i11 I{integer} 154r42 155r49
-171p7 File{10|44P9} 182m15 182r15 186r27 194r27 197m14 197r14 201r22 202m20
-. 202r20
-172r7 State{23|48R9} 189m19 191r20 192m42 192r42
-173a7 Chunk_Buf{22|8A9} 192m49 194r33
-174i7 Byte_Count{natural} 192m60 193r20 194r44
-184a10 Header{22|8A9} 186r33 186r41
-X 22 bwg_types.ads
-5K9*Bwg_Types 20|3w6 3r25 22|238e14
-7M12*Byte{25|81M9} 21|63r27
-8A9*Byte_Array(7M12)<integer> 20|8r37 21|13r17 51r44 144r15 173r20 184r28
-12I12*I64{25|68I9}
-102R9*Bwg_Preset 20|27r21 21|162r21 22|110e14
-169I12*Gnaural_Voice_Count{natural}
-171I12*Gnaural_Entry_Count{natural}
-199A9*Gnaural_Entry_Array(191R9)<integer>
-202i7*Id{natural} 21|121r50
-205i7*Entry_Count{171I12} 21|119r46
-206a7*Entries{199A9} 21|122r50
-209A9*Gnaural_Voice_Array(201R9)<integer>
-211R9*Gnaural_Schedule 20|21r18 21|99r18 22|219e14
-216i7*Voice_Count{169I12} 21|115r31
-218a7*Voices{209A9} 21|116r40 119r34 121r38 122r38
-X 23 bwg_wav_synth.ads
-6K9*Bwg_Wav_Synth 20|4w6 4r25 23|98e18
-14N4*Chunk_Max_Bytes 21|173r37
-18I12*Max_Frames_T{22|12I12}
-23n7*Wav_Ok{22E9} 21|178r25
-36R9*Wav_Render_Plan 20|30r25 21|165r25 23|44e14
-37e7*Status{22E9} 21|178r15
-39i7*Total_Frames{18I12} 21|184r64 191r44
-48R9*Synth_State 21|172r20 23|67e14
-49i7*Frame_Pos{18I12} 21|191r26
-69U14*Plan_Wav_Render 21|177s7
-75U14*Init_Synth 21|189s7
-79V13*Make_Wav_Header{22|8A9} 21|184s42
-83U14*Render_Wav_Chunk 21|192s10
-X 24 gnaural_xml.ads
-6K9*Gnaural_Xml 21|8w6 8r23 24|51e16
-9A12*Xml_Buffer{string}<integer> 21|106r14
-10I12*Xml_Length{natural} 21|107r14
-28U14*Format_Schedule_Header 21|112s7
-34U14*Format_Voice_Header 21|116s10
-40U14*Format_Entry 21|120s13
-41i7 Parent_Id{natural} 21|121r16
-42r7 Item{22|191R9} 21|122r16
-43a7 Buf{9A12} 21|123r16
-44i7 Last{10I12} 21|124r16
-X 25 interfac.ads
-47K9*Interfaces 21|7w6 169r11 25|247e15
+20+9 Object 22|18r7
+21P9 Name(20+9) 22|18r29
+23u15*Unchecked_Deallocation 22|7w10 17r36
+X 20 bwg_app_common.ads
+7K9*Bwg_App_Common 37e19 21|3w6 3r26
+9E9*Export_Format 9e48 21|43r21 22|308r21
+9n27*Fmt_Gnaural{9E9} 22|327r16
+14V16 Is_Cancelled{boolean} 22|268s41 281s44 321s41 349s44
+19P9*Cancel_Token_Access(11W19) 21|36r21 47r21 22|251r21 312r21
+21R9*Convert_Result 28e14 21|46r25 22|311r25
+22b7*Ok{boolean} 22|341m17 367m20
+23b7*Was_Cancelled{boolean} 22|322m17 350m20
+24b7*Has_Unrendered_Bg{boolean} 22|368m20
+25b7*Truncated_Points{boolean} 22|342m17
+26r7*Detail{15|105R9} 22|343m17 369m20
+27r7*Err_Text{15|105R9} 22|323m17 330m20 337m20 351m20 355m20 360m20
+30V13*Trim{string} 22|344s13 345s15 370s41 372s40
+X 21 bwg_file_io.ads
+7K9*Bwg_File_IO 49l5 49e16 22|12b14 381l5 381t16
+9P9*Byte_Array_Access(23|8A9) 11r39 17r21 22|18r37 20r39 58r21 87r19
+11U14*Free_Bytes 11=26 22|20b14 25l8 25t18
+11p26 Ptr{9P9} 22|20b26 22r10 23m22
+15U14*Read_File_Bytes 16>7 17<7 18<7 22|56b14 130l8 130t23
+16a7 Path{string} 22|57b7 73r38 77r42 89r31
+17p7 Data{9P9} 22|58b7 70m7 115m10 123m13 128m10
+18b7 Success{boolean} 22|59b7 71m7 116m10 124m13 129m10
+22U14*Write_Gnaural_File 23>7 24>7 25<7 22|149b14 224l8 224t26 335s10
+23a7 Path{string} 22|150b7 157r40 216r35
+24r7 Schedule{23|217R9} 22|151b7 194r31 197r22 198r31 201r25 203r29 204r29
+25b7 Success{boolean} 22|152b7 191m7 216m41 223m10
+29U14*Write_Wav_File 30>7 31>7 32>7 33>7 34<7 35<7 36>7 22|244b14 302l8 302t22
+. 348s10
+30a7 Path{string} 22|245b7 256r39 294r35
+31r7 Preset{23|106R9} 22|246b7 263r24 288r28
+32b7 Normalize{boolean} 22|247b7 263r32
+33i7 Max_Seconds{natural} 22|248b7 263r43
+34r7 Plan{24|36R9} 22|249b7 263m56 264r10 274r59 287r39 288r36
+35b7 Success{boolean} 22|250b7 262m7 284m13 294m41 301m10
+36p7 Cancel{20|19P9} 22|251b7 268r10 268r34 281r13 281r37
+39U14*Convert_Preset_To_File 40>7 41=7 42>7 43>7 44>7 45>7 46<7 47>7 22|304b14
+. 379l8 379t30
+40r7 Preset{23|106R9} 22|305b7 328r26 348r36
+41r7 Schedule{23|217R9} 22|306b7 328m45 335r40 342r37 344r34 345r36 346r19
+42a7 Out_Path{string} 22|307b7 335r30 348r26
+43e7 Fmt{20|9E9} 22|308b7 327r10
+44b7 Normalize{boolean} 22|309b7 328r34 348r44
+45i7 Max_Seconds{natural} 22|310b7 348r55
+46r7 Result{20|21R9} 22|311b7 319m7 322m10 323m10 330m13 337m13 341m10 342m10
+. 343m10 350m13 351m13 355m13 360m13 367m13 368m13 369m13
+47p7 Cancel{20|19P9} 22|312b7 321r10 321r34 348r86 349r13 349r37
+X 22 bwg_file_io.adb
+14N4 Read_Chunk_Bytes 84r69 95r65
+15N4 Xml_Flush_Size 163r31
+17U14 Deallocate[19|23] 23s10 111s13 122s13
+27U14 Try_Delete_File 27b14 27>31 36l8 36t23 52s10 222s10 283s13 300s10
+27a31 Path{string} 29r34 30r39
+38U14 Commit_Temp_File 38b14 39>7 40>7 41<7 54l8 54t24 216s7 294s7
+39a7 Tmp_Path{string} 48r31 52r27
+40a7 Final_Path{string} 45r34 46r39 48r41
+41b7 Success{boolean} 44m7 49m7 53m10
+65p7 File{10|44P9} 89m16 89r16 97r22 108m17 108r17 119r25 120m23 120r23
+66i7 File_Size{5|307I9} 77m7 78r10 78r32 83r48
+67i7 Max_Bytes{5|307I9} 78r44
+83i10 Len{natural} 87r61 91r25 93r48 110r23
+84a10 Chunk{9|54A9} 97m28 97r28 102r62
+85i10 Last{9|44I9} 97m47 98r19 101r30 104r44
+86i10 Offset{natural} 91r16 93r54 102r27 104m16 104r26 110r13
+87p10 Result{21|9P9} 102r19 111m25 111r25 115r21 122m25 122r25
+93i16 Rem_Bytes{natural} 95r54
+94i16 Want{9|44I9} 97r40
+101i20 I<long_long_integer> 102r45 102r69
+132U14 Write_Chunk 132b14 133>7 134>7 147l8 147t19 169s13 181s13
+133p7 File{10|44P9} 146r36
+134a7 S{string} 137r63 139r10 142r16 143r42 144r43
+137a7 Buf{9|54A9} 143m10 146r42
+142i11 I{integer} 143r38 144r46
+156e7 LF{character} 210r37 210r55 213r35
+157a7 Tmp_Path=157:45{string} 192r31 216r25 222r27
+158p7 File{10|44P9} 169r26 181r26 192m15 192r15 215m14 215r14 219r22 220m20
+. 220r20
+159a7 Buf{26|11A12} 194m41 195r19 198m53 199r22
+160i7 Last{26|12I12} 194m46 195r29 198m58 199r32
+161a7 E_Buf{26|13A12} 205m29 207r25
+162i7 E_Last{26|14I12} 206m29 207r37
+163a7 Out_Buf{string} 169r32 179r25 184r34 187m10
+164i7 Out_Pos{natural} 168r13 169r46 170m13 184r13 187r19 187r34 188m10 188r21
+166U17 Flush_Out 166b17 172l11 172t20 180s13 185s13 214s7
+174U17 Append_Out 174b17 174>29 189l11 189t21 195s7 199s10 207s13 210s10
+. 213s7
+174a29 S{string} 176r13 179r13 181r32 184r23 187r44 187r57 188r31
+197i11 VI{integer} 198r48 201r42 203r46 204r46
+201i14 EI{integer} 204r59
+226U14 Write_Raw_Bytes 226b14 227>7 228>7 229>7 242l8 242t23 276s10 290s10
+227p7 File{10|44P9} 241r36
+228a7 Bytes{23|8A9} 239r28 239r35
+229i7 Count{natural} 232r67 234r10 237r21
+232a7 Out_Buf{9|54A9} 238m10 241r42
+237i11 I{integer} 238r42 239r49
+256a7 Tmp_Path=256:44{string} 272r31 283r30 294r25 300r27
+257p7 File{10|44P9} 272m15 272r15 276r27 282m20 282r20 290r27 293m14 293r14
+. 297r22 298m20 298r20
+258r7 State{24|50R9} 279m19 287r20 288m42 288r42
+259a7 Chunk_Buf{23|8A9} 288m49 290r33
+260i7 Byte_Count{natural} 288m60 289r20 290r44
+274a10 Header{23|8A9} 276r33 276r41
+315e7 C_Status{23|238E9} 328m55 329r13 331r81
+316r7 W_Plan{24|36R9} 348m68 354r13 356r70 365r35 368r41 371r22 372r61 374r22
+317b7 Write_Ok{boolean} 335m50 336r17 348m76 359r17
+365i13 Sec{23|12I12} 370r58
+X 23 bwg_types.ads
+5K9*Bwg_Types 21|4w6 4r26 23|245e14
+7M12*Byte{27|81M9} 22|102r56
+8A9*Byte_Array(7M12)<integer> 21|9r37 22|18r17 87r44 228r15 259r20 274r28
+12I12*I64{27|68I9} 22|365r28 365r57 370r47
+35N4*Max_Bwg_File_Size 22|68r36
+106R9*Bwg_Preset 21|31r21 40r21 22|246r21 305r21 23|114e14
+174I12*Gnaural_Voice_Count{natural}
+176I12*Gnaural_Entry_Count{natural}
+205A9*Gnaural_Entry_Array(197R9)<integer>
+208i7*Id{natural} 22|203r50
+211i7*Entry_Count{176I12} 22|201r46
+212a7*Entries{205A9} 22|204r50
+215A9*Gnaural_Voice_Array(207R9)<integer>
+217R9*Gnaural_Schedule 21|24r18 41r28 22|151r18 306r28 23|226e14
+222i7*Voice_Count{174I12} 22|197r31 344r43
+223i7*Total_Entry_Count{natural} 22|345r45
+224b7*Breakpoints_Truncated{boolean} 22|342r46 346r28
+225a7*Voices{215A9} 22|198r40 201r34 203r38 204r38
+238E9*Convert_Status 22|315r18 331r59 23|243e32
+239n7*Convert_Ok{238E9} 22|329r25
+X 24 bwg_wav_synth.ads
+6K9*Bwg_Wav_Synth 21|5w6 5r26 24|111e18
+8N4*Sample_Rate_Hz 22|365r62
+14N4*Chunk_Max_Bytes 22|259r37
+18I12*Max_Frames_T{23|12I12}
+22E9*Wav_Status 22|356r52 24|25e25
+23n7*Wav_Ok{22E9} 22|264r25 354r30
+36R9*Wav_Render_Plan 21|34r25 22|249r25 316r18 24|45e14
+37e7*Status{22E9} 22|264r15 354r20 356r77
+39i7*Total_Frames{18I12} 22|274r64 287r44 365r42
+41b7*Was_Capped{boolean} 22|371r29
+42b7*Has_Unrendered_Bg_Wav{boolean} 22|368r48 374r29
+43i7*Natural_Seconds{natural} 22|372r68
+50R9*Synth_State 22|258r20 24|73e14
+51i7*Frame_Pos{18I12} 22|287r26
+75U14*Plan_Wav_Render 22|263s7
+85U14*Init_Synth 22|279s7
+90V13*Make_Wav_Header{23|8A9} 22|274s42
+95U14*Render_Wav_Chunk 22|288s10
+X 25 gnaural_converter.ads
+6K9*Gnaural_Converter 22|9w6 9r29 25|31e22
+12U14*Convert_Preset 22|328s10
+X 26 gnaural_xml.ads
+6K9*Gnaural_Xml 22|10w6 10r29 26|63e16
+11A12*Xml_Buffer{string}<integer> 22|159r18
+12I12*Xml_Length{natural} 22|160r18
+13A12*Entry_Buffer{string}<integer> 22|161r18
+14I12*Entry_Length{natural} 22|162r18
+33U14*Format_Schedule_Header 22|194s7
+40U14*Format_Voice_Header 22|198s10
+48U14*Format_Entry 22|202s13
+49i7 Parent_Id{natural} 22|203r16
+50r7 Item{23|197R9} 22|204r16
+51a7 Buf{13A12} 22|205r16
+52i7 Last{14I12} 22|206r16
+X 27 interfac.ads
+47K9*Interfaces 22|8w6 254r11 314r11 27|247e15
 68I9*Integer_64<long_long_integer>
 81M9*Unsigned_8
+X 31 system.ads
+67M9*Address
+X 42 s-memory.ads
+51V13*Alloc{31|67M9} 101i<c,__gnat_malloc>22
+66U14*Free 102i<c,__gnat_free>22
+74V13*Realloc{31|67M9} 103i<c,__gnat_realloc>22
+X 52 s-stausa.ads
+206U14*Initialize 207i<c,__gnat_stack_usage_initialize>22
+265U14*Output_Results 269i<c,__gnat_stack_usage_output_results>22
+X 54 s-stalib.adb
+87U14 Break_Start 88i<c,__gnat_break_start>22
 

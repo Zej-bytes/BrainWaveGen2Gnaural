@@ -17,36 +17,37 @@ P ZX
 
 RN
 RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_ASPECT_SPECIFICATIONS
 RV NO_IMPLEMENTATION_PRAGMAS
 RV NO_IMPLICIT_LOOPS
 
-U bwg_types%s		bwg_types.ads		75e4f62c NE OO PK
+U bwg_types%s		bwg_types.ads		52f14466 NE OO PK
 W interfaces%s		interfac.ads		interfac.ali
 
-D bwg_types.ads		20261125173606 e4f50fed bwg_types%s
+D bwg_types.ads		20261211153810 c3e0bda7 bwg_types%s
 D interfac.ads		20260430083320 9111f9c1 interfaces%s
 D system.ads		20260430083320 898beeee system%s
 G a e
-G c Z s s [Tshape_table_typeBIP bwg_types 140 4 none]
-G c Z s s [voice_kind_code bwg_types 185 13 none]
+G c Z s s [Tshape_table_typeBIP bwg_types 145 4 none]
+G c Z s s [voice_kind_code bwg_types 190 13 none]
 G c Z s s [byte_arrayIP bwg_types 8 9 none]
 G c Z s s [bounded_nameIP bwg_types 21 9 none]
 G c Z s s [bounded_descIP bwg_types 29 9 none]
-G c Z s s [bwg_pointIP bwg_types 51 9 none]
-G c Z s s [Tbwg_point_arrayBIP bwg_types 57 4 none]
-G c Z s s [bwg_curveIP bwg_types 59 9 none]
-G c Z s s [bwg_voice_curvesIP bwg_types 66 9 none]
-G c Z s s [Tbwg_voice_arrayBIP bwg_types 78 4 none]
-G c Z s s [bwg_stageIP bwg_types 80 9 none]
-G c Z s s [Tbwg_stage_arrayBIP bwg_types 97 4 none]
-G c Z s s [bwg_presetIP bwg_types 102 9 none]
-G c Z s s [bwg_headerIP bwg_types 115 9 none]
-G c Z s s [preset_catalog_itemIP bwg_types 122 9 none]
-G c Z s s [Tcatalog_arrayBIP bwg_types 130 4 none]
-G c Z s s [preset_catalogIP bwg_types 132 9 none]
-G c Z s s [gnaural_entryIP bwg_types 191 9 none]
-G c Z s s [Tgnaural_entry_arrayBIP bwg_types 199 4 none]
-G c Z s s [gnaural_voiceIP bwg_types 201 9 none]
-G c Z s s [Tgnaural_voice_arrayBIP bwg_types 209 4 none]
-G c Z s s [gnaural_scheduleIP bwg_types 211 9 none]
+G c Z s s [bwg_pointIP bwg_types 55 9 none]
+G c Z s s [Tbwg_point_arrayBIP bwg_types 61 4 none]
+G c Z s s [bwg_curveIP bwg_types 63 9 none]
+G c Z s s [bwg_voice_curvesIP bwg_types 70 9 none]
+G c Z s s [Tbwg_voice_arrayBIP bwg_types 82 4 none]
+G c Z s s [bwg_stageIP bwg_types 84 9 none]
+G c Z s s [Tbwg_stage_arrayBIP bwg_types 101 4 none]
+G c Z s s [bwg_presetIP bwg_types 106 9 none]
+G c Z s s [bwg_headerIP bwg_types 119 9 none]
+G c Z s s [preset_catalog_itemIP bwg_types 126 9 none]
+G c Z s s [Tcatalog_arrayBIP bwg_types 134 4 none]
+G c Z s s [preset_catalogIP bwg_types 136 9 none]
+G c Z s s [gnaural_entryIP bwg_types 197 9 none]
+G c Z s s [Tgnaural_entry_arrayBIP bwg_types 205 4 none]
+G c Z s s [gnaural_voiceIP bwg_types 207 9 none]
+G c Z s s [Tgnaural_voice_arrayBIP bwg_types 215 4 none]
+G c Z s s [gnaural_scheduleIP bwg_types 217 9 none]
 

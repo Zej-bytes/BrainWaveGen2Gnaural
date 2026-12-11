@@ -109,6 +109,12 @@
       "Size": 8
     },
     {
+      "name": "Has_Unrendered_Bg_Wav",
+      "Position": 25,
+      "First_Bit": 0,
+      "Size": 8
+    },
+    {
       "name": "Natural_Seconds",
       "Position": 28,
       "First_Bit": 0,
@@ -125,17 +131,25 @@
 ,
 {
   "name": "Bwg_Wav_Synth.Voice_Phase_Array",
-  "location": "bwg_wav_synth.ads:46:9",
+  "location": "bwg_wav_synth.ads:47:9",
   "Size": 320,
   "Alignment": 4,
   "Component_Size": 32
 }
 ,
 {
+  "name": "Bwg_Wav_Synth.Dither_Prev_T",
+  "location": "bwg_wav_synth.ads:48:12",
+  "Object_Size": 32,
+  "Value_Size": 15,
+  "Alignment": 4
+}
+,
+{
   "name": "Bwg_Wav_Synth.Synth_State",
-  "location": "bwg_wav_synth.ads:48:9",
-  "Object_Size": 1792,
-  "Value_Size": 1760,
+  "location": "bwg_wav_synth.ads:50:9",
+  "Object_Size": 1920,
+  "Value_Size": 1888,
   "Alignment": 8,
   "record": [
     {
@@ -199,50 +213,74 @@
       "Size": 32
     },
     {
-      "name": "Pink_L0",
+      "name": "Dither_Rng_L",
       "Position": 188,
       "First_Bit": 0,
       "Size": 32
     },
     {
-      "name": "Pink_L1",
+      "name": "Dither_Rng_R",
       "Position": 192,
       "First_Bit": 0,
       "Size": 32
     },
     {
-      "name": "Pink_L2",
+      "name": "Dither_Prev_L",
       "Position": 196,
       "First_Bit": 0,
       "Size": 32
     },
     {
-      "name": "Pink_R0",
+      "name": "Dither_Prev_R",
       "Position": 200,
       "First_Bit": 0,
       "Size": 32
     },
     {
-      "name": "Pink_R1",
+      "name": "Pink_L0",
       "Position": 204,
       "First_Bit": 0,
       "Size": 32
     },
     {
-      "name": "Pink_R2",
+      "name": "Pink_L1",
       "Position": 208,
       "First_Bit": 0,
       "Size": 32
     },
     {
-      "name": "Brown_L",
+      "name": "Pink_L2",
       "Position": 212,
       "First_Bit": 0,
       "Size": 32
     },
     {
-      "name": "Brown_R",
+      "name": "Pink_R0",
       "Position": 216,
+      "First_Bit": 0,
+      "Size": 32
+    },
+    {
+      "name": "Pink_R1",
+      "Position": 220,
+      "First_Bit": 0,
+      "Size": 32
+    },
+    {
+      "name": "Pink_R2",
+      "Position": 224,
+      "First_Bit": 0,
+      "Size": 32
+    },
+    {
+      "name": "Brown_L",
+      "Position": 228,
+      "First_Bit": 0,
+      "Size": 32
+    },
+    {
+      "name": "Brown_R",
+      "Position": 232,
       "First_Bit": 0,
       "Size": 32
     }

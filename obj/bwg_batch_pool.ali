@@ -1,0 +1,639 @@
+V "GNAT Lib v16"
+A -O2
+A -gnatA
+A -gnat2022
+A -gnata
+A -gnatwa
+A -gnatw.X
+A -gnatwC
+A -fstack-check=specific
+A -mtune=generic
+A -march=x86-64
+P DB SS ZX
+
+RN
+RV SIMPLE_BARRIERS
+RV NO_ALLOCATORS
+RV NO_DELAY
+RV NO_DISPATCH
+RV NO_DISPATCHING_CALLS
+RV NO_ENUMERATION_MAPS
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTION_PROPAGATION
+RV NO_EXCEPTIONS
+RV NO_FIXED_POINT
+RV NO_IO
+RV NO_IMPLICIT_CONDITIONALS
+RV NO_LOCAL_ALLOCATORS
+RV NO_LOCAL_PROTECTED_OBJECTS
+RV NO_NESTED_FINALIZATION
+RV NO_PROTECTED_TYPE_ALLOCATORS
+RV NO_PROTECTED_TYPES
+RV NO_RELATIVE_DELAY
+RV NO_SECONDARY_STACK
+RV NO_STANDARD_ALLOCATORS_AFTER_ELABORATION
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_TASK_ALLOCATORS
+RV NO_TASKING
+RV NO_UNCHECKED_ACCESS
+RV NO_UNCHECKED_DEALLOCATION
+RV NO_DEFAULT_INITIALIZATION
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_ASPECT_SPECIFICATIONS
+RV NO_IMPLEMENTATION_PRAGMAS
+RV NO_IMPLICIT_LOOPS
+RV NO_ELABORATION_CODE
+RV MAX_PROTECTED_ENTRIES=1
+RV MAX_TASKS=1+
+RV MAX_ENTRY_QUEUE_LENGTH=1+
+
+U bwg_batch_pool%b	bwg_batch_pool.adb	719e7197 OO PF PK
+W ada%s			ada.ads			ada.ali
+Z ada.calendar.delays%s	a-caldel.adb		a-caldel.ali
+W ada.directories%s	a-direct.adb		a-direct.ali
+W ada.exceptions%s	a-except.adb		a-except.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+Z ada.tags%s		a-tags.adb		a-tags.ali
+W ada.unchecked_deallocation%s
+W bwg_parser%s		bwg_parser.adb		bwg_parser.ali
+W system%s		system.ads		system.ali
+Z system.finalization_primitives%s  s-finpri.adb  s-finpri.ali
+W system.multiprocessors%s  s-multip.adb	s-multip.ali
+Z system.return_stack%s	s-retsta.ads		s-retsta.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+Z system.soft_links%s	s-soflin.adb		s-soflin.ali
+Z system.standard_library%s  s-stalib.adb	s-stalib.ali
+Z system.storage_elements%s  s-stoele.ads	s-stoele.ali
+Z system.storage_pools%s  s-stopoo.adb		s-stopoo.ali
+Z system.storage_pools.subpools%s  s-stposu.adb	s-stposu.ali
+Z system.tasking%s	s-taskin.adb		s-taskin.ali
+Z system.tasking.protected_objects%s  s-taprob.adb  s-taprob.ali
+Z system.tasking.protected_objects.entries%s  s-tpoben.adb  s-tpoben.ali
+Z system.tasking.protected_objects.operations%s  s-tpobop.adb  s-tpobop.ali
+Z system.tasking.stages%s  s-tassta.adb		s-tassta.ali
+
+U bwg_batch_pool%s	bwg_batch_pool.ads	07cb0e8f EE OO PF PK
+W ada%s			ada.ads			ada.ali
+W ada.containers%s	a-contai.ads		a-contai.ali
+Z ada.containers.generic_array_sort%s
+Z ada.containers.helpers%s  a-conhel.adb	a-conhel.ali
+W ada.containers.vectors%s
+Z ada.exceptions%s	a-except.adb		a-except.ali
+Z ada.finalization%s	a-finali.ads		a-finali.ali
+Z ada.iterator_interfaces%s
+Z ada.real_time%s	a-reatim.adb		a-reatim.ali
+Z ada.streams%s		a-stream.adb		a-stream.ali
+W ada.strings%s		a-string.ads		a-string.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W ada.strings.unbounded%s  a-strunb.adb		a-strunb.ali
+Z ada.tags%s		a-tags.adb		a-tags.ali
+Z ada.unchecked_deallocation%s
+W bwg_app_common%s	bwg_app_common.adb	bwg_app_common.ali
+W bwg_file_io%s		bwg_file_io.adb		bwg_file_io.ali
+W bwg_types%s		bwg_types.ads		bwg_types.ali
+Z system%s		system.ads		system.ali
+Z system.assertions%s	s-assert.adb		s-assert.ali
+Z system.finalization_primitives%s  s-finpri.adb  s-finpri.ali
+Z system.parameters%s	s-parame.adb		s-parame.ali
+Z system.pool_global%s	s-pooglo.adb		s-pooglo.ali
+Z system.put_images%s	s-putima.adb		s-putima.ali
+Z system.return_stack%s	s-retsta.ads		s-retsta.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+Z system.soft_links%s	s-soflin.adb		s-soflin.ali
+Z system.standard_library%s  s-stalib.adb	s-stalib.ali
+Z system.storage_elements%s  s-stoele.ads	s-stoele.ali
+Z system.storage_pools%s  s-stopoo.adb		s-stopoo.ali
+Z system.storage_pools.subpools%s  s-stposu.adb	s-stposu.ali
+Z system.stream_attributes%s  s-stratt.adb	s-stratt.ali
+Z system.strings.stream_ops%s  s-ststop.adb	s-ststop.ali
+Z system.task_info%s	s-tasinf.adb		s-tasinf.ali
+Z system.tasking%s	s-taskin.adb		s-taskin.ali
+Z system.tasking.protected_objects%s  s-taprob.adb  s-taprob.ali
+Z system.tasking.protected_objects.entries%s  s-tpoben.adb  s-tpoben.ali
+Z system.tasking.stages%s  s-tassta.adb		s-tassta.ali
+Z system.wch_stw%s	s-wchstw.adb		s-wchstw.ali
+
+D ada.ads		20260430083320 76789da1 ada%s
+D a-assert.ads		20260430083320 ba465f5c ada.assertions%s
+D a-calend.ads		20260430083320 bf7f3cc9 ada.calendar%s
+D a-caldel.ads		20260430083320 9f20b83d ada.calendar.delays%s
+D a-charac.ads		20260430083320 2d3ec45b ada.characters%s
+D a-chlat1.ads		20260430083320 e0d72e76 ada.characters.latin_1%s
+D a-contai.ads		20260430083320 61e5e089 ada.containers%s
+D a-cgarso.ads		20260430083320 9129bfa8 ada.containers.generic_array_sort%s
+D a-conhel.ads		20260430083320 46fe1ce3 ada.containers.helpers%s
+D a-conhel.adb		20260430083320 854d323e ada.containers.helpers%b
+D a-convec.ads		20260430083320 cb0f314a ada.containers.vectors%s
+D a-convec.adb		20260430083320 b2ed0168 ada.containers.vectors%b
+D a-direct.ads		20260430083320 467e87a1 ada.directories%s
+D a-except.ads		20260430083320 8699d7ff ada.exceptions%s
+D a-finali.ads		20260430083320 099c16e4 ada.finalization%s
+D a-ioexce.ads		20260430083320 40018c65 ada.io_exceptions%s
+D a-iteint.ads		20260430083320 49a8bee2 ada.iterator_interfaces%s
+D a-reatim.ads		20260430083320 d11673fd ada.real_time%s
+D a-stream.ads		20260430083320 cb01a8f8 ada.streams%s
+D a-string.ads		20260430083320 90ac6797 ada.strings%s
+D a-strmap.ads		20260430083320 f7e6ca10 ada.strings.maps%s
+D a-strsea.ads		20260430083320 18c3c634 ada.strings.search%s
+D a-sttebu.ads		20260430083320 f1ad67a2 ada.strings.text_buffers%s
+D a-strunb.ads		20260430083320 8d6ccba7 ada.strings.unbounded%s
+D a-stuten.ads		20260430083320 c6ced0ae ada.strings.utf_encoding%s
+D a-tags.ads		20260430083320 2dbf449c ada.tags%s
+D a-unccon.ads		20260430083320 0e9b276f ada.unchecked_conversion%s
+D a-uncdea.ads		20260430083320 c3a8ac65 ada.unchecked_deallocation%s
+D bwg_app_common.ads	20261211165054 46cedae1 bwg_app_common%s
+D bwg_batch_pool.ads	20261211165054 9afbda2f bwg_batch_pool%s
+D bwg_batch_pool.adb	20261211165056 99727937 bwg_batch_pool%b
+D bwg_file_io.ads	20261211164504 5e7d490b bwg_file_io%s
+D bwg_parser.ads	20261211165510 49f4b1c7 bwg_parser%s
+D bwg_types.ads		20261211153810 c3e0bda7 bwg_types%s
+D bwg_wav_synth.ads	20261211154246 52ef0f95 bwg_wav_synth%s
+D interfac.ads		20260430083320 9111f9c1 interfaces%s
+D i-c.ads		20260430083320 dbdd3be7 interfaces.c%s
+D i-cstrin.ads		20260430083320 49eced87 interfaces.c.strings%s
+D system.ads		20260430083320 898beeee system%s
+D s-atacco.ads		20260430083320 5868e3ba system.address_to_access_conversions%s
+D s-assert.ads		20260430083320 9c4520c7 system.assertions%s
+D s-atocou.ads		20260430083320 dc18efc3 system.atomic_counters%s
+D s-atocou.adb		20260430083320 6fe685de system.atomic_counters%b
+D s-atopri.ads		20260430083320 e19c1d89 system.atomic_primitives%s
+D s-exctab.ads		20260430083320 91bef6ef system.exception_table%s
+D s-finpri.ads		20260430083320 5970d55a system.finalization_primitives%s
+D s-finroo.ads		20260430083320 0a7c3ed4 system.finalization_root%s
+D s-memory.ads		20260430083320 18949c1a system.memory%s
+D s-multip.ads		20260430083320 38ac9f73 system.multiprocessors%s
+D s-osinte.ads		20260430083320 35a74841 system.os_interface%s
+D s-oslock.ads		20260430083320 88eb514b system.os_locks%s
+D s-parame.ads		20260430083320 a1aeab5c system.parameters%s
+D s-pooglo.ads		20260430083320 91708d21 system.pool_global%s
+D s-putima.ads		20260430083320 1b989439 system.put_images%s
+D s-retsta.ads		20260430083320 0f6b06cb system.return_stack%s
+D s-secsta.ads		20260430083320 578279f5 system.secondary_stack%s
+D s-soflin.ads		20260430083320 5d88fdea system.soft_links%s
+D s-stache.ads		20260430083320 0b81c1fe system.stack_checking%s
+D s-stausa.ads		20260430083320 f470ae2d system.stack_usage%s
+D s-stalib.ads		20260430083320 1c9580f6 system.standard_library%s
+D s-stalib.adb		20260430083320 eb464a47 system.standard_library%b
+D s-stoele.ads		20260430083320 ccded4e8 system.storage_elements%s
+D s-stopoo.ads		20260430083320 45459446 system.storage_pools%s
+D s-stposu.ads		20260430083320 f8e797ef system.storage_pools.subpools%s
+D s-stratt.ads		20260430083320 80b8dafb system.stream_attributes%s
+D s-string.ads		20260430083320 582aac7d system.strings%s
+D s-ststop.ads		20260430083320 c569db7c system.strings.stream_ops%s
+D s-tasinf.ads		20260430083320 601f6b72 system.task_info%s
+D s-taspri.ads		20260430083320 af22d192 system.task_primitives%s
+D s-taprop.ads		20260430083320 6a572f54 system.task_primitives.operations%s
+D s-taskin.ads		20260430083320 e3b5765b system.tasking%s
+D s-taprob.ads		20260430083320 acd6094d system.tasking.protected_objects%s
+D s-tpoben.ads		20260430083320 60ad3dae system.tasking.protected_objects.entries%s
+D s-tpobop.ads		20260430083320 5f548bb3 system.tasking.protected_objects.operations%s
+D s-tassta.ads		20260430083320 cca55c94 system.tasking.stages%s
+D s-traent.ads		20260430083320 c81cbf8c system.traceback_entries%s
+D s-unstyp.ads		20260430083320 fa2a7f59 system.unsigned_types%s
+D s-wchcon.ads		20260430083320 d9032363 system.wch_con%s
+D s-wchstw.ads		20260430083320 2d112c01 system.wch_stw%s
+D s-win32.ads		20260430083320 f77987dc system.win32%s
+G a e
+G c Z s s [batch_jobDI bwg_batch_pool 12 9 none]
+G c Z s s [batch_jobDA bwg_batch_pool 12 9 none]
+G c Z s s [batch_jobDF bwg_batch_pool 12 9 none]
+G c Z s s [batch_jobIP bwg_batch_pool 12 9 none]
+G c Z s s [has_element bwg_batch_pool__job_vectors 115 13 23_4]
+G c Z s s [empty bwg_batch_pool__job_vectors 125 13 23_4]
+G c Z s s [Oeq bwg_batch_pool__job_vectors 127 24 23_4]
+G c Z s s [to_vector bwg_batch_pool__job_vectors 136 13 23_4]
+G c Z s s [to_vector bwg_batch_pool__job_vectors 139 13 23_4]
+G c Z s s [Oconcat bwg_batch_pool__job_vectors 145 13 23_4]
+G c Z s s [Oconcat bwg_batch_pool__job_vectors 149 13 23_4]
+G c Z s s [Oconcat bwg_batch_pool__job_vectors 153 13 23_4]
+G c Z s s [Oconcat bwg_batch_pool__job_vectors 157 13 23_4]
+G c Z s s [capacity bwg_batch_pool__job_vectors 161 13 23_4]
+G c Z s s [reserve_capacity bwg_batch_pool__job_vectors 164 14 23_4]
+G c Z s s [length bwg_batch_pool__job_vectors 175 13 23_4]
+G c Z s s [set_length bwg_batch_pool__job_vectors 178 14 23_4]
+G c Z s s [is_empty bwg_batch_pool__job_vectors 187 13 23_4]
+G c Z s s [clear bwg_batch_pool__job_vectors 190 14 23_4]
+G c Z s s [to_cursor bwg_batch_pool__job_vectors 194 13 23_4]
+G c Z s s [to_index bwg_batch_pool__job_vectors 201 13 23_4]
+G c Z s s [element bwg_batch_pool__job_vectors 206 13 23_4]
+G c Z s s [element bwg_batch_pool__job_vectors 213 13 23_4]
+G c Z s s [replace_element bwg_batch_pool__job_vectors 217 14 23_4]
+G c Z s s [replace_element bwg_batch_pool__job_vectors 228 14 23_4]
+G c Z s s [query_element bwg_batch_pool__job_vectors 239 14 23_4]
+G c Z s s [query_element bwg_batch_pool__job_vectors 250 14 23_4]
+G c Z s s [update_element bwg_batch_pool__job_vectors 259 14 23_4]
+G c Z s s [update_element bwg_batch_pool__job_vectors 276 14 23_4]
+G c Z s s [constant_reference bwg_batch_pool__job_vectors 303 13 23_4]
+G c Z s s [reference bwg_batch_pool__job_vectors 308 13 23_4]
+G c Z s s [constant_reference bwg_batch_pool__job_vectors 313 13 23_4]
+G c Z s s [reference bwg_batch_pool__job_vectors 318 13 23_4]
+G c Z s s [assign bwg_batch_pool__job_vectors 323 14 23_4]
+G c Z s s [copy bwg_batch_pool__job_vectors 325 13 23_4]
+G c Z s s [move bwg_batch_pool__job_vectors 327 14 23_4]
+G c Z s s [new_vector bwg_batch_pool__job_vectors 333 13 23_4]
+G c Z s s [insert_vector bwg_batch_pool__job_vectors 337 14 23_4]
+G c Z s s [insert_vector bwg_batch_pool__job_vectors 361 14 23_4]
+G c Z s s [insert_vector bwg_batch_pool__job_vectors 378 14 23_4]
+G c Z s s [insert bwg_batch_pool__job_vectors 396 14 23_4]
+G c Z s s [insert bwg_batch_pool__job_vectors 404 14 23_4]
+G c Z s s [insert bwg_batch_pool__job_vectors 412 14 23_4]
+G c Z s s [insert bwg_batch_pool__job_vectors 421 14 23_4]
+G c Z s s [insert bwg_batch_pool__job_vectors 438 14 23_4]
+G c Z s s [prepend_vector bwg_batch_pool__job_vectors 449 14 23_4]
+G c Z s s [prepend bwg_batch_pool__job_vectors 459 14 23_4]
+G c Z s s [append_vector bwg_batch_pool__job_vectors 466 14 23_4]
+G c Z s s [append bwg_batch_pool__job_vectors 476 14 23_4]
+G c Z s s [append bwg_batch_pool__job_vectors 483 14 23_4]
+G c Z s s [insert_space bwg_batch_pool__job_vectors 486 14 23_4]
+G c Z s s [insert_space bwg_batch_pool__job_vectors 503 14 23_4]
+G c Z s s [delete bwg_batch_pool__job_vectors 514 14 23_4]
+G c Z s s [delete bwg_batch_pool__job_vectors 524 14 23_4]
+G c Z s s [delete_first bwg_batch_pool__job_vectors 533 14 23_4]
+G c Z s s [delete_last bwg_batch_pool__job_vectors 538 14 23_4]
+G c Z s s [reverse_elements bwg_batch_pool__job_vectors 546 14 23_4]
+G c Z s s [swap bwg_batch_pool__job_vectors 549 14 23_4]
+G c Z s s [swap bwg_batch_pool__job_vectors 554 14 23_4]
+G c Z s s [first_index bwg_batch_pool__job_vectors 560 13 23_4]
+G c Z s s [first bwg_batch_pool__job_vectors 563 13 23_4]
+G c Z s s [first_element bwg_batch_pool__job_vectors 567 13 23_4]
+G c Z s s [last_index bwg_batch_pool__job_vectors 570 13 23_4]
+G c Z s s [last bwg_batch_pool__job_vectors 574 13 23_4]
+G c Z s s [last_element bwg_batch_pool__job_vectors 578 13 23_4]
+G c Z s s [next bwg_batch_pool__job_vectors 581 13 23_4]
+G c Z s s [next bwg_batch_pool__job_vectors 587 14 23_4]
+G c Z s s [previous bwg_batch_pool__job_vectors 590 13 23_4]
+G c Z s s [previous bwg_batch_pool__job_vectors 596 14 23_4]
+G c Z s s [find_index bwg_batch_pool__job_vectors 599 13 23_4]
+G c Z s s [find bwg_batch_pool__job_vectors 609 13 23_4]
+G c Z s s [reverse_find_index bwg_batch_pool__job_vectors 623 13 23_4]
+G c Z s s [reverse_find bwg_batch_pool__job_vectors 635 13 23_4]
+G c Z s s [contains bwg_batch_pool__job_vectors 649 13 23_4]
+G c Z s s [iterate bwg_batch_pool__job_vectors 654 14 23_4]
+G c Z s s [reverse_iterate bwg_batch_pool__job_vectors 662 14 23_4]
+G c Z s s [iterate bwg_batch_pool__job_vectors 669 13 23_4]
+G c Z s s [iterate bwg_batch_pool__job_vectors 672 13 23_4]
+G c Z s s [adjust bwg_batch_pool__job_vectors__implementation 90 28 726_4_23_4]
+G c Z s s [finalize bwg_batch_pool__job_vectors__implementation 93 28 726_4_23_4]
+G c Z s s [zero_counts bwg_batch_pool__job_vectors__implementation 96 17 726_4_23_4]
+G c Z s s [busy bwg_batch_pool__job_vectors__implementation 100 17 726_4_23_4]
+G c Z s s [unbusy bwg_batch_pool__job_vectors__implementation 104 17 726_4_23_4]
+G c Z s s [lock bwg_batch_pool__job_vectors__implementation 108 17 726_4_23_4]
+G c Z s s [unlock bwg_batch_pool__job_vectors__implementation 112 17 726_4_23_4]
+G c Z s s [tc_check bwg_batch_pool__job_vectors__implementation 116 17 726_4_23_4]
+G c Z s s [te_check bwg_batch_pool__job_vectors__implementation 120 17 726_4_23_4]
+G c Z s s [is_busy bwg_batch_pool__job_vectors__implementation 136 16 726_4_23_4]
+G c Z s s [is_locked bwg_batch_pool__job_vectors__implementation 140 16 726_4_23_4]
+G c Z s s [initialize bwg_batch_pool__job_vectors__implementation 161 28 726_4_23_4]
+G c Z s s [finalize bwg_batch_pool__job_vectors__implementation 162 28 726_4_23_4]
+G c Z s s [initialize bwg_batch_pool__job_vectors__implementation 167 28 726_4_23_4]
+G c Z s s [finalize bwg_batch_pool__job_vectors__implementation 168 28 726_4_23_4]
+G c Z s s [reference_control_typeDA bwg_batch_pool__job_vectors__implementation 84 12 726_4_23_4]
+G c Z s s [reference_control_typeDF bwg_batch_pool__job_vectors__implementation 84 12 726_4_23_4]
+G c Z s s [reference_control_typeIP bwg_batch_pool__job_vectors__implementation 84 12 726_4_23_4]
+G c Z s s [with_busyDF bwg_batch_pool__job_vectors__implementation 158 12 726_4_23_4]
+G c Z s s [with_busyIP bwg_batch_pool__job_vectors__implementation 158 12 726_4_23_4]
+G c Z s s [with_lockDF bwg_batch_pool__job_vectors__implementation 164 12 726_4_23_4]
+G c Z s s [with_lockIP bwg_batch_pool__job_vectors__implementation 164 12 726_4_23_4]
+G c Z s s [put_image bwg_batch_pool__job_vectors 747 14 23_4]
+G c Z s s [adjust bwg_batch_pool__job_vectors 750 25 23_4]
+G c Z s s [finalize bwg_batch_pool__job_vectors 751 25 23_4]
+G c Z s s [write bwg_batch_pool__job_vectors 753 14 23_4]
+G c Z s s [read bwg_batch_pool__job_vectors 759 14 23_4]
+G c Z s s [read bwg_batch_pool__job_vectors 773 14 23_4]
+G c Z s s [write bwg_batch_pool__job_vectors 779 14 23_4]
+G c Z s s [write bwg_batch_pool__job_vectors 798 14 23_4]
+G c Z s s [read bwg_batch_pool__job_vectors 804 14 23_4]
+G c Z s s [write bwg_batch_pool__job_vectors 820 14 23_4]
+G c Z s s [read bwg_batch_pool__job_vectors 826 14 23_4]
+G c Z s s [pseudo_reference bwg_batch_pool__job_vectors 840 13 23_4]
+G c Z s s [get_element_access bwg_batch_pool__job_vectors 849 13 23_4]
+G c Z s s [cursorIP bwg_batch_pool__job_vectors 768 9 23_4]
+G c Z s s [vectorDA bwg_batch_pool__job_vectors 741 9 23_4]
+G c Z s s [vectorDF bwg_batch_pool__job_vectors 741 9 23_4]
+G c Z s s [vectorIP bwg_batch_pool__job_vectors 741 9 23_4]
+G c Z s s [finalize bwg_batch_pool__job_vectors 865 25 23_4]
+G c Z s s [first bwg_batch_pool__job_vectors 867 24 23_4]
+G c Z s s [last bwg_batch_pool__job_vectors 868 24 23_4]
+G c Z s s [next bwg_batch_pool__job_vectors 870 24 23_4]
+G c Z s s [previous bwg_batch_pool__job_vectors 874 24 23_4]
+G c Z s s [constant_reference_typeDI bwg_batch_pool__job_vectors 788 9 23_4]
+G c Z s s [constant_reference_typeDA bwg_batch_pool__job_vectors 788 9 23_4]
+G c Z s s [constant_reference_typeDF bwg_batch_pool__job_vectors 788 9 23_4]
+G c Z s s [constant_reference_typeIP bwg_batch_pool__job_vectors 788 9 23_4]
+G c Z s s [reference_typeDI bwg_batch_pool__job_vectors 810 9 23_4]
+G c Z s s [reference_typeDA bwg_batch_pool__job_vectors 810 9 23_4]
+G c Z s s [reference_typeDF bwg_batch_pool__job_vectors 810 9 23_4]
+G c Z s s [reference_typeIP bwg_batch_pool__job_vectors 810 9 23_4]
+G c Z s s [elements_arrayIP bwg_batch_pool__job_vectors 729 9 23_4]
+G c Z s s [elements_arrayDI bwg_batch_pool__job_vectors 729 9 23_4]
+G c Z s s [elements_arrayDA bwg_batch_pool__job_vectors 729 9 23_4]
+G c Z s s [elements_arrayDF bwg_batch_pool__job_vectors 729 9 23_4]
+G c Z s s [elements_typeDI bwg_batch_pool__job_vectors 732 9 23_4]
+G c Z s s [elements_typeDF bwg_batch_pool__job_vectors 732 9 23_4]
+G c Z s s [elements_typeIP bwg_batch_pool__job_vectors 732 9 23_4]
+G c Z s s [iteratorDF bwg_batch_pool__job_vectors 857 9 23_4]
+G c Z s s [iteratorIP bwg_batch_pool__job_vectors 857 9 23_4]
+G c Z s s [free bwg_batch_pool__job_vectors 44 14 23_4]
+G c Z s s [append_slow_path bwg_batch_pool__job_vectors 47 14 23_4]
+G c Z s b [recommended_worker_count bwg_batch_pool 53 13 none]
+G c Z s b [start_batch bwg_batch_pool 58 13 none]
+G c Z s b [request_cancel bwg_batch_pool 64 14 none]
+G c Z s b [wait_and_destroy bwg_batch_pool 68 14 none]
+G c Z s b [enqueue bwg_batch_pool__job_queue 75 17 none]
+G c Z s b [close bwg_batch_pool__job_queue 76 17 none]
+G c Z s b [pop_or_shutdown bwg_batch_pool__job_queue 77 13 none]
+G c Z s b [job_queue__enqueueN bwg_batch_pool 75 7 none]
+G c Z s b [job_queue__enqueueP bwg_batch_pool 75 7 none]
+G c Z s b [job_queue__closeN bwg_batch_pool 76 7 none]
+G c Z s b [job_queue__closeP bwg_batch_pool 76 7 none]
+G c Z s b [initialize bwg_batch_pool__batch_tracker 90 17 none]
+G c Z s b [record_outcome bwg_batch_pool__batch_tracker 91 17 none]
+G c Z s b [worker_exiting bwg_batch_pool__batch_tracker 95 17 none]
+G c Z s b [wait_all_done bwg_batch_pool__batch_tracker 99 13 none]
+G c Z s b [get_snapshot bwg_batch_pool__batch_tracker 100 16 none]
+G c Z s b [batch_tracker__initializeN bwg_batch_pool 90 7 none]
+G c Z s b [batch_tracker__initializeP bwg_batch_pool 90 7 none]
+G c Z s b [batch_tracker__record_outcomeN bwg_batch_pool 91 7 none]
+G c Z s b [batch_tracker__record_outcomeP bwg_batch_pool 91 7 none]
+G c Z s b [batch_tracker__worker_exitingN bwg_batch_pool 95 7 none]
+G c Z s b [batch_tracker__worker_exitingP bwg_batch_pool 95 7 none]
+G c Z s b [batch_tracker__get_snapshotN bwg_batch_pool 100 7 none]
+G c Z s b [batch_tracker__get_snapshotP bwg_batch_pool 100 7 none]
+G c Z s b [batch_worker bwg_batch_pool 109 14 none]
+G c Z s s [batch_snapshotDI bwg_batch_pool 26 9 none]
+G c Z s s [batch_snapshotDA bwg_batch_pool 26 9 none]
+G c Z s s [batch_snapshotDF bwg_batch_pool 26 9 none]
+G c Z s s [batch_snapshotIP bwg_batch_pool 26 9 none]
+G c Z s s [job_queueVDI bwg_batch_pool 74 4 none]
+G c Z s s [job_queueVDF bwg_batch_pool 74 4 none]
+G c Z s s [job_queueVIP bwg_batch_pool 74 4 none]
+G c Z s s [P827sIP bwg_batch_pool 77 7 none]
+G c Z s s [batch_trackerVDI bwg_batch_pool 89 4 none]
+G c Z s s [batch_trackerVDF bwg_batch_pool 89 4 none]
+G c Z s s [batch_trackerVIP bwg_batch_pool 89 4 none]
+G c Z s s [batch_runDI bwg_batch_pool 120 9 none]
+G c Z s s [batch_runDF bwg_batch_pool 120 9 none]
+G c Z s s [batch_runIP bwg_batch_pool 120 9 none]
+G c Z s s [batch_workerVIP bwg_batch_pool 109 4 none]
+G c Z s s [worker_arrayIP bwg_batch_pool 117 9 none]
+G c Z b b [free_preset bwg_batch_pool 14 14 none]
+G c Z b b [free_schedule bwg_batch_pool 15 14 none]
+G c Z b b [free_worker bwg_batch_pool 16 14 none]
+G c Z b b [free_workers bwg_batch_pool 17 14 none]
+G c Z b b [free_run bwg_batch_pool 18 14 none]
+G c Z b b [acquire bwg_batch_pool__dir_mutex 23 13 none]
+G c Z b b [release bwg_batch_pool__dir_mutex 24 17 none]
+G c Z b b [dir_mutex__releaseN bwg_batch_pool 24 7 none]
+G c Z b b [dir_mutex__releaseP bwg_batch_pool 24 7 none]
+G c Z b b [dir_mutexTVDI bwg_batch_pool 22 4 none]
+G c Z b b [dir_mutexTVDF bwg_batch_pool 22 4 none]
+G c Z b b [dir_mutexTVIP bwg_batch_pool 22 4 none]
+G c Z b b [ensure_dir_exists bwg_batch_pool 41 14 none]
+G r s bwg_header [batch_jobIP bwg_batch_pool 12 9 none] [bwg_headerIP bwg_types 119 9 none]
+G r s cancel_token [start_batch bwg_batch_pool 58 13 none] [cancel_tokenVIP bwg_app_common 11 4 none]
+G r p none [request_cancel bwg_batch_pool 64 14 none] [request_cancel bwg_app_common__cancel_token 12 17 none]
+G r s bwg_header [pop_or_shutdown bwg_batch_pool__job_queue 77 13 none] [bwg_headerIP bwg_types 119 9 none]
+G r s bwg_header [batch_worker bwg_batch_pool 109 14 none] [bwg_headerIP bwg_types 119 9 none]
+G r s bwg_preset [batch_worker bwg_batch_pool 109 14 none] [bwg_presetIP bwg_types 106 9 none]
+G r s gnaural_schedule [batch_worker bwg_batch_pool 109 14 none] [gnaural_scheduleIP bwg_types 217 9 none]
+G r s convert_result [batch_worker bwg_batch_pool 109 14 none] [convert_resultIP bwg_app_common 21 9 none]
+G r l convert_result [batch_worker bwg_batch_pool 109 14 none] [convert_resultDI bwg_app_common 21 9 none]
+G r k convert_result [batch_worker bwg_batch_pool 109 14 none] [convert_resultDF bwg_app_common 21 9 none]
+G r p none [batch_worker bwg_batch_pool 109 14 none] [is_cancelled bwg_app_common__cancel_token 14 16 none]
+G r c none [batch_worker bwg_batch_pool 109 14 none] [parse_preset bwg_parser 32 14 none]
+G r c none [batch_worker bwg_batch_pool 109 14 none] [convert_preset_to_file bwg_file_io 39 14 none]
+G r s cancel_token [batch_runIP bwg_batch_pool 120 9 none] [cancel_tokenVIP bwg_app_common 11 4 none]
+X 1 ada.ads
+18K9*Ada 22e8 30|4r6 5r6 5r33 23r31 31|3r6 4r6 5r6 14r33 15r35 16r33 17r34
+. 18r30 49r17 50r13 55r19 234r45 258r48
+X 7 a-contai.ads
+16K13*Containers 28e19 30|4r10 23r35
+22I9*Count_Type<integer>
+X 11 a-convec.ads
+62I9 Index_Type 30|24r7
+63+9 Element_Type 30|24r31
+74k24*Vectors 878e27 30|4w21 23r46
+91R9*Vector<15|43R9> 30|59r33[23] 81r40[23] 31|271r33[30|23]
+175V13*Length{7|22I9} 31|86s36[30|23] 90s59[30|23] 275s49[30|23]
+483U14*Append 31|71s16[30|23]
+X 13 a-direct.ads
+76K13*Directories 524e20 31|3w10 49r21 50r17 55r23
+118U14*Create_Path 31|50s29
+310V13*Exists{boolean} 31|49s33 55s35
+X 14 a-except.ads
+44K13*Exceptions 309e19 31|4w10 234r49 258r52
+84V13*Exception_Message{string} 31|234s60 258s63
+X 17 a-iteint.ads
+24h9 Forward_Iterator
+32h9 Reversible_Iterator<24R9[11|119]>
+X 20 a-string.ads
+16K13*Strings 35e16 30|5r10 5r37
+X 24 a-strunb.ads
+91K21*Unbounded 1641e26 30|5w18 5r45
+105R9*Unbounded_String<15|43R9> 1620e15 30|16r23 17r23 34r24 35r24 36r24
+. 37r24 92r24 31|107r21
+109r4*Null_Unbounded_String{105R9} 30|16r44 17r44 34r44 35r44 36r44 37r44
+. 31|117r34 126r34 130r34
+111V13*Length{natural} 31|118s16
+122V13*To_Unbounded_String{105R9} 31|192s40 194s35 198s38 206s41 233s40 257s37
+135V13*To_String{string} 31|196s38 199s65 212s43
+X 28 a-uncdea.ads
+23u15*Unchecked_Deallocation 31|5w10 14r37 15r39 16r37 17r38 18r34
+X 29 bwg_app_common.ads
+7K9*Bwg_App_Common 37e19 30|6w6 6r33
+9E9*Export_Format 9e48 30|18r23
+9n27*Fmt_Gnaural{9E9} 30|18r44
+11W19*Cancel_Token 17e20 30|122r26
+12U17 Request_Cancel 31|319s21
+14V16 Is_Cancelled{boolean} 31|190s26 247s47 264s50
+19P9*Cancel_Token_Access(11W19) 30|111r27
+21R9*Convert_Result 28e14 30|93r24 31|108r21 185r24 231r30 255r27
+22b7*Ok{boolean} 31|114r17
+23b7*Was_Cancelled{boolean} 31|124r20 191m23
+24b7*Has_Unrendered_Bg{boolean} 31|121r20
+26r7*Detail{24|105R9} 31|116r38
+27r7*Err_Text{24|105R9} 31|127r38 131r38 192m23 194m23 198m26 206m29 233m28
+. 257m25
+X 30 bwg_batch_pool.ads
+10K9*Bwg_Batch_Pool 74E19 128l5 128e19 31|9b14 353l5 353t19
+12R9*Batch_Job 21e14 24r47 75r32 78r30 31|69r32 82r30 170r22
+13p7*Bytes{32|9P9} 31|193r26 202r29
+14r7*Header{34|119R9} 31|202r44
+15i7*Preset_Offset{natural} 31|202r56
+16r7*Out_Path{24|105R9} 31|212r58 222r41 235r47 259r44
+17r7*Out_Dir{24|105R9} 31|196r53 199r80
+18e7*Fmt{29|9E9} 31|213r47
+19b7*Normalize{boolean} 31|214r47
+20i7*Max_Seconds{natural} 31|215r47
+23K12*Job_Vectors[11|74] 59r21 81r28 31|271r21
+26R9*Batch_Snapshot 38e14 47r15 70r25 94r28 98r28 100r36 102r24 31|109r25
+. 139r27 161r36 174r22 280r29 325r25
+27i7*Done{natural} 31|112m16 112r35
+28i7*Total{natural} 31|101m29
+29i7*Succeeded{natural} 31|115m19 115r40
+30i7*Failed{natural} 31|129m19 129r40
+31b7*Cancelled{boolean} 31|125m19 143m19
+32b7*Has_Bg_Warning{boolean} 31|122m22
+33b7*Is_Finished{boolean} 31|150m19 282m27
+34r7*First_Output{24|105R9} 31|118r30 119m22
+35r7*Last_Path{24|105R9} 31|113m16
+36r7*Last_Detail{24|105R9} 31|116m19 126m19 130m19
+37r7*Last_Error{24|105R9} 31|117m19 127m19 131m19
+42h9*Batch_Listener 43r45 45p14 46r22
+43P9*Batch_Listener_Access(42R9) 60r21 113r18 124r18 31|272r21
+45x14*On_Batch_Event 46=7 47>7 31|226R25 238R31 249R19 266R22 283R25
+46r7 Self{42R9}
+47r7 Event{26R9}
+50R9*Batch_Run 51r40 120c9 126e14 31|18r58 293r51
+51P9*Batch_Run_Access(50R9) 61r56 64r36 69r28 31|18r69 273r56 293r27 316r36
+. 324r28
+53V13*Recommended_Worker_Count{positive} 53>39 31|60b13 66l8 66t32 292s18
+53i39 Job_Count{positive} 31|60b39 65r35
+58V13*Start_Batch{51P9} 59>7 60>7 61>7 31|270b13 314l8 314t19
+59r7 Jobs{11|91R9[23]} 31|271b7 275r44 298r21
+60p7 Listener{43P9} 31|272b7 278r13 283r16 295r26 310r28
+61i7 Max_Workers{natural} 31|273b7 291r16 291r50
+64U14*Request_Cancel 64>30 31|316b14 321l8 321t22
+64p30 Run{51P9} 31|316b30 318r10 319r10
+68U14*Wait_And_Destroy 69=7 70<7 31|323b14 351l8 351t24
+69p7 Run{51P9} 31|324b7 329r10 335r7 337r10 338r19 339r16 340r26 343r29 346r24
+. 349r22 350m17 350r17
+70r7 Final_State{26R9} 31|325b7 328m7 349m7
+74W19 Job_Queue 81E7 85l8 85e17 87r49 121r26 31|68b19 96l8 96t17
+75U17 Enqueue 75>26 31|69b17 73l11 73t18 299s23
+75r26 Job{12R9} 31|69b26 71r24
+76U17 Close 31|75b17 79l11 79t16 301s20
+77Y13 Pop_Or_Shutdown 78<10 79<10 31|81b13 95l11 95t26 180s16
+78r10 Job{12R9} 31|87m13 92m13
+79b10 Shutting_Down{boolean} 31|89m13 93m13
+81r7 Items{11|91R9[23]} 31|71r10 86r30 87r30 90r53
+82i7 Head{positive} 31|86r13 87r37 88r13 88r30 90r36
+83b7 Closed{boolean} 31|77r10 90r76
+84b7 Has_Work_Or_Closed{boolean} 31|72r10 78r10 83r44 90r13
+87P9 Job_Queue_Access(74W19) 110r18
+89W19 Batch_Tracker 102E7 105l8 105e21 107r53 123r26 31|98b19 165l8 165t21
+90U17 Initialize 90>29 90>51 31|99b17 104l11 104t21 296s22
+90i29 Total_Jobs{natural} 31|99b29 101r38 296r34
+90i51 Worker_Count{positive} 31|99b51 102r28 296r55
+91U17 Record_Outcome 92>10 93>10 94<10 31|106b17 134l11 134t25 222s21 235s27
+. 259s24
+92r10 Out_Path{24|105R9} 31|107b10 113r29 119r38
+93r10 Res{29|21R9} 31|108b10 114r13 116r34 121r16 124r16 127r34 131r34
+94r10 Snap{26R9} 31|109b10 133m10
+95U17 Worker_Exiting 96<10 97>10 98<10 31|136b17 154l11 154t25 247s15 264s18
+96b10 Is_Last{boolean} 31|137b10 148m10 149r13
+97b10 Was_Cancel{boolean} 31|138b10 142r13
+98r10 Final_Snap{26R9} 31|139b10 153m10
+99Y13 Wait_All_Done 31|156b13 159l11 159t24 335s19
+100V16 Get_Snapshot{26R9} 31|161b16 164l11 164t23 349s34
+102r7 State{26R9} 31|101r10 112r10 112r29 113r10 115r13 115r34 116r13 117r13
+. 118r24 119r16 122r16 125r13 126r13 127r13 129r13 129r34 130r13 131r13 133r18
+. 143r13 150r13 153r24 163r17
+103i7 Active_Workers{natural} 31|102r10 145r13 146r13 146r31 148r22
+104b7 All_Done{boolean} 31|103r10 151r13 156r32
+107P9 Batch_Tracker_Access(89W19) 112r18
+109T14 Batch_Worker 110d7 111d7 112d7 113d7 116r39 31|16r61 167b14 268l8
+. 268t20 306r36
+110p7 Queue{87P9} 31|180r10
+111p7 Cancel{29|19P9} 31|190r19 217r43 247r40 264r43
+112p7 Tracker{107P9} 31|222r13 235r19 247r7 259r16 264r10
+113p7 Listener{43P9} 31|225r16 226r16 237r22 238r22 248r27 249r10 265r30
+. 266r13
+116P9 Batch_Worker_Access(109T14) 117r54 31|16r75
+117A9 Worker_Array(116P9)<integer> 118r39 31|17r62 304r29
+118P9 Worker_Array_Access(117A9) 125r18 31|17r76
+121w7*Queue{74W19} 31|299r17 301r14 307m32
+122w7*Cancel{29|11W19} 31|308m32 319r14
+123w7*Tracker{89W19} 31|296r14 309m32 335r11 349r26
+124p7*Listener{43P9} 31|295m14
+125p7*Workers{118P9} 31|304m14 306r17 337r14 338r23 339r20 340r30 343m33
+. 346m28
+X 31 bwg_batch_pool.adb
+11P9 Preset_Access(34|106R9) 14r73 168r22
+12P9 Schedule_Access(34|217R9) 15r81 169r22
+14U14 Free_Preset[28|23] 244s7 262s10
+15U14 Free_Schedule[28|23] 245s7 263s10
+16U14 Free_Worker[28|23] 343s16
+17U14 Free_Workers[28|23] 346s10
+18U14 Free_Run[28|23] 350s7
+22w14 Dir_Mutex 29b19 39l8 39t17 47r7 57r7
+23Y13 Acquire 30b13 33l11 33t18 47s17
+24U17 Release 35b17 38l11 38t18 57s17
+26b7 Locked{boolean} 30r30 32r10 37r10
+41U14 Ensure_Dir_Exists 41b14 41>33 41<47 58l8 58t25 196s19
+41a33 Dir{string} 43r10 49r41 50r42 55r43
+41b47 Ok{boolean} 44m10 52m10 55m13
+61i7 CPUs{natural} 62r55
+62i7 Physical{positive} 63r55
+63i7 Capped{positive} 65r27
+82r10 Job{30|12R9}
+83b10 Shutting_Down{boolean}
+168p7 Preset_Ptr{11P9} 176m7 203r25 210r43 244m20 244r20 262m23 262r23
+169p7 Schedule_Ptr{12P9} 177m7 211r43 245m22 245r22 263m25 263r25
+170r7 Job{30|12R9} 180m33 193r22 196r49 199r76 202r25 202r40 202r52 212r54
+. 213r43 214r43 215r43 222r37 235r43 259r40
+171b7 Shutting_Down{boolean} 180m38 181r20
+172b7 In_Flight{boolean} 182m10 223m13 236m19 253r13
+173b7 Is_Last{boolean} 247m31 248r10 264m34 265r13
+174r7 Snap{30|26R9} 222m56 226r41 235m67 238r47 247m61 249r35 259m64 264m64
+. 266r38
+185r13 Res{29|21R9} 191m19 192m19 194m19 198m22 206m25 216m43 222r51
+186i13 Next_Off{natural} 203m41
+187e13 P_Status{34|228E9} 203m51 205r25 207r66
+188b13 Dir_Ok{boolean} 196m63 197r26
+229r18 E{14|53R9} 234r79
+231r19 Fail_Res{29|21R9} 233m19 235r57
+252r12 E{14|53R9} 258r82
+255r16 Fail_Res{29|21R9} 257m16 259r54
+275i7 Total{natural} 277r10 291r63 292r44 296r48
+280r16 Empty_Snap{30|26R9} 282m16 283r41
+290i10 Num_W{positive} 296r71 304r48 305r24
+293p10 Run{30|51P9} 295r10 296r10 299r13 301r10 304r10 306r13 307r28 308r28
+. 309r28 312r17
+298r14 Job{30|12R9} 299r32
+305i14 I{integer} 306r26
+338i14 I{integer} 339r29 340r39 343r42
+X 32 bwg_file_io.ads
+7K9*Bwg_File_IO 30|7w6 7r33 32|49e16
+9P9*Byte_Array_Access(34|8A9) 30|13r23
+39U14*Convert_Preset_To_File 31|209s25
+40r7 Preset{34|106R9} 31|210r28
+41r7 Schedule{34|217R9} 31|211r28
+42a7 Out_Path{string} 31|212r28
+43e7 Fmt{29|9E9} 31|213r28
+44b7 Normalize{boolean} 31|214r28
+45i7 Max_Seconds{natural} 31|215r28
+46r7 Result{29|21R9} 31|216r28
+47p7 Cancel{29|19P9} 31|217r28
+X 33 bwg_parser.ads
+5K9*Bwg_Parser 31|7w6 7r22 33|45e15
+32U14*Parse_Preset 31|201s22
+X 34 bwg_types.ads
+5K9*Bwg_Types 30|8w6 8r33 34|245e14
+7M12*Byte{36|81M9}
+8A9*Byte_Array(7M12)<integer>
+106R9*Bwg_Preset 31|11r35 14r61 176r27 34|114e14
+119R9*Bwg_Header 30|14r23 34|124e14
+217R9*Gnaural_Schedule 31|12r35 15r63 177r27 34|226e14
+228E9*Parse_Status 31|187r24 207r46 34|236e25
+229n7*Status_Ok{228E9} 31|205r37
+X 36 interfac.ads
+81M9*Unsigned_8
+X 39 system.ads
+37K9*System 31|6r6 61r47 39|214e11
+67M9*Address
+X 48 s-memory.ads
+51V13*Alloc{39|67M9} 101i<c,__gnat_malloc>22
+66U14*Free 102i<c,__gnat_free>22
+74V13*Realloc{39|67M9} 103i<c,__gnat_realloc>22
+X 49 s-multip.ads
+20K16*Multiprocessors 31|6w13 61r54 49|32e27
+23I9*CPU_Range<integer>
+25I12*CPU{23I9}
+29V13*Number_Of_CPUs{25I12} 31|61s70
+X 59 s-stausa.ads
+206U14*Initialize 207i<c,__gnat_stack_usage_initialize>22
+265U14*Output_Results 269i<c,__gnat_stack_usage_output_results>22
+X 61 s-stalib.adb
+87U14 Break_Start 88i<c,__gnat_break_start>22
+

@@ -55,206 +55,314 @@
 }
 ,
 {
-  "name": "Bwg_Wav_Synth.Phase_Inc_Arr",
-  "location": "bwg_wav_synth.adb:61:9",
-  "Size": 320,
-  "Alignment": 4,
-  "Component_Size": 32
-}
-,
-{
   "name": "Bwg_Wav_Synth.Lookup_Sine_2048.Q",
-  "location": "bwg_wav_synth.adb:75:7",
+  "location": "bwg_wav_synth.adb:74:7",
   "Size": 32,
   "Alignment": 4
 }
 ,
 {
   "name": "Bwg_Wav_Synth.Lookup_Sine_2048.Q_Rem",
-  "location": "bwg_wav_synth.adb:76:7",
+  "location": "bwg_wav_synth.adb:75:7",
   "Size": 32,
   "Alignment": 4
 }
 ,
 {
-  "name": "Bwg_Wav_Synth.Plan_Wav_Render.Abs_Max_Frames",
-  "location": "bwg_wav_synth.adb:192:7",
-  "Size": 64,
-  "Alignment": 8
-}
-,
-{
-  "name": "Bwg_Wav_Synth.Plan_Wav_Render.Cursor",
-  "location": "bwg_wav_synth.adb:193:7",
-  "Size": 64,
-  "Alignment": 8
-}
-,
-{
-  "name": "Bwg_Wav_Synth.Plan_Wav_Render.Total_Nat",
-  "location": "bwg_wav_synth.adb:194:7",
-  "Size": 64,
-  "Alignment": 8
-}
-,
-{
-  "name": "Bwg_Wav_Synth.Plan_Wav_Render.Has_Long_Loop",
-  "location": "bwg_wav_synth.adb:195:7",
-  "Size": 8,
-  "Alignment": 1
-}
-,
-{
-  "name": "Bwg_Wav_Synth.Plan_Wav_Render.Peak_Sum_Bps",
-  "location": "bwg_wav_synth.adb:196:7",
-  "Size": 64,
-  "Alignment": 8
-}
-,
-{
-  "name": "Bwg_Wav_Synth.Plan_Wav_Render.B_3.Rep",
-  "location": "bwg_wav_synth.adb:219:13",
-  "Size": 64,
-  "Alignment": 8
-}
-,
-{
-  "name": "Bwg_Wav_Synth.Plan_Wav_Render.B_3.Dur_Cmin",
-  "location": "bwg_wav_synth.adb:223:13",
-  "Size": 64,
-  "Alignment": 8
-}
-,
-{
-  "name": "Bwg_Wav_Synth.Plan_Wav_Render.B_3.Single_F",
-  "location": "bwg_wav_synth.adb:226:13",
-  "Size": 64,
-  "Alignment": 8
-}
-,
-{
-  "name": "Bwg_Wav_Synth.Plan_Wav_Render.B_3.Stage_Total",
-  "location": "bwg_wav_synth.adb:227:13",
-  "Size": 64,
-  "Alignment": 8
-}
-,
-{
-  "name": "Bwg_Wav_Synth.Plan_Wav_Render.B_3.End_F",
-  "location": "bwg_wav_synth.adb:228:13",
-  "Size": 64,
-  "Alignment": 8
-}
-,
-{
-  "name": "Bwg_Wav_Synth.Plan_Wav_Render.B_3.B_5.X",
-  "location": "bwg_wav_synth.adb:264:19",
+  "name": "Bwg_Wav_Synth.Sine_At.Idx0",
+  "location": "bwg_wav_synth.adb:92:7",
   "Size": 32,
   "Alignment": 4
 }
 ,
 {
-  "name": "Bwg_Wav_Synth.Plan_Wav_Render.B_3.B_5.Sum",
-  "location": "bwg_wav_synth.adb:265:19",
+  "name": "Bwg_Wav_Synth.Sine_At.Idx1",
+  "location": "bwg_wav_synth.adb:93:7",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Bwg_Wav_Synth.Sine_At.Frac",
+  "location": "bwg_wav_synth.adb:94:7",
   "Size": 64,
   "Alignment": 8
 }
 ,
 {
-  "name": "Bwg_Wav_Synth.Plan_Wav_Render.B_3.B_5.Nvl",
-  "location": "bwg_wav_synth.adb:266:19",
+  "name": "Bwg_Wav_Synth.Sine_At.S0",
+  "location": "bwg_wav_synth.adb:95:7",
   "Size": 64,
   "Alignment": 8
 }
 ,
 {
-  "name": "Bwg_Wav_Synth.Plan_Wav_Render.B_3.B_5.Nvr",
-  "location": "bwg_wav_synth.adb:267:19",
+  "name": "Bwg_Wav_Synth.Sine_At.S1",
+  "location": "bwg_wav_synth.adb:96:7",
   "Size": 64,
   "Alignment": 8
 }
 ,
 {
-  "name": "Bwg_Wav_Synth.Plan_Wav_Render.B_3.B_5.B_7.Vl",
-  "location": "bwg_wav_synth.adb:273:25",
+  "name": "Bwg_Wav_Synth.Sine_At.Val",
+  "location": "bwg_wav_synth.adb:97:7",
   "Size": 64,
   "Alignment": 8
 }
 ,
 {
-  "name": "Bwg_Wav_Synth.Plan_Wav_Render.B_3.B_5.B_7.Vr",
-  "location": "bwg_wav_synth.adb:275:25",
+  "name": "Bwg_Wav_Synth.Safe_Inc_U32",
+  "location": "bwg_wav_synth.adb:102:12",
+  "Object_Size": 32,
+  "Value_Size": 31,
+  "Alignment": 4
+}
+,
+{
+  "name": "Bwg_Wav_Synth.Freq_To_Inc.Tmp",
+  "location": "bwg_wav_synth.adb:107:7",
   "Size": 64,
   "Alignment": 8
 }
 ,
 {
-  "name": "Bwg_Wav_Synth.Plan_Wav_Render.B_8.Nat_Sec_I64",
-  "location": "bwg_wav_synth.adb:295:10",
+  "name": "Bwg_Wav_Synth.Period_To_Am_Inc.P_Clamped",
+  "location": "bwg_wav_synth.adb:121:7",
   "Size": 64,
   "Alignment": 8
 }
 ,
 {
-  "name": "Bwg_Wav_Synth.Plan_Wav_Render.B_8.Target",
-  "location": "bwg_wav_synth.adb:296:10",
+  "name": "Bwg_Wav_Synth.Period_To_Am_Inc.Freq_Mhz",
+  "location": "bwg_wav_synth.adb:125:7",
   "Size": 64,
   "Alignment": 8
 }
 ,
 {
-  "name": "Bwg_Wav_Synth.Plan_Wav_Render.B_8.B_9.Req_Sec",
-  "location": "bwg_wav_synth.adb:306:16",
+  "name": "Bwg_Wav_Synth.Step_Hp_Tpdf_Dither.Next_U",
+  "location": "bwg_wav_synth.adb:152:7",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Bwg_Wav_Synth.Step_Hp_Tpdf_Dither.Bits",
+  "location": "bwg_wav_synth.adb:153:7",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Bwg_Wav_Synth.Step_Hp_Tpdf_Dither.R_New",
+  "location": "bwg_wav_synth.adb:154:7",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Bwg_Wav_Synth.Step_Hp_Tpdf_Dither.Diff",
+  "location": "bwg_wav_synth.adb:155:7",
   "Size": 64,
   "Alignment": 8
 }
 ,
 {
-  "name": "Bwg_Wav_Synth.Plan_Wav_Render.B_8.B_9.Req_F",
-  "location": "bwg_wav_synth.adb:309:16",
+  "name": "Bwg_Wav_Synth.Clamped_Acc_T",
+  "location": "bwg_wav_synth.adb:162:12",
+  "Object_Size": 64,
+  "Value_Size": 33,
+  "Alignment": 8
+}
+,
+{
+  "name": "Bwg_Wav_Synth.Denom_T",
+  "location": "bwg_wav_synth.adb:163:12",
+  "Object_Size": 64,
+  "Value_Size": 31,
+  "Alignment": 8
+}
+,
+{
+  "name": "Bwg_Wav_Synth.Quantize_Dithered_16.Scaled_Acc",
+  "location": "bwg_wav_synth.adb:173:7",
   "Size": 64,
   "Alignment": 8
 }
 ,
 {
-  "name": "Bwg_Wav_Synth.Plan_Wav_Render.B_8.B_10.Def_F",
-  "location": "bwg_wav_synth.adb:318:16",
+  "name": "Bwg_Wav_Synth.Quantize_Dithered_16.Dither_Num",
+  "location": "bwg_wav_synth.adb:174:7",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Bwg_Wav_Synth.Quantize_Dithered_16.Num",
+  "location": "bwg_wav_synth.adb:175:7",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Bwg_Wav_Synth.Quantize_Dithered_16.Half_D",
+  "location": "bwg_wav_synth.adb:176:7",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Bwg_Wav_Synth.Quantize_Dithered_16.Rounded",
+  "location": "bwg_wav_synth.adb:177:7",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Bwg_Wav_Synth.Step_Channel_Noise.S",
+  "location": "bwg_wav_synth.adb:197:7",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Bwg_Wav_Synth.Step_Channel_Noise.Raw16",
+  "location": "bwg_wav_synth.adb:198:7",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Bwg_Wav_Synth.Step_Channel_Noise.W",
+  "location": "bwg_wav_synth.adb:199:7",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Bwg_Wav_Synth.Step_Channel_Noise.P0",
+  "location": "bwg_wav_synth.adb:200:7",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Bwg_Wav_Synth.Step_Channel_Noise.P1",
+  "location": "bwg_wav_synth.adb:201:7",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Bwg_Wav_Synth.Step_Channel_Noise.P2",
+  "location": "bwg_wav_synth.adb:202:7",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Bwg_Wav_Synth.Step_Channel_Noise.Pk",
+  "location": "bwg_wav_synth.adb:203:7",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Bwg_Wav_Synth.Step_Channel_Noise.Br",
+  "location": "bwg_wav_synth.adb:204:7",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Bwg_Wav_Synth.Step_Channel_Noise.Br_S",
+  "location": "bwg_wav_synth.adb:205:7",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Bwg_Wav_Synth.Step_Channel_Noise.Mix",
+  "location": "bwg_wav_synth.adb:206:7",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Bwg_Wav_Synth.Step_Channel_Noise.B_1.T",
+  "location": "bwg_wav_synth.adb:237:13",
   "Size": 64,
   "Alignment": 8
 }
 ,
 {
   "name": "Bwg_Wav_Synth.Put_I16_Le.U",
-  "location": "bwg_wav_synth.adb:379:7",
+  "location": "bwg_wav_synth.adb:482:7",
   "Size": 32,
   "Alignment": 4
 }
 ,
 {
   "name": "Bwg_Wav_Synth.Compute_Fade_Envelope.Fade_Frames",
-  "location": "bwg_wav_synth.adb:423:7",
+  "location": "bwg_wav_synth.adb:528:7",
   "Size": 64,
   "Alignment": 8
 }
 ,
 {
   "name": "Bwg_Wav_Synth.Compute_Fade_Envelope.Env_In",
-  "location": "bwg_wav_synth.adb:424:7",
+  "location": "bwg_wav_synth.adb:529:7",
   "Size": 64,
   "Alignment": 8
 }
 ,
 {
   "name": "Bwg_Wav_Synth.Compute_Fade_Envelope.Env_Out",
-  "location": "bwg_wav_synth.adb:425:7",
+  "location": "bwg_wav_synth.adb:530:7",
   "Size": 64,
   "Alignment": 8
 }
 ,
 {
-  "name": "Bwg_Wav_Synth.Compute_Fade_Envelope.B_11.Rem_End",
-  "location": "bwg_wav_synth.adb:434:10",
+  "name": "Bwg_Wav_Synth.Compute_Fade_Envelope.B_12.Rem_End",
+  "location": "bwg_wav_synth.adb:539:10",
   "Size": 64,
   "Alignment": 8
+}
+,
+{
+  "name": "Bwg_Wav_Synth.Lerp_Bps.Diff",
+  "location": "bwg_wav_synth.adb:556:7",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Bwg_Wav_Synth.Lerp_Inc.V0",
+  "location": "bwg_wav_synth.adb:569:7",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Bwg_Wav_Synth.Lerp_Inc.V1",
+  "location": "bwg_wav_synth.adb:570:7",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Bwg_Wav_Synth.Lerp_Inc.Res",
+  "location": "bwg_wav_synth.adb:571:7",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Bwg_Wav_Synth.Safe_Inc_Arr",
+  "location": "bwg_wav_synth.adb:582:9",
+  "Size": 320,
+  "Alignment": 4,
+  "Component_Size": 32
 }
 ]

@@ -1,275 +1,12 @@
 	.file	"bwg_wav_synth.adb"
 	.text
 	.section .rdata,"dr"
-.LC4:
+	.align 8
+.LC6:
+	.ascii "failed precondition from bwg_wav_synth.adb:554"
+.LC7:
 	.ascii "bwg_wav_synth.adb"
 	.space 1
-	.text
-	.align 2
-	.p2align 4
-	.def	bwg_wav_synth__step_channel_noise___wrapped_statements.5;	.scl	3;	.type	32;	.endef
-	.seh_proc	bwg_wav_synth__step_channel_noise___wrapped_statements.5
-bwg_wav_synth__step_channel_noise___wrapped_statements.5:
-.LFB17:
-	pushq	%rbx
-	.seh_pushreg	%rbx
-	orb	$0, -4096(%rsp)
-	orb	$0, -8192(%rsp)
-	orb	$0, -12288(%rsp)
-	orb	$0, -12320(%rsp)
-	subq	$32, %rsp
-	.seh_stackalloc	32
-	.seh_endprologue
-	movl	28(%r10), %eax
-	testl	%eax, %eax
-	je	.L28
-	movl	%eax, %edx
-	sall	$13, %edx
-	xorl	%eax, %edx
-	movl	%edx, %eax
-	shrl	$17, %eax
-	xorl	%edx, %eax
-	movl	%eax, %ecx
-	sall	$5, %ecx
-	cmpl	%eax, %ecx
-	jne	.L43
-	movl	$1831565813, %ecx
-	movl	$3074060, %r9d
-	movl	$4890550, %r11d
-	movl	$2515140, %ebx
-	movl	$9781100, %edx
-	movl	$13973, %r8d
-	jmp	.L2
-	.p2align 4,,10
-	.p2align 3
-.L28:
-	movl	$-2020058459, %ecx
-	movq	$-3390640, %r9
-	movq	$-5394200, %r11
-	movq	$-2774160, %rbx
-	movq	$-10788400, %rdx
-	movq	$-15412, %r8
-.L2:
-	movl	%ecx, 28(%r10)
-	movslq	20(%r10), %rcx
-	movslq	24(%r10), %rax
-	imulq	$3948, %rcx, %rcx
-	imulq	$4087, %rax, %rax
-	addq	%r11, %rcx
-	movslq	16(%r10), %r11
-	addq	%rbx, %rax
-	imulq	$3190, %r11, %r11
-	addq	%rdx, %r11
-	cmpq	$-134217727, %rax
-	jl	.L30
-	movl	$32767, %edx
-	cmpq	$134217727, %rax
-	jg	.L4
-	testq	%rax, %rax
-	leaq	4095(%rax), %rdx
-	cmovns	%rax, %rdx
-	sarq	$12, %rdx
-.L4:
-	movl	%edx, 24(%r10)
-	cmpq	$-134217727, %rcx
-	jl	.L32
-	cmpq	$134217727, %rcx
-	jg	.L44
-	testq	%rcx, %rcx
-	leaq	4095(%rcx), %rax
-	cmovns	%rcx, %rax
-	sarq	$12, %rax
-	movl	%eax, %ecx
-.L5:
-	movl	%ecx, 20(%r10)
-	cmpq	$-134217727, %r11
-	jl	.L45
-	movslq	%edx, %rdx
-	addq	%rax, %rdx
-	cmpq	$134217727, %r11
-	jg	.L11
-	testq	%r11, %r11
-	leaq	4095(%r11), %rax
-	cmovns	%r11, %rax
-	sarq	$12, %rax
-	addq	%rax, %rdx
-	movl	%eax, 16(%r10)
-	cmpq	$-32767, %rdx
-	jl	.L14
-.L12:
-	movl	$32767, %ecx
-	cmpq	$32767, %rdx
-	jg	.L10
-.L8:
-	movslq	%edx, %rcx
-.L10:
-	movslq	12(%r10), %rax
-	imulq	$4064, %rax, %rax
-	addq	%r9, %rax
-	cmpq	$-134217727, %rax
-	jl	.L34
-	cmpq	$134217727, %rax
-	jg	.L35
-	testq	%rax, %rax
-	leaq	4095(%rax), %rdx
-	cmovns	%rax, %rdx
-	sarq	$12, %rdx
-	movl	%edx, %eax
-	addq	%rdx, %rdx
-	cmpq	$-32767, %rdx
-	jl	.L36
-	cmpq	$32767, %rdx
-	movl	$32767, %r9d
-	cmovg	%r9d, %edx
-.L15:
-	movq	(%r10), %r9
-	movl	%eax, 12(%r10)
-	cmpq	$5000, %r9
-	jg	.L16
-	movl	$5000, %eax
-	subq	%r9, %rax
-	imulq	%r8, %rax
-	jo	.L22
-	imulq	%r9, %rcx
-	jo	.L22
-	addq	%rax, %rcx
-	jo	.L22
-.L41:
-	movabsq	$3777893186295716171, %rax
-	imulq	%rcx
-	sarq	$63, %rcx
-	sarq	$10, %rdx
-	subq	%rcx, %rdx
-	cmpq	$-32767, %rdx
-	jl	.L38
-	cmpq	$32767, %rdx
-	movl	$32767, %eax
-	cmovg	%eax, %edx
-.L27:
-	movl	%edx, 8(%r10)
-	nop
-	addq	$32, %rsp
-	popq	%rbx
-	ret
-	.p2align 4,,10
-	.p2align 3
-.L11:
-	movl	$32767, 16(%r10)
-	addq	$32767, %rdx
-	jmp	.L12
-	.p2align 4,,10
-	.p2align 3
-.L16:
-	subq	$5000, %r9
-	cmpq	$10000, %r9
-	jg	.L46
-	movl	$5000, %eax
-	movslq	%edx, %rdx
-	subq	%r9, %rax
-	imulq	%rdx, %r9
-	imulq	%rax, %rcx
-	addq	%r9, %rcx
-	jmp	.L41
-	.p2align 4,,10
-	.p2align 3
-.L44:
-	movl	$32767, 20(%r10)
-	cmpq	$-134217727, %r11
-	jl	.L47
-	addl	$32767, %edx
-	cmpq	$134217727, %r11
-	jg	.L11
-	testq	%r11, %r11
-	leaq	4095(%r11), %rax
-	cmovns	%r11, %rax
-	sarq	$12, %rax
-	movl	%eax, 16(%r10)
-	addq	%rax, %rdx
-	jmp	.L12
-	.p2align 4,,10
-	.p2align 3
-.L35:
-	movl	$32767, %eax
-	movl	$32767, %edx
-	jmp	.L15
-	.p2align 4,,10
-	.p2align 3
-.L43:
-	xorl	%eax, %ecx
-	movl	%ecx, %eax
-	shrl	$16, %eax
-	movl	%eax, %r8d
-	cmpl	$32767, %eax
-	ja	.L3
-	sarq	%r8
-	imulq	$700, %r8, %rdx
-	imulq	$180, %r8, %rbx
-	imulq	$350, %r8, %r11
-	imulq	$220, %r8, %r9
-	jmp	.L2
-	.p2align 4,,10
-	.p2align 3
-.L38:
-	movl	$-32767, %edx
-	jmp	.L27
-	.p2align 4,,10
-	.p2align 3
-.L32:
-	movq	$-32767, %rax
-	movl	$-32767, %ecx
-	jmp	.L5
-	.p2align 4,,10
-	.p2align 3
-.L30:
-	movl	$-32767, %edx
-	jmp	.L4
-.L45:
-	movslq	%edx, %rdx
-	movl	$-32767, 16(%r10)
-	leaq	-32767(%rax,%rdx), %rdx
-	cmpq	$-32767, %rdx
-	jge	.L8
-	.p2align 4
-	.p2align 3
-.L14:
-	movq	$-32767, %rcx
-	jmp	.L10
-	.p2align 4,,10
-	.p2align 3
-.L34:
-	movl	$-32767, %eax
-	movl	$-32767, %edx
-	jmp	.L15
-.L47:
-	movl	$-32767, 16(%r10)
-	jmp	.L8
-.L36:
-	movl	$-32767, %edx
-	jmp	.L15
-.L22:
-	movl	$174, %edx
-	leaq	.LC4(%rip), %rcx
-	call	__gnat_rcheck_CE_Overflow_Check
-.L46:
-	movl	$177, %edx
-	leaq	.LC4(%rip), %rcx
-	call	__gnat_rcheck_CE_Range_Check
-.L3:
-	leaq	-65536(%r8), %rax
-	movl	$2, %r9d
-	cqto
-	idivq	%r9
-	imulq	$180, %rax, %rbx
-	movq	%rax, %r8
-	imulq	$350, %rax, %r11
-	imulq	$700, %rax, %rdx
-	imulq	$220, %rax, %r9
-	jmp	.L2
-	.seh_endproc
-	.section .rdata,"dr"
-	.align 8
-.LC5:
-	.ascii "failed precondition from bwg_wav_synth.adb:377"
 	.align 8
 .LC1:
 	.long	1
@@ -277,10 +14,592 @@ bwg_wav_synth__step_channel_noise___wrapped_statements.5:
 	.text
 	.align 2
 	.p2align 4
+	.def	bwg_wav_synth__lerp_bps;	.scl	3;	.type	32;	.endef
+	.seh_proc	bwg_wav_synth__lerp_bps
+bwg_wav_synth__lerp_bps:
+.LFB31:
+	orb	$0, -4096(%rsp)
+	orb	$0, -8192(%rsp)
+	orb	$0, -12288(%rsp)
+	orb	$0, -12344(%rsp)
+	subq	$56, %rsp
+	.seh_stackalloc	56
+	.seh_endprologue
+	cmpl	%r9d, %r8d
+	jg	.L11
+	movl	%r8d, %eax
+	subq	%rcx, %rdx
+	imulq	%rdx, %rax
+	jo	.L8
+	cqto
+	movl	%r9d, %r9d
+	idivq	%r9
+	addq	%rax, %rcx
+	jo	.L8
+	movl	$10000, %eax
+	cmpq	%rax, %rcx
+	cmovle	%rcx, %rax
+	xorl	%edx, %edx
+	testq	%rax, %rax
+	cmovs	%rdx, %rax
+	nop
+	addq	$56, %rsp
+	ret
+.L8:
+	movl	$558, %edx
+	leaq	.LC7(%rip), %rcx
+	call	__gnat_rcheck_CE_Overflow_Check
+.L11:
+	leaq	.LC6(%rip), %rax
+	leaq	32(%rsp), %rcx
+	movq	%rax, 32(%rsp)
+	leaq	.LC1(%rip), %rax
+	movq	%rax, 40(%rsp)
+	call	system__assertions__raise_assert_failure
+	nop
+	.seh_endproc
+	.section .rdata,"dr"
+	.align 8
+.LC8:
+	.ascii "failed precondition from bwg_wav_synth.adb:567"
+	.text
+	.align 2
+	.p2align 4
+	.def	bwg_wav_synth__lerp_inc;	.scl	3;	.type	32;	.endef
+	.seh_proc	bwg_wav_synth__lerp_inc
+bwg_wav_synth__lerp_inc:
+.LFB32:
+	orb	$0, -4096(%rsp)
+	orb	$0, -8192(%rsp)
+	orb	$0, -12288(%rsp)
+	orb	$0, -12344(%rsp)
+	subq	$56, %rsp
+	.seh_stackalloc	56
+	.seh_endprologue
+	cmpl	%r9d, %r8d
+	jg	.L17
+	movl	%edx, %eax
+	movl	%ecx, %ecx
+	movl	%r8d, %r8d
+	movl	%r9d, %r9d
+	subq	%rcx, %rax
+	imulq	%r8, %rax
+	cqto
+	idivq	%r9
+	addq	%rax, %rcx
+	xorl	%eax, %eax
+	testq	%rcx, %rcx
+	jle	.L12
+	cmpq	$2147483646, %rcx
+	movl	$2147483647, %eax
+	cmovle	%ecx, %eax
+.L12:
+	nop
+	addq	$56, %rsp
+	ret
+.L17:
+	leaq	.LC8(%rip), %rax
+	leaq	32(%rsp), %rcx
+	movq	%rax, 32(%rsp)
+	leaq	.LC1(%rip), %rax
+	movq	%rax, 40(%rsp)
+	call	system__assertions__raise_assert_failure
+	nop
+	.seh_endproc
+	.align 2
+	.p2align 4
+	.def	bwg_wav_synth__quantize_dithered_16;	.scl	3;	.type	32;	.endef
+	.seh_proc	bwg_wav_synth__quantize_dithered_16
+bwg_wav_synth__quantize_dithered_16:
+.LFB15:
+	.seh_endprologue
+	movslq	%r9d, %r9
+	movq	%rdx, %rax
+	imulq	%r8, %r9
+	testq	%r9, %r9
+	leaq	32767(%r9), %rdx
+	cmovns	%r9, %rdx
+	imulq	%rax, %rcx
+	movq	%r8, %rax
+	sarq	%rax
+	sarq	$15, %rdx
+	addq	%rcx, %rdx
+	js	.L19
+	addq	%rdx, %rax
+	cqto
+	idivq	%r8
+.L20:
+	cmpq	$-32767, %rax
+	jl	.L22
+	cmpq	$32767, %rax
+	movl	$32767, %edx
+	cmovg	%edx, %eax
+	nop
+	ret
+	.p2align 4,,10
+	.p2align 3
+.L19:
+	subq	%rdx, %rax
+	cqto
+	idivq	%r8
+	negq	%rax
+	jmp	.L20
+	.p2align 4,,10
+	.p2align 3
+.L22:
+	movl	$-32767, %eax
+	nop
+	ret
+	.seh_endproc
+	.align 2
+	.p2align 4
+	.def	bwg_wav_synth__step_channel_noise;	.scl	3;	.type	32;	.endef
+	.seh_proc	bwg_wav_synth__step_channel_noise
+bwg_wav_synth__step_channel_noise:
+.LFB16:
+	pushq	%r12
+	.seh_pushreg	%r12
+	pushq	%rbp
+	.seh_pushreg	%rbp
+	pushq	%rdi
+	.seh_pushreg	%rdi
+	pushq	%rsi
+	.seh_pushreg	%rsi
+	pushq	%rbx
+	.seh_pushreg	%rbx
+	.seh_endprologue
+	movq	96(%rsp), %rax
+	testl	%edx, %edx
+	je	.L41
+	movl	%edx, %r10d
+	sall	$13, %r10d
+	xorl	%edx, %r10d
+	movl	%r10d, %edx
+	shrl	$17, %edx
+	xorl	%r10d, %edx
+	movl	%edx, %r10d
+	sall	$5, %r10d
+	cmpl	%edx, %r10d
+	jne	.L62
+	movl	$3074060, %ebp
+	movl	$873, %ebx
+	movl	$9781100, %edx
+	movl	$4890550, %r11d
+	movl	$2515140, %edi
+	movl	$13973, %esi
+	movl	$1831565813, %r10d
+	jmp	.L25
+	.p2align 4,,10
+	.p2align 3
+.L41:
+	movq	$-3390640, %rbp
+	movq	$-963, %rbx
+	movq	$-10788400, %rdx
+	movq	$-5394200, %r11
+	movq	$-2774160, %rdi
+	movq	$-15412, %rsi
+	movl	$-2020058459, %r10d
+.L25:
+	movslq	%r8d, %r8
+	movslq	%r9d, %r9
+	imulq	$4087, %r8, %r8
+	imulq	$3948, %r9, %r9
+	addq	%rdi, %r8
+	movslq	80(%rsp), %rdi
+	addq	%r11, %r9
+	imulq	$3190, %rdi, %rdi
+	addq	%rdx, %rdi
+	cmpq	$-134217727, %r8
+	jl	.L63
+	cmpq	$134217727, %r8
+	jg	.L47
+	testq	%r8, %r8
+	leaq	4095(%r8), %rdx
+	cmovns	%r8, %rdx
+	sarq	$12, %rdx
+	movl	%edx, %r11d
+.L32:
+	cmpq	$-134217727, %r9
+	jl	.L64
+.L28:
+	cmpq	$134217727, %r9
+	jg	.L65
+	testq	%r9, %r9
+	leaq	4095(%r9), %r12
+	cmovns	%r9, %r12
+	sarq	$12, %r12
+	movl	%r12d, %r8d
+	cmpq	$-134217727, %rdi
+	jl	.L52
+.L33:
+	cmpq	$134217727, %rdi
+	jg	.L66
+.L30:
+	leaq	4095(%rdi), %r9
+	testq	%rdi, %rdi
+	cmovs	%r9, %rdi
+	sarq	$12, %rdi
+	movl	%edi, %r9d
+.L35:
+	addq	%r12, %rdx
+	addq	%rdi, %rdx
+	addq	%rdx, %rbx
+	cmpq	$-32767, %rbx
+	jl	.L54
+.L36:
+	movl	$32767, %edi
+	cmpq	$32767, %rbx
+	jg	.L29
+.L31:
+	movq	%rbx, %rdi
+.L29:
+	movslq	88(%rsp), %rbx
+	imulq	$4064, %rbx, %rbx
+	addq	%rbp, %rbx
+	cmpq	$-134217727, %rbx
+	jl	.L56
+	cmpq	$134217727, %rbx
+	jg	.L57
+	testq	%rbx, %rbx
+	leaq	4095(%rbx), %rdx
+	cmovns	%rbx, %rdx
+	sarq	$12, %rdx
+	movl	%edx, %ebx
+	addq	%rdx, %rdx
+	cmpq	$-32767, %rdx
+	jl	.L58
+	cmpq	$32767, %rdx
+	movl	$32767, %ebp
+	cmovg	%ebp, %edx
+.L37:
+	cmpq	$5000, %rax
+	jle	.L67
+	subq	$5000, %rax
+	movl	$5000, %esi
+	movslq	%edx, %rdx
+	subq	%rax, %rsi
+	imulq	%rdx, %rax
+	imulq	%rdi, %rsi
+	addq	%rax, %rsi
+	movabsq	$3777893186295716171, %rax
+	imulq	%rsi
+	sarq	$63, %rsi
+	sarq	$10, %rdx
+	subq	%rsi, %rdx
+.L39:
+	cmpq	$-32767, %rdx
+	jl	.L60
+	cmpq	$32767, %rdx
+	movl	$32767, %eax
+	cmovg	%eax, %edx
+.L40:
+	movq	%rcx, %rax
+	movl	%r10d, (%rcx)
+	movl	%r11d, 4(%rcx)
+	movl	%r8d, 8(%rcx)
+	movl	%r9d, 12(%rcx)
+	movl	%ebx, 16(%rcx)
+	movl	%edx, 20(%rcx)
+	nop
+	popq	%rbx
+	popq	%rsi
+	popq	%rdi
+	popq	%rbp
+	popq	%r12
+	ret
+	.p2align 4,,10
+	.p2align 3
+.L67:
+	movl	$5000, %edx
+	imulq	%rax, %rdi
+	subq	%rax, %rdx
+	movabsq	$3777893186295716171, %rax
+	imulq	%rsi, %rdx
+	addq	%rdx, %rdi
+	imulq	%rdi
+	sarq	$63, %rdi
+	sarq	$10, %rdx
+	subq	%rdi, %rdx
+	jmp	.L39
+	.p2align 4,,10
+	.p2align 3
+.L66:
+	movl	$32767, %edi
+	movl	$32767, %r9d
+	jmp	.L35
+	.p2align 4,,10
+	.p2align 3
+.L47:
+	movl	$32767, %edx
+	movl	$32767, %r11d
+	jmp	.L32
+	.p2align 4,,10
+	.p2align 3
+.L65:
+	movl	$32767, %r12d
+	movl	$32767, %r8d
+	cmpq	$-134217727, %rdi
+	jl	.L52
+	cmpq	$134217727, %rdi
+	jle	.L30
+	leaq	65534(%rdx,%rbx), %rbx
+	movl	$32767, %r9d
+	jmp	.L36
+	.p2align 4,,10
+	.p2align 3
+.L57:
+	movl	$32767, %ebx
+	movl	$32767, %edx
+	jmp	.L37
+	.p2align 4,,10
+	.p2align 3
+.L62:
+	xorl	%edx, %r10d
+	movl	%r10d, %edx
+	shrl	$16, %edx
+	movl	%edx, %ebx
+	cmpl	$32767, %edx
+	ja	.L26
+	movq	%rbx, %rsi
+	sarq	$5, %rbx
+	sarq	%rsi
+	imulq	$180, %rsi, %rdi
+	imulq	$350, %rsi, %r11
+	imulq	$700, %rsi, %rdx
+	imulq	$220, %rsi, %rbp
+	jmp	.L25
+	.p2align 4,,10
+	.p2align 3
+.L26:
+	leaq	-65535(%rbx), %rsi
+	leaq	-65505(%rbx), %rbp
+	sarq	%rsi
+	imulq	$180, %rsi, %rdi
+	imulq	$350, %rsi, %r11
+	imulq	$700, %rsi, %rdx
+	subq	$65536, %rbx
+	cmovs	%rbp, %rbx
+	imulq	$220, %rsi, %rbp
+	sarq	$5, %rbx
+	jmp	.L25
+	.p2align 4,,10
+	.p2align 3
+.L60:
+	movl	$-32767, %edx
+	jmp	.L40
+	.p2align 4,,10
+	.p2align 3
+.L56:
+	movl	$-32767, %ebx
+	movl	$-32767, %edx
+	jmp	.L37
+	.p2align 4,,10
+	.p2align 3
+.L54:
+	movq	$-32767, %rdi
+	jmp	.L29
+	.p2align 4,,10
+	.p2align 3
+.L63:
+	cmpq	$-134217727, %r9
+	jl	.L68
+	movq	$-32767, %rdx
+	movl	$-32767, %r11d
+	jmp	.L28
+	.p2align 4,,10
+	.p2align 3
+.L52:
+	movq	$-32767, %rdi
+	movl	$-32767, %r9d
+	jmp	.L35
+	.p2align 4,,10
+	.p2align 3
+.L64:
+	cmpq	$-134217727, %rdi
+	jl	.L69
+	movq	$-32767, %r12
+	movl	$-32767, %r8d
+	jmp	.L33
+.L58:
+	movl	$-32767, %edx
+	jmp	.L37
+.L68:
+	cmpq	$-134217727, %rdi
+	jl	.L44
+	cmpq	$134217727, %rdi
+	jg	.L70
+	movq	$-32767, %r12
+	movq	$-32767, %rdx
+	movl	$-32767, %r8d
+	movl	$-32767, %r11d
+	jmp	.L30
+.L69:
+	leaq	-65534(%rdx,%rbx), %rbx
+	cmpq	$-32767, %rbx
+	jl	.L49
+	movl	$-32767, %r8d
+	movl	$-32767, %r9d
+	jmp	.L31
+.L70:
+	subq	$32767, %rbx
+	cmpq	$-32767, %rbx
+	jl	.L46
+	movl	$-32767, %r8d
+	movl	$32767, %r9d
+	movl	$-32767, %r11d
+	jmp	.L31
+.L44:
+	movl	$-32767, %r9d
+	movl	$-32767, %r8d
+	movl	$-32767, %r11d
+	movq	$-32767, %rdi
+	jmp	.L29
+.L49:
+	movl	$-32767, %r9d
+	movl	$-32767, %r8d
+	movq	$-32767, %rdi
+	jmp	.L29
+.L46:
+	movl	$32767, %r9d
+	movl	$-32767, %r8d
+	movl	$-32767, %r11d
+	movq	$-32767, %rdi
+	jmp	.L29
+	.seh_endproc
+	.section .rdata,"dr"
+	.align 8
+.LC9:
+	.ascii "Loop_Invariant failed at bwg_wav_synth.adb:259"
+	.text
+	.align 2
+	.p2align 4
+	.def	bwg_wav_synth__update_peak_at_x___wrapped_statements.1;	.scl	3;	.type	32;	.endef
+	.seh_proc	bwg_wav_synth__update_peak_at_x___wrapped_statements.1
+bwg_wav_synth__update_peak_at_x___wrapped_statements.1:
+.LFB18:
+	pushq	%r13
+	.seh_pushreg	%r13
+	pushq	%r12
+	.seh_pushreg	%r12
+	pushq	%rbp
+	.seh_pushreg	%rbp
+	pushq	%rdi
+	.seh_pushreg	%rdi
+	pushq	%rsi
+	.seh_pushreg	%rsi
+	pushq	%rbx
+	.seh_pushreg	%rbx
+	orb	$0, -4096(%rsp)
+	orb	$0, -8192(%rsp)
+	orb	$0, -12288(%rsp)
+	orb	$0, -12344(%rsp)
+	subq	$56, %rsp
+	.seh_stackalloc	56
+	.seh_endprologue
+	movq	8(%r10), %rax
+	movl	16(%r10), %edx
+	leaq	2428(%rax), %rcx
+	movq	%r10, %rdi
+	call	bwg_curve_math__eval_curve
+	movl	16(%rdi), %edx
+	movslq	%eax, %r12
+	movq	8(%rdi), %rax
+	leaq	3636(%rax), %rcx
+	call	bwg_curve_math__eval_curve
+	movq	8(%rdi), %rcx
+	movl	(%rcx), %edx
+	cmpl	$10, %edx
+	ja	.L81
+	movl	$10000, %r8d
+	cltq
+	cmpq	%r8, %r12
+	cmovg	%r8, %r12
+	cmpq	%r8, %rax
+	cmovg	%r8, %rax
+	cmpq	%rax, %r12
+	cmovl	%rax, %r12
+	xorl	%eax, %eax
+	testq	%r12, %r12
+	cmovs	%rax, %r12
+	testl	%edx, %edx
+	je	.L73
+	leal	-1(%rdx), %ebp
+	movl	$20000, %r13d
+	movl	$15716, %esi
+	imulq	$10872, %rbp, %rbp
+	addq	$15716, %rbp
+	jmp	.L74
+	.p2align 4,,10
+	.p2align 3
+.L76:
+	cmpq	%r13, %r12
+	jg	.L75
+	movq	8(%rdi), %rcx
+	addq	$10872, %rsi
+	addq	$10000, %r13
+.L74:
+	movl	16(%rdi), %edx
+	addq	%rsi, %rcx
+	call	bwg_curve_math__eval_curve
+	movl	16(%rdi), %edx
+	movl	%eax, %ebx
+	movq	8(%rdi), %rax
+	leaq	1208(%rax,%rsi), %rcx
+	call	bwg_curve_math__eval_curve
+	movl	$10000, %edx
+	movl	$10000, %ecx
+	cltq
+	cmpq	%rdx, %rax
+	cmovg	%rdx, %rax
+	movslq	%ebx, %rdx
+	cmpq	%rcx, %rdx
+	cmovg	%rcx, %rdx
+	cmpq	%rdx, %rax
+	cmovl	%rdx, %rax
+	xorl	%edx, %edx
+	testq	%rax, %rax
+	cmovs	%rdx, %rax
+	addq	%rax, %r12
+	cmpq	%rsi, %rbp
+	jne	.L76
+.L73:
+	cmpq	(%rdi), %r12
+	jle	.L71
+	movq	%r12, (%rdi)
+.L71:
+	nop
+	addq	$56, %rsp
+	popq	%rbx
+	popq	%rsi
+	popq	%rdi
+	popq	%rbp
+	popq	%r12
+	popq	%r13
+	ret
+.L75:
+	leaq	.LC9(%rip), %rax
+	leaq	32(%rsp), %rcx
+	movq	%rax, 32(%rsp)
+	leaq	.LC1(%rip), %rax
+	movq	%rax, 40(%rsp)
+	call	system__assertions__raise_assert_failure
+.L81:
+	movl	$258, %edx
+	leaq	.LC7(%rip), %rcx
+	call	__gnat_rcheck_CE_Invalid_Data
+	nop
+	.seh_endproc
+	.section .rdata,"dr"
+	.align 8
+.LC10:
+	.ascii "failed precondition from bwg_wav_synth.adb:480"
+	.text
+	.align 2
+	.p2align 4
 	.def	bwg_wav_synth__put_i16_le;	.scl	3;	.type	32;	.endef
 	.seh_proc	bwg_wav_synth__put_i16_le
 bwg_wav_synth__put_i16_le:
-.LFB23:
+.LFB27:
 	orb	$0, -4096(%rsp)
 	orb	$0, -8192(%rsp)
 	orb	$0, -12288(%rsp)
@@ -292,9 +611,9 @@ bwg_wav_synth__put_i16_le:
 	movq	8(%rcx), %rcx
 	movslq	(%rcx), %rax
 	cmpl	%edx, %eax
-	jg	.L50
+	jg	.L84
 	cmpl	%edx, 4(%rcx)
-	jle	.L50
+	jle	.L84
 	testl	%r8d, %r8d
 	leal	65536(%r8), %ecx
 	movl	%edx, %edx
@@ -309,8 +628,8 @@ bwg_wav_synth__put_i16_le:
 	nop
 	addq	$56, %rsp
 	ret
-.L50:
-	leaq	.LC5(%rip), %rax
+.L84:
+	leaq	.LC10(%rip), %rax
 	leaq	32(%rsp), %rcx
 	movq	%rax, 32(%rsp)
 	leaq	.LC1(%rip), %rax
@@ -323,24 +642,24 @@ bwg_wav_synth__put_i16_le:
 	.def	bwg_wav_synth__lookup_sine_2048;	.scl	3;	.type	32;	.endef
 	.seh_proc	bwg_wav_synth__lookup_sine_2048
 bwg_wav_synth__lookup_sine_2048:
-.LFB9:
+.LFB8:
 	.seh_endprologue
 	movl	%ecx, %eax
 	andl	$511, %ecx
 	sarl	$9, %eax
 	cmpl	$1, %eax
-	je	.L53
+	je	.L87
 	cmpl	$2, %eax
-	je	.L54
+	je	.L88
 	testl	%eax, %eax
-	jne	.L55
+	jne	.L89
 	leaq	bwg_wav_synth__quarter_sine(%rip), %rax
 	movl	(%rax,%rcx,4), %eax
 	nop
 	ret
 	.p2align 4,,10
 	.p2align 3
-.L54:
+.L88:
 	leaq	bwg_wav_synth__quarter_sine(%rip), %rax
 	movl	(%rax,%rcx,4), %eax
 	negl	%eax
@@ -348,7 +667,7 @@ bwg_wav_synth__lookup_sine_2048:
 	ret
 	.p2align 4,,10
 	.p2align 3
-.L55:
+.L89:
 	movl	$512, %eax
 	leaq	bwg_wav_synth__quarter_sine(%rip), %rdx
 	subq	%rcx, %rax
@@ -358,7 +677,7 @@ bwg_wav_synth__lookup_sine_2048:
 	ret
 	.p2align 4,,10
 	.p2align 3
-.L53:
+.L87:
 	movl	$512, %eax
 	leaq	bwg_wav_synth__quarter_sine(%rip), %rdx
 	subq	%rcx, %rax
@@ -368,10 +687,10 @@ bwg_wav_synth__lookup_sine_2048:
 	.seh_endproc
 	.align 2
 	.p2align 4
-	.def	bwg_wav_synth__sine_at___wrapped_statements.6;	.scl	3;	.type	32;	.endef
-	.seh_proc	bwg_wav_synth__sine_at___wrapped_statements.6
-bwg_wav_synth__sine_at___wrapped_statements.6:
-.LFB11:
+	.def	bwg_wav_synth__sine_at;	.scl	3;	.type	32;	.endef
+	.seh_proc	bwg_wav_synth__sine_at
+bwg_wav_synth__sine_at:
+.LFB9:
 	orb	$0, -4096(%rsp)
 	orb	$0, -8192(%rsp)
 	orb	$0, -12288(%rsp)
@@ -379,8 +698,8 @@ bwg_wav_synth__sine_at___wrapped_statements.6:
 	subq	$40, %rsp
 	.seh_stackalloc	40
 	.seh_endprologue
-	movl	(%r10), %r8d
-	movl	%r8d, %r9d
+	movl	%ecx, %r9d
+	movl	%ecx, %r8d
 	shrl	$21, %r9d
 	movl	%r9d, %ecx
 	call	bwg_wav_synth__lookup_sine_2048
@@ -401,26 +720,26 @@ bwg_wav_synth__sine_at___wrapped_statements.6:
 	sarq	$12, %rax
 	addq	%rcx, %rax
 	cmpq	$-32767, %rax
-	jl	.L59
+	jl	.L93
 	cmpq	$32767, %rax
 	movl	$32767, %edx
 	cmovg	%edx, %eax
-.L57:
+.L91:
 	nop
 	addq	$40, %rsp
 	ret
 	.p2align 4,,10
 	.p2align 3
-.L59:
+.L93:
 	movl	$-32767, %eax
-	jmp	.L57
+	jmp	.L91
 	.seh_endproc
 	.align 2
 	.p2align 4
 	.def	bwg_wav_synth__put_u32_le.constprop.0;	.scl	3;	.type	32;	.endef
 	.seh_proc	bwg_wav_synth__put_u32_le.constprop.0
 bwg_wav_synth__put_u32_le.constprop.0:
-.LFB55:
+.LFB64:
 	.seh_endprologue
 	movq	(%rcx), %rcx
 	movl	%edx, %edx
@@ -439,7 +758,7 @@ bwg_wav_synth__put_u32_le.constprop.0:
 	.def	bwg_wav_synth__put_u16_le.constprop.0;	.scl	3;	.type	32;	.endef
 	.seh_proc	bwg_wav_synth__put_u16_le.constprop.0
 bwg_wav_synth__put_u16_le.constprop.0:
-.LFB56:
+.LFB65:
 	.seh_endprologue
 	movq	(%rcx), %rax
 	movl	%edx, %edx
@@ -450,36 +769,126 @@ bwg_wav_synth__put_u16_le.constprop.0:
 	.seh_endproc
 	.section .rdata,"dr"
 	.align 8
-.LC6:
-	.ascii "Loop_Invariant failed at bwg_wav_synth.adb:470"
-	.align 8
-.LC7:
-	.ascii "Loop_Invariant failed at bwg_wav_synth.adb:471"
-	.align 8
-.LC8:
-	.ascii "Loop_Invariant failed at bwg_wav_synth.adb:472"
-	.align 8
-.LC9:
-	.ascii "Loop_Invariant failed at bwg_wav_synth.adb:571"
-	.align 8
-.LC10:
-	.ascii "Loop_Invariant failed at bwg_wav_synth.adb:573"
-	.align 8
 .LC11:
-	.ascii "Loop_Invariant failed at bwg_wav_synth.adb:574"
+	.ascii "failed postcondition from bwg_wav_synth.adb:251"
 	.align 8
-.LC12:
-	.ascii "Loop_Invariant failed at bwg_wav_synth.adb:589"
-	.align 8
-.LC13:
-	.ascii "Loop_Invariant failed at bwg_wav_synth.adb:591"
+.LC2:
+	.long	1
+	.long	47
 	.text
 	.align 2
 	.p2align 4
-	.def	bwg_wav_synth__render_wav_chunk___wrapped_statements.2;	.scl	3;	.type	32;	.endef
-	.seh_proc	bwg_wav_synth__render_wav_chunk___wrapped_statements.2
-bwg_wav_synth__render_wav_chunk___wrapped_statements.2:
-.LFB28:
+	.def	bwg_wav_synth__sample_curve_peaks;	.scl	3;	.type	32;	.endef
+	.seh_proc	bwg_wav_synth__sample_curve_peaks
+bwg_wav_synth__sample_curve_peaks:
+.LFB19:
+	pushq	%rbp
+	.seh_pushreg	%rbp
+	pushq	%rdi
+	.seh_pushreg	%rdi
+	pushq	%rsi
+	.seh_pushreg	%rsi
+	pushq	%rbx
+	.seh_pushreg	%rbx
+	orb	$0, -4096(%rsp)
+	orb	$0, -8192(%rsp)
+	orb	$0, -12288(%rsp)
+	orb	$0, -12376(%rsp)
+	subq	$88, %rsp
+	.seh_stackalloc	88
+	.seh_endprologue
+	movq	%rdx, %rsi
+	movl	(%rdx), %edx
+	movq	%rcx, %rdi
+	movq	%r8, %rax
+	cmpl	$100, %edx
+	ja	.L106
+	testl	%edx, %edx
+	je	.L99
+	leal	1(%rdx), %ebp
+	movl	$1, %ebx
+	.p2align 4
+	.p2align 3
+.L101:
+	leaq	-3(%rbx,%rbx,2), %rdx
+	leaq	48(%rsp), %r10
+	movq	%rax, 48(%rsp)
+	movl	12(%rsi,%rdx,4), %edx
+	leaq	128(%rsp), %rcx
+	movq	%rdi, 56(%rsp)
+	movq	%rcx, 72(%rsp)
+	movl	%edx, 64(%rsp)
+	call	bwg_wav_synth__update_peak_at_x___wrapped_statements.1
+	movq	48(%rsp), %rax
+	leaq	-10000(%rax), %rdx
+	cmpq	$100000, %rdx
+	ja	.L107
+	addq	$1, %rbx
+	cmpq	%rbx, %rbp
+	jne	.L101
+.L99:
+	nop
+	addq	$88, %rsp
+	popq	%rbx
+	popq	%rsi
+	popq	%rdi
+	popq	%rbp
+	ret
+.L107:
+	leaq	.LC11(%rip), %rax
+	leaq	32(%rsp), %rcx
+	movq	%rax, 32(%rsp)
+	leaq	.LC2(%rip), %rax
+	movq	%rax, 40(%rsp)
+	call	system__assertions__raise_assert_failure
+.L106:
+	movl	$282, %edx
+	leaq	.LC7(%rip), %rcx
+	call	__gnat_rcheck_CE_Invalid_Data
+	nop
+	.seh_endproc
+	.section .rdata,"dr"
+	.align 8
+.LC12:
+	.ascii "Loop_Invariant failed at bwg_wav_synth.adb:611"
+	.align 8
+.LC13:
+	.ascii "Loop_Invariant failed at bwg_wav_synth.adb:612"
+	.align 8
+.LC14:
+	.ascii "Loop_Invariant failed at bwg_wav_synth.adb:613"
+	.align 8
+.LC15:
+	.ascii "Loop_Variant failed at bwg_wav_synth.adb:614"
+	.align 8
+.LC16:
+	.ascii "Loop_Variant failed at bwg_wav_synth.adb:624"
+	.align 8
+.LC17:
+	.ascii "Loop_Invariant failed at bwg_wav_synth.adb:766"
+	.align 8
+.LC18:
+	.ascii "Loop_Invariant failed at bwg_wav_synth.adb:768"
+	.align 8
+.LC19:
+	.ascii "Loop_Invariant failed at bwg_wav_synth.adb:769"
+	.align 8
+.LC20:
+	.ascii "Loop_Invariant failed at bwg_wav_synth.adb:786"
+	.align 8
+.LC21:
+	.ascii "Loop_Invariant failed at bwg_wav_synth.adb:788"
+	.align 8
+.LC4:
+	.long	1
+	.long	44
+	.text
+	.align 2
+	.p2align 4
+	.def	bwg_wav_synth__render_wav_chunk___wrapped_statements.5;	.scl	3;	.type	32;	.endef
+	.seh_proc	bwg_wav_synth__render_wav_chunk___wrapped_statements.5
+bwg_wav_synth__render_wav_chunk___wrapped_statements.5:
+.LFB35:
 	pushq	%r15
 	.seh_pushreg	%r15
 	pushq	%r14
@@ -499,110 +908,150 @@ bwg_wav_synth__render_wav_chunk___wrapped_statements.2:
 	orb	$0, -4096(%rsp)
 	orb	$0, -8192(%rsp)
 	orb	$0, -12288(%rsp)
-	orb	$0, -13256(%rsp)
-	subq	$968, %rsp
-	.seh_stackalloc	968
-	movaps	%xmm6, 944(%rsp)
-	.seh_savexmm	%xmm6, 944
+	orb	$0, -13416(%rsp)
+	subq	$1128, %rsp
+	.seh_stackalloc	1128
+	movaps	%xmm6, 1104(%rsp)
+	.seh_savexmm	%xmm6, 1104
 	.seh_endprologue
 	movl	$0, %r8d
 	movq	24(%r10), %rdx
 	movq	16(%r10), %rax
-	movq	8(%rdx), %rbx
+	movq	8(%rdx), %rsi
 	movq	8(%r10), %rdx
-	subq	(%rax), %rbx
+	subq	(%rax), %rsi
 	movq	8(%rdx), %rax
-	movq	%r10, %r15
-	movl	%r9d, 40(%rsp)
-	movslq	(%rax), %r10
+	movq	%r10, %r14
+	movslq	(%rax), %r9
 	movslq	4(%rax), %rax
 	movq	%rax, %rcx
 	addq	$1, %rax
-	subq	%r10, %rax
-	cmpl	%ecx, %r10d
+	subq	%r9, %rax
+	cmpl	%ecx, %r9d
 	movq	(%rdx), %rcx
 	cmovle	%rax, %r8
 	xorl	%edx, %edx
 	call	memset
-	movl	$0, 32(%r15)
-	testq	%rbx, %rbx
-	jle	.L63
+	movl	$0, 32(%r14)
+	testq	%rsi, %rsi
+	jle	.L108
 	movl	$4096, %eax
-	movl	40(%rsp), %r9d
-	movl	$0, 108(%rsp)
-	cmpq	%rax, %rbx
-	cmovle	%rbx, %rax
-	movl	%r9d, 180(%rsp)
-	movq	%rax, 96(%rsp)
+	movl	%edi, %ebp
+	movq	%r14, %r13
+	movl	$0, 188(%rsp)
+	cmpq	%rax, %rsi
+	cmovle	%rsi, %rax
+	xorl	%r10d, %r10d
+	movq	%rax, 160(%rsp)
 	xorl	%eax, %eax
-.L153:
-	movl	108(%rsp), %esi
-	leal	0(,%rsi,4), %edx
+.L185:
+	movl	188(%rsp), %edi
+	leal	0(,%rdi,4), %edx
 	cmpl	%eax, %edx
-	jne	.L201
-	movq	16(%r15), %r11
-	movq	24(%r15), %rcx
-	movq	(%r11), %rax
-	movq	8(%rcx), %r10
-	cmpq	%r10, %rax
-	jg	.L202
+	jne	.L235
+	movq	16(%r13), %r11
+	movq	24(%r13), %rcx
+	movq	(%r11), %r9
+	movq	8(%rcx), %rax
+	cmpq	%rax, %r9
+	jg	.L236
 	movl	8(%r11), %edx
 	movl	4(%rcx), %r8d
 	cmpl	%r8d, %edx
-	jg	.L203
-	cmpq	%r10, %rax
-	je	.L63
-	movslq	%edx, %rbp
-	xorl	%r10d, %r10d
+	jg	.L237
+	testb	%r10b, %r10b
+	je	.L114
+	cmpl	%ebx, 188(%rsp)
+	jle	.L238
+.L114:
+	cmpq	%rax, %r9
+	je	.L108
+	movslq	%edx, %r12
 	cmpl	%r8d, %edx
-	jge	.L70
-	movl	180(%rsp), %r9d
-	jmp	.L75
+	jge	.L116
+	movq	%r12, %rbx
+	movl	%edx, %eax
+	xorl	%r10d, %r10d
+	salq	$5, %rbx
+	cmpq	24(%rcx,%rbx), %r9
+	jl	.L116
+	cmpl	$24, %eax
+	ja	.L239
+.L119:
+	addq	$1, %r12
+	leal	1(%rax), %ebp
+	cmpl	%r12d, %r8d
+	jle	.L121
+	movq	%r12, %rax
+	salq	$5, %rax
+	cmpq	24(%rcx,%rax), %r9
+	jl	.L240
+	movl	%r12d, %eax
+	movl	$1, %r10d
+	cmpl	%r12d, %edx
+	jge	.L241
+	movl	%r12d, %edx
+	cmpl	$24, %eax
+	jbe	.L119
+.L239:
+	testb	%r10b, %r10b
+	je	.L120
+	movl	%ebp, 8(%r11)
+.L120:
+	movl	$625, %edx
+	leaq	.LC7(%rip), %rcx
+	call	__gnat_rcheck_CE_Range_Check
 	.p2align 4,,10
 	.p2align 3
-.L71:
-	cmpl	$24, %ebp
-	ja	.L204
-	leal	1(%rbp), %r9d
-	addq	$1, %rbp
-	movl	$1, %r10d
-	cmpl	%ebp, %r8d
-	jle	.L205
-.L75:
-	movq	%rbp, %rdx
-	salq	$5, %rdx
-	cmpq	24(%rcx,%rdx), %rax
-	jge	.L71
-	movl	%r9d, 180(%rsp)
-	testb	%r10b, %r10b
-	je	.L70
-	movl	%r9d, 8(%r11)
-.L70:
-	movq	%rbp, %rdx
-	salq	$5, %rdx
-	addq	%rdx, %rcx
-	movq	8(%rcx), %rdx
-	movq	16(%rcx), %r8
-	cmpq	%rdx, %rax
-	jl	.L155
-	subq	%rdx, %rax
+.L121:
+	movl	%ebp, 8(%r11)
+	movl	%ebp, %r12d
+.L116:
+	movq	%r12, %rax
+	movl	160(%rsp), %edx
+	subl	188(%rsp), %edx
+	salq	$5, %rax
+	addq	%rcx, %rax
+	movq	24(%rax), %r10
+	movq	8(%rax), %rcx
+	movq	16(%rax), %r8
+	movl	%edx, %eax
+	movq	%r10, %r11
+	subq	%r9, %r11
+	cmpq	%r10, %r9
+	movl	$64, %r10d
+	cmovl	%r11, %rax
+	cmpq	%r10, %rax
+	cmovg	%r10, %rax
+	cmpl	%eax, %edx
+	cmovle	%edx, %eax
+	movl	%eax, 156(%rsp)
+	cmpq	%rcx, %r9
+	jl	.L126
+	subq	%rcx, %r9
+	movq	%r9, %rax
 	cqto
-	movq	%rax, %rcx
 	idivq	%r8
 	testq	%rdx, %rdx
-	je	.L77
-	xorq	%r8, %rcx
-	movl	$0, %eax
-	cmovs	%r8, %rax
-	addq	%rax, %rdx
-.L77:
+	jne	.L242
+.L127:
+	movl	156(%rsp), %ecx
+	addq	%rdx, %rcx
+	jo	.L129
 	movabsq	$922337203685477, %rax
-	movabsq	$1844674407370954, %rcx
+	movabsq	$1844674407370954, %r9
 	addq	%rdx, %rax
-	cmpq	%rax, %rcx
-	jb	.L206
+	cmpq	%rax, %r9
+	jb	.L243
+	cmpq	%r8, %rcx
+	cmovg	%r8, %rcx
 	imulq	$10000, %rdx, %rax
-.L76:
+.L186:
+	movabsq	$922337203685477, %rdi
+	movabsq	$1844674407370954, %r9
+	leaq	(%rcx,%rdi), %rdx
+	cmpq	%rdx, %r9
+	jb	.L244
 	cqto
 	pxor	%xmm0, %xmm0
 	pxor	%xmm1, %xmm1
@@ -612,12 +1061,16 @@ bwg_wav_synth__render_wav_chunk___wrapped_statements.2:
 	movaps	%xmm1, 352(%rsp)
 	movaps	%xmm1, 384(%rsp)
 	movaps	%xmm1, 400(%rsp)
+	movaps	%xmm1, 432(%rsp)
+	movaps	%xmm1, 448(%rsp)
+	movaps	%xmm1, 480(%rsp)
+	movaps	%xmm1, 496(%rsp)
 	movaps	%xmm0, 624(%rsp)
+	movl	$10000, %edx
 	movaps	%xmm0, 640(%rsp)
 	movaps	%xmm0, 656(%rsp)
 	movaps	%xmm0, 672(%rsp)
 	movaps	%xmm0, 688(%rsp)
-	movl	$10000, %edx
 	movaps	%xmm0, 704(%rsp)
 	movaps	%xmm0, 720(%rsp)
 	movaps	%xmm0, 736(%rsp)
@@ -628,148 +1081,341 @@ bwg_wav_synth__render_wav_chunk___wrapped_statements.2:
 	movaps	%xmm0, 816(%rsp)
 	movaps	%xmm0, 832(%rsp)
 	movaps	%xmm0, 848(%rsp)
-	movaps	%xmm0, 864(%rsp)
-	movaps	%xmm0, 880(%rsp)
-	movaps	%xmm0, 896(%rsp)
-	movaps	%xmm0, 912(%rsp)
 	cmpq	%rdx, %rax
-	movaps	%xmm0, 928(%rsp)
+	movaps	%xmm0, 864(%rsp)
 	cmovg	%rdx, %rax
 	xorl	%edx, %edx
-	movaps	%xmm1, 432(%rsp)
-	movaps	%xmm1, 448(%rsp)
+	movaps	%xmm0, 880(%rsp)
 	movq	$0, 416(%rsp)
-	testq	%rax, %rax
 	movq	$0, 464(%rsp)
-	cmovns	%rax, %rdx
-	imulq	$120812, %rbp, %rsi
-	movq	(%r15), %rax
-	movq	%rdx, %rdi
-	movl	-116180(%rax,%rsi), %ebx
-	leaq	-113752(%rax,%rsi), %rcx
-	movl	%ebx, 92(%rsp)
-	movaps	%xmm1, 480(%rsp)
-	movaps	%xmm1, 496(%rsp)
+	testq	%rax, %rax
 	movq	$0, 512(%rsp)
+	cmovns	%rax, %rdx
+	imulq	$10000, %rcx, %rax
+	movq	%rdx, %rdi
+	cqto
+	idivq	%r8
+	movl	$10000, %edx
+	cmpq	%rdx, %rax
+	cmovg	%rdx, %rax
+	xorl	%edx, %edx
+	testq	%rax, %rax
+	cmovns	%rax, %rdx
+	imulq	$120812, %r12, %r15
+	movq	0(%r13), %rax
+	movq	%rdx, %r14
+	movl	%edi, %edx
+	movl	-116180(%rax,%r15), %esi
+	movl	%esi, 168(%rsp)
+	leaq	-113752(%r15), %rsi
+	leaq	(%rax,%rsi), %rcx
+	movaps	%xmm0, 896(%rsp)
+	movaps	%xmm0, 912(%rsp)
+	movaps	%xmm0, 928(%rsp)
+	movaps	%xmm0, 944(%rsp)
+	movaps	%xmm0, 960(%rsp)
+	movaps	%xmm0, 976(%rsp)
+	movaps	%xmm0, 992(%rsp)
+	movaps	%xmm0, 1008(%rsp)
+	movaps	%xmm0, 1024(%rsp)
+	movaps	%xmm0, 1040(%rsp)
+	movaps	%xmm0, 1056(%rsp)
+	movaps	%xmm0, 1072(%rsp)
+	movaps	%xmm0, 1088(%rsp)
+	movaps	%xmm1, 528(%rsp)
+	movaps	%xmm1, 544(%rsp)
+	movaps	%xmm1, 576(%rsp)
+	movaps	%xmm1, 592(%rsp)
+	movq	$0, 560(%rsp)
+	movq	$0, 608(%rsp)
 	call	bwg_curve_math__eval_curve
+	movq	0(%r13), %rcx
 	movl	%edi, %edx
 	movslq	%eax, %rbx
-	movl	%eax, 48(%rsp)
 	movl	$10000, %eax
 	cmpq	%rax, %rbx
+	movl	%ebx, 80(%rsp)
 	cmovg	%rax, %rbx
 	xorl	%eax, %eax
 	testq	%rbx, %rbx
 	cmovns	%rbx, %rax
-	movq	%rax, 168(%rsp)
-	movq	(%r15), %rax
-	leaq	-112544(%rax,%rsi), %rcx
+	leaq	-112544(%r15), %rbx
+	addq	%rbx, %rcx
+	movq	%rax, 232(%rsp)
 	call	bwg_curve_math__eval_curve
-	movq	$5000, 144(%rsp)
+	movslq	%eax, %rdx
+	movl	$10000, %eax
+	cmpq	%rax, %rdx
+	movl	%edx, 72(%rsp)
+	cmovg	%rax, %rdx
+	xorl	%eax, %eax
+	testq	%rdx, %rdx
+	cmovns	%rdx, %rax
+	addq	0(%r13), %rsi
+	movl	%r14d, %edx
+	movq	%rsi, %rcx
+	movq	%rax, 224(%rsp)
+	call	bwg_curve_math__eval_curve
+	movslq	%eax, %rdx
+	movl	$10000, %eax
+	cmpq	%rax, %rdx
+	movq	%rdx, %rsi
+	cmovg	%rax, %rdx
+	xorl	%eax, %eax
+	testq	%rdx, %rdx
+	cmovns	%rdx, %rax
+	addq	0(%r13), %rbx
+	movl	%r14d, %edx
+	movq	%rbx, %rcx
+	movq	%rax, 216(%rsp)
+	call	bwg_curve_math__eval_curve
 	movslq	%eax, %rbx
-	movl	%eax, 56(%rsp)
 	movl	$10000, %eax
 	cmpq	%rax, %rbx
+	movq	%rbx, %rcx
 	cmovg	%rax, %rbx
 	xorl	%eax, %eax
 	testq	%rbx, %rbx
 	cmovns	%rbx, %rax
-	movq	%rax, 160(%rsp)
-	movq	(%r15), %rax
-	movl	-111336(%rax,%rsi), %r13d
-	testl	%r13d, %r13d
-	jne	.L207
-.L79:
-	imulq	$120812, %rbp, %rdx
-	movq	$5000, 152(%rsp)
-	movl	-110128(%rax,%rdx), %r12d
-	testl	%r12d, %r12d
-	jne	.L208
-.L80:
-	leaq	-108920(%rax,%rsi), %rcx
-	movl	%edi, %edx
-	call	bwg_curve_math__eval_curve
-	movl	%edi, %edx
-	movslq	%eax, %rcx
-	movl	$10000, %eax
-	cmpq	%rax, %rcx
-	movl	%ecx, 176(%rsp)
-	movq	%rcx, %rbx
-	cmovg	%rax, %rcx
-	xorl	%eax, %eax
-	testq	%rcx, %rcx
-	cmovns	%rcx, %rax
-	movq	%rax, 192(%rsp)
-	movq	(%r15), %rax
-	leaq	-107712(%rax,%rsi), %rcx
-	call	bwg_curve_math__eval_curve
-	movl	$0, 184(%rsp)
-	movslq	%eax, %r9
-	movl	%eax, 116(%rsp)
-	movl	$10000, %eax
-	cmpq	%rax, %r9
-	cmovg	%rax, %r9
-	xorl	%eax, %eax
-	testq	%r9, %r9
-	cmovs	%rax, %r9
+	movl	72(%rsp), %ebx
+	movq	%rax, 208(%rsp)
+	movl	80(%rsp), %eax
 	testl	%ebx, %ebx
-	jg	.L209
-.L81:
-	movl	$0, 188(%rsp)
-	movl	116(%rsp), %ebx
-	testl	%ebx, %ebx
-	jg	.L210
-.L82:
-	movl	$64, %eax
-	movl	96(%rsp), %ebx
-	subl	108(%rsp), %ebx
-	cmpl	%eax, %ebx
-	movl	92(%rsp), %r11d
-	cmovle	%ebx, %eax
-	movl	%eax, 104(%rsp)
-	testl	%r11d, %r11d
-	jg	.L211
-.L83:
-	movl	56(%rsp), %r8d
-	movl	48(%rsp), %r10d
-	movl	$0, 88(%rsp)
-	movq	%r9, 200(%rsp)
-	movl	108(%rsp), %ebp
-	testl	%r8d, %r8d
 	setg	%dl
-	testl	%r10d, %r10d
+	testl	%eax, %eax
+	setg	%al
+	orb	%al, %dl
+	movb	%dl, 175(%rsp)
+	jne	.L133
+	testl	%ecx, %ecx
+	setg	%dl
+	testl	%esi, %esi
 	setg	%al
 	orl	%eax, %edx
-	movb	%dl, 115(%rsp)
-	jmp	.L152
+	movb	%dl, 175(%rsp)
+.L133:
+	imulq	$120812, %r12, %rdx
+	movq	0(%r13), %rax
+	movq	$5000, 192(%rsp)
+	movl	-111336(%rax,%rdx), %r11d
+	testl	%r11d, %r11d
+	jne	.L245
+.L134:
+	imulq	$120812, %r12, %rdx
+	movq	$5000, 200(%rsp)
+	movl	-110128(%rax,%rdx), %r10d
+	testl	%r10d, %r10d
+	jne	.L246
+.L135:
+	leaq	-108920(%rax,%r15), %rcx
+	movl	%edi, %edx
+	call	bwg_curve_math__eval_curve
+	movl	%edi, %edx
+	movslq	%eax, %rbx
+	movl	$10000, %eax
+	cmpq	%rax, %rbx
+	movl	%ebx, 240(%rsp)
+	movq	%rbx, %rsi
+	cmovg	%rax, %rbx
+	xorl	%eax, %eax
+	testq	%rbx, %rbx
+	cmovns	%rbx, %rax
+	movq	%rax, 256(%rsp)
+	movq	0(%r13), %rax
+	leaq	-107712(%rax,%r15), %rcx
+	call	bwg_curve_math__eval_curve
+	movl	$0, 244(%rsp)
+	movslq	%eax, %rbx
+	movl	%eax, 184(%rsp)
+	movl	$10000, %eax
+	cmpq	%rax, %rbx
+	cmovg	%rax, %rbx
+	xorl	%eax, %eax
+	testq	%rbx, %rbx
+	cmovns	%rbx, %rax
+	movq	%rax, 248(%rsp)
+	testl	%esi, %esi
+	jg	.L247
+.L136:
+	movl	184(%rsp), %r9d
+	movl	$0, 264(%rsp)
+	testl	%r9d, %r9d
+	jg	.L248
+.L137:
+	cmpb	$0, 175(%rsp)
+	jne	.L138
+	movq	16(%r13), %rax
+	pxor	%xmm0, %xmm0
+	movups	%xmm0, 204(%rax)
+	movups	%xmm0, 220(%rax)
+.L138:
+	movl	168(%rsp), %r8d
+	testl	%r8d, %r8d
+	jg	.L249
+.L139:
+	movl	188(%rsp), %eax
+	movl	%ebp, 268(%rsp)
+	xorl	%r12d, %r12d
+	movq	%r13, 120(%rsp)
+	movl	%eax, 140(%rsp)
+	jmp	.L183
 	.p2align 4,,10
 	.p2align 3
-.L225:
-	movabsq	$922337203685477, %rax
-	movabsq	$1844674407370954, %rsi
-	addq	%r9, %rax
-	cmpq	%rax, %rsi
-	jb	.L212
-	imulq	$10000, %r9, %rbx
-	movabsq	$-7738430053596977435, %rax
-	imulq	%rbx
-	movl	$0, %eax
-	leaq	(%rdx,%rbx), %r8
-	sarq	$63, %rbx
-	sarq	$9, %r8
-	subq	%rbx, %r8
-	cmovs	%rax, %r8
-.L96:
+.L260:
+	xorl	%r14d, %r14d
+	xorl	%edi, %edi
+	cmpb	$0, 175(%rsp)
+	jne	.L250
+.L165:
+	movq	120(%rsp), %rax
+	movq	16(%rax), %rbx
+.L168:
+	movslq	196(%rbx), %rcx
+	imulq	$10000, %r15, %r8
+	imull	$1664525, 188(%rbx), %edx
+	addl	$1013904223, %edx
+	movl	%edx, %eax
+	shrl	$7, %eax
+	andl	$32767, %eax
+	subl	$16384, %eax
+	movslq	%eax, %r9
+	subq	%rcx, %r9
+	cmpq	$-32767, %r9
+	jl	.L207
+	cmpq	$32767, %r9
+	movl	$32767, %ecx
+	cmovg	%ecx, %r9d
+.L169:
+	movl	%edx, 188(%rbx)
+	movslq	200(%rbx), %rcx
+	imull	$1664525, 192(%rbx), %edx
+	movl	%eax, 196(%rbx)
+	addl	$1013904223, %edx
+	movl	%edx, %eax
+	shrl	$7, %eax
+	andl	$32767, %eax
+	subl	$16384, %eax
+	movslq	%eax, %r10
+	subq	%rcx, %r10
+	cmpq	$-32767, %r10
+	jl	.L209
+	cmpq	$32767, %r10
+	movl	$32767, %ecx
+	cmovg	%ecx, %r10d
+.L170:
+	movl	%eax, 200(%rbx)
+	leaq	-100000000(%r8), %rax
+	movl	%edx, 192(%rbx)
+	cmpq	$1000000000, %rax
+	ja	.L251
+	movl	$4000000000, %ecx
+	movq	144(%rsp), %rsi
+	movabsq	$-4000000000, %rax
+	cmpq	%rcx, %rdi
+	cmovle	%rdi, %rcx
+	movq	%rsi, %rdx
+	cmpq	%rax, %rcx
+	cmovl	%rax, %rcx
+	call	bwg_wav_synth__quantize_dithered_16
+	movq	%rsi, %rdx
+	movl	%r10d, %r9d
+	movl	%eax, %r11d
+	movl	$4000000000, %eax
+	cmpq	%rax, %r14
+	cmovle	%r14, %rax
+	movq	%rax, %rcx
+	movabsq	$-4000000000, %rax
+	cmpq	%rax, %rcx
+	cmovl	%rax, %rcx
+	call	bwg_wav_synth__quantize_dithered_16
+	movl	152(%rsp), %edx
+	movl	%eax, %ebx
+	movq	120(%rsp), %rax
+	movq	8(%rax), %rcx
+	movq	8(%rcx), %rax
+	addl	(%rax), %edx
+	jo	.L173
+	testl	%edx, %edx
+	js	.L252
+	movdqu	(%rcx), %xmm0
+	movl	%r11d, %r8d
+	leaq	272(%rsp), %rcx
+	movaps	%xmm0, 272(%rsp)
+	call	bwg_wav_synth__put_i16_le
+	movq	120(%rsp), %rax
+	movl	152(%rsp), %r14d
+	movq	8(%rax), %rdx
+	movq	8(%rdx), %rax
+	addl	(%rax), %r14d
+	jo	.L179
+	cmpl	$2147483645, %r14d
+	jg	.L179
+	addl	$2, %r14d
+	js	.L253
+	movdqu	(%rdx), %xmm0
+	movl	%ebx, %r8d
+	movl	%r14d, %edx
+	leaq	272(%rsp), %rcx
+	movaps	%xmm0, 272(%rsp)
+	call	bwg_wav_synth__put_i16_le
+	movq	120(%rsp), %rax
+	movl	32(%rax), %eax
+	cmpl	$2147483643, %eax
+	jg	.L254
+	movq	120(%rsp), %rdi
+	addl	$4, %eax
+	movq	16(%rdi), %rdx
+	movl	%eax, 32(%rdi)
+	movq	(%rdx), %rax
+	addq	$1, %rax
+	cmpq	$476280000, %rax
+	ja	.L255
+	addl	$1, 140(%rsp)
+	addl	$1, %r12d
+	movq	%rax, (%rdx)
+	cmpl	%r12d, 156(%rsp)
+	je	.L256
+.L183:
+	movl	140(%rsp), %edi
+	cmpl	%edi, 160(%rsp)
+	jle	.L257
+	movl	140(%rsp), %eax
+	movq	120(%rsp), %rsi
+	sall	$2, %eax
+	movl	%eax, 152(%rsp)
+	cmpl	32(%rsi), %eax
+	jne	.L258
+	movq	120(%rsp), %rdi
+	movq	16(%rdi), %r13
+	movq	24(%rdi), %r9
+	movq	0(%r13), %rax
+	movq	8(%r9), %rcx
+	cmpq	%rcx, %rax
+	jg	.L259
+	je	.L108
+	xorl	%edx, %edx
+	testq	%rax, %rax
+	cmovns	%rax, %rdx
+	cmpq	%rdx, %rcx
+	jle	.L199
 	subq	$1, %rcx
-	subq	%r9, %rcx
-	jo	.L99
+	subq	%rax, %rcx
+	cmpq	$881, %rax
+	jg	.L154
+	imulq	$10000, %rax, %r10
+	movabsq	$-7738430053596977435, %rax
+	imulq	%r10
+	movq	%r10, %rax
+	sarq	$63, %rax
+	addq	%r10, %rdx
+	sarq	$9, %rdx
+	subq	%rax, %rdx
+	movl	$0, %eax
+	cmovns	%rdx, %rax
+	movq	%rax, 144(%rsp)
 	cmpq	$881, %rcx
-	jg	.L165
-	movabsq	$922337203685477, %rax
-	movabsq	$1844674407370954, %rsi
-	addq	%rcx, %rax
-	cmpq	%rax, %rsi
-	jb	.L213
+	jg	.L153
+.L155:
 	imulq	$10000, %rcx, %rcx
 	movabsq	$-7738430053596977435, %rax
 	imulq	%rcx
@@ -779,454 +1425,267 @@ bwg_wav_synth__render_wav_chunk___wrapped_statements.2:
 	sarq	$9, %rdx
 	subq	%rcx, %rdx
 	cmovs	%rax, %rdx
-.L101:
-	cmpq	%rdx, %r8
-	cmovle	%r8, %rdx
-	movq	%rdx, %r9
-.L95:
-	movl	92(%rsp), %ecx
-	movq	16(%r11), %r8
-	xorl	%esi, %esi
-	xorl	%ebx, %ebx
-	testl	%ecx, %ecx
-	jg	.L214
-.L103:
-	cmpb	$0, 115(%rsp)
-	jne	.L215
-.L129:
-	testq	%r8, %r8
-	je	.L216
-	movl	$4000000000, %r10d
-	imulq	$10000, %r8, %rcx
-	movabsq	$-4000000000, %rax
-	movabsq	$-4000000000, %rdx
-	cmpq	%r10, %rsi
-	cmovle	%rsi, %r10
-	cmpq	%rax, %r10
-	cmovl	%rax, %r10
-	movl	$4000000000, %eax
-	cmpq	%rax, %rbx
-	cmovle	%rbx, %rax
+	movq	144(%rsp), %rax
 	cmpq	%rdx, %rax
-	cmovl	%rdx, %rax
-	imulq	%r9, %rax
-	cqto
-	idivq	%rcx
-	cmpq	$-32767, %rax
-	jl	.L171
-	cmpq	$32767, %rax
-	movl	$32767, %edx
-	cmovle	%eax, %edx
-	movl	%edx, %r8d
-.L139:
-	movq	%r10, %rax
-	imulq	%r9, %rax
-	cqto
-	idivq	%rcx
-	cmpq	$-32767, %rax
-	jl	.L173
-	cmpq	$32767, %rax
-	movl	$32767, %ebx
-	cmovle	%eax, %ebx
-.L140:
-	movq	8(%r15), %rcx
-	movl	%r12d, %edx
-	movq	8(%rcx), %rax
-	addl	(%rax), %edx
-	jo	.L142
-	testl	%edx, %edx
-	js	.L217
-	movdqu	(%rcx), %xmm0
-	leaq	208(%rsp), %rcx
-	movaps	%xmm0, 208(%rsp)
-	call	bwg_wav_synth__put_i16_le
-	movq	8(%r15), %rdx
-	movq	8(%rdx), %rax
-	addl	(%rax), %r12d
-	jo	.L148
-	cmpl	$2147483645, %r12d
-	jg	.L148
-	addl	$2, %r12d
-	js	.L218
-	movdqu	(%rdx), %xmm0
-	movl	%ebx, %r8d
-	movl	%r12d, %edx
-	leaq	208(%rsp), %rcx
-	movaps	%xmm0, 208(%rsp)
-	call	bwg_wav_synth__put_i16_le
-	movl	32(%r15), %eax
-	cmpl	$2147483643, %eax
-	jg	.L219
-	movq	16(%r15), %rcx
-	addl	$4, %eax
-	movl	%eax, 32(%r15)
-	movq	(%rcx), %rsi
-	leaq	1(%rsi), %rdx
-	cmpq	$476280000, %rdx
-	ja	.L220
-	addl	$1, 88(%rsp)
-	addl	$1, %ebp
-	movl	88(%rsp), %esi
-	movq	%rdx, (%rcx)
-	cmpl	%esi, 104(%rsp)
-	je	.L221
-.L152:
-	cmpl	%ebp, 96(%rsp)
-	jle	.L222
-	leal	0(,%rbp,4), %r12d
-	cmpl	32(%r15), %r12d
-	jne	.L223
-	movq	16(%r15), %r10
-	movq	24(%r15), %r11
-	movq	(%r10), %r9
-	movq	8(%r11), %rcx
-	cmpq	%rcx, %r9
-	jg	.L224
-	je	.L63
-	testq	%rcx, %rcx
-	jle	.L163
-	cmpq	$881, %r9
-	jle	.L225
-	movl	$10000, %r8d
-	jmp	.L96
+	cmovle	%rax, %rdx
+	movq	%rdx, 144(%rsp)
+.L153:
+	movl	168(%rsp), %ecx
+	movq	16(%r9), %r15
+	testl	%ecx, %ecx
+	jle	.L260
+	movl	168(%rsp), %eax
+	movl	156(%rsp), %ebp
+	xorl	%r14d, %r14d
+	xorl	%edi, %edi
+	movq	%r15, 176(%rsp)
+	movq	$-327670000, %rsi
+	movl	$1, %ebx
+	movq	%r13, %r15
+	movq	%rax, 128(%rsp)
+	jmp	.L161
 	.p2align 4,,10
 	.p2align 3
-.L165:
-	movl	$10000, %edx
-	jmp	.L101
-	.p2align 4,,10
-	.p2align 3
-.L214:
-	movl	92(%rsp), %eax
-	movq	%r8, 120(%rsp)
-	movl	$327670000, %r13d
-	movl	$1, %edi
-	movl	%r12d, 136(%rsp)
-	movq	%rax, 48(%rsp)
-	movq	%r9, 128(%rsp)
-	movl	%ebp, 140(%rsp)
-	jmp	.L104
-	.p2align 4,,10
-	.p2align 3
-.L108:
-	movq	856(%rsp,%rdi,8), %rdx
-	movl	$10000, %r10d
-	testq	%rdx, %rdx
-	jg	.L226
-.L112:
-	imulq	616(%rsp,%rdi,8), %r11
-	movabsq	$3777893186295716171, %rax
-	imulq	%r11
-	sarq	$63, %r11
-	sarq	$11, %rdx
-	subq	%r11, %rdx
-	imulq	%rdx, %rbp
-	jo	.L117
-	imulq	696(%rsp,%rdi,8), %r10
-	movslq	40(%rsp), %r12
-	movabsq	$3777893186295716171, %rax
-	imulq	%r10
-	sarq	$63, %r10
-	sarq	$11, %rdx
-	subq	%r10, %rdx
-	imulq	%r12, %rdx
-	jo	.L227
-	addq	%rbx, %rbp
-	jo	.L228
-	addq	%rsi, %rdx
-	jo	.L229
-	movq	48(%rsp), %rax
-	movq	%rbp, %rbx
-	movq	%rdx, %rsi
-	cmpq	%rax, %rdi
-	je	.L230
-	movq	%r13, %rax
+.L164:
+	cmpq	%rsi, %rdi
+	jl	.L158
+	movq	%rsi, %rax
 	negq	%rax
-	cmpq	%rax, %rbx
-	jl	.L105
-	cmpq	%r13, %rbx
-	jg	.L105
-	cmpq	%rax, %rsi
-	jl	.L107
-	cmpq	%r13, %rsi
-	jg	.L107
-	movq	16(%r15), %r10
-	addq	$1, %rdi
-	addq	$327670000, %r13
-.L104:
-	leaq	-1(%rdi), %r12
-	leaq	1040(%rsp), %rcx
-	movl	12(%r10,%r12,4), %eax
-	leaq	240(%rsp), %r10
-	movq	%rcx, 248(%rsp)
-	leaq	11(%rdi), %r11
-	movl	%eax, 240(%rsp)
-	call	bwg_wav_synth__sine_at___wrapped_statements.6
-	movq	16(%r15), %r14
-	leaq	1040(%rsp), %rcx
-	leaq	256(%rsp), %r10
-	movslq	%eax, %rbp
-	movq	%rcx, 264(%rsp)
-	movl	4(%r14,%r11,4), %eax
-	movl	%eax, 256(%rsp)
-	call	bwg_wav_synth__sine_at___wrapped_statements.6
-	movq	776(%rsp,%rdi,8), %r8
-	movl	%eax, 40(%rsp)
-	movl	332(%rsp,%rdi,4), %eax
-	addl	%eax, 12(%r14,%r12,4)
-	movl	380(%rsp,%rdi,4), %eax
-	addl	%eax, 4(%r14,%r11,4)
+	cmpq	%rax, %rdi
+	jg	.L158
+	cmpq	%rsi, %r14
+	jl	.L160
+	addq	$1, %rbx
+	cmpq	%rax, %r14
+	jg	.L160
+	subq	$327670000, %rsi
+.L161:
+	leaq	-1(%rbx), %r11
+	leaq	11(%rbx), %r13
+	movl	12(%r15,%r11,4), %ecx
+	movq	%r11, 112(%rsp)
+	call	bwg_wav_synth__sine_at
+	movl	4(%r15,%r13,4), %ecx
+	movl	%eax, 72(%rsp)
+	call	bwg_wav_synth__sine_at
+	movq	776(%rsp,%rbx,8), %rdx
+	movl	%ebp, %r9d
+	movl	%r12d, %r8d
+	movq	616(%rsp,%rbx,8), %rcx
+	movl	%eax, 80(%rsp)
+	call	bwg_wav_synth__lerp_bps
+	movq	856(%rsp,%rbx,8), %rdx
+	movl	%ebp, %r9d
+	movl	%r12d, %r8d
+	movq	696(%rsp,%rbx,8), %rcx
+	movq	%rax, 88(%rsp)
+	call	bwg_wav_synth__lerp_bps
+	movl	428(%rsp,%rbx,4), %edx
+	movl	%ebp, %r9d
+	movl	%r12d, %r8d
+	movl	332(%rsp,%rbx,4), %ecx
+	movq	%rax, 96(%rsp)
+	call	bwg_wav_synth__lerp_inc
+	movl	476(%rsp,%rbx,4), %edx
+	movl	%ebp, %r9d
+	movl	%r12d, %r8d
+	movl	380(%rsp,%rbx,4), %ecx
+	movl	%eax, 104(%rsp)
+	call	bwg_wav_synth__lerp_inc
+	movq	120(%rsp), %rcx
+	movq	112(%rsp), %r11
+	movq	936(%rsp,%rbx,8), %rdx
+	movq	16(%rcx), %r15
+	movl	104(%rsp), %ecx
+	addl	%ecx, 12(%r15,%r11,4)
 	movl	$10000, %r11d
-	testq	%r8, %r8
-	jle	.L108
-	leaq	19(%rdi), %rcx
-	leaq	272(%rsp), %r10
-	movq	%r8, 64(%rsp)
+	addl	%eax, 4(%r15,%r13,4)
+	testq	%rdx, %rdx
+	jle	.L162
+	leaq	19(%rbx), %r13
+	movq	%rdx, 112(%rsp)
 	movl	$32767, %r11d
-	movl	12(%r14,%rcx,4), %eax
-	movq	%rcx, 56(%rsp)
-	leaq	1040(%rsp), %rcx
-	movq	%rcx, 280(%rsp)
-	movl	%eax, 272(%rsp)
-	call	bwg_wav_synth__sine_at___wrapped_statements.6
-	movq	64(%rsp), %r8
+	movl	12(%r15,%r13,4), %ecx
+	movl	%ecx, 104(%rsp)
+	call	bwg_wav_synth__sine_at
+	movq	112(%rsp), %rdx
+	movl	104(%rsp), %ecx
 	cltq
 	subq	%rax, %r11
-	imulq	%r8, %r11
-	jo	.L110
 	movabsq	$-9223090553287868407, %rax
-	movq	56(%rsp), %rcx
+	imulq	%rdx, %r11
 	imulq	%r11
-	movl	$10000, %eax
-	addq	%r11, %rdx
+	leaq	(%rdx,%r11), %rax
 	sarq	$63, %r11
-	sarq	$15, %rdx
-	subq	%rdx, %r11
-	movl	428(%rsp,%rdi,4), %edx
+	sarq	$15, %rax
+	subq	%rax, %r11
+	movl	$0, %eax
 	addq	$10000, %r11
-	cmpq	%rax, %r11
-	cmovg	%rax, %r11
-	xorl	%eax, %eax
-	testq	%r11, %r11
 	cmovs	%rax, %r11
-	movq	16(%r15), %rax
-	addl	%edx, 12(%rax,%rcx,4)
-	jmp	.L108
-	.p2align 4,,10
-	.p2align 3
-.L226:
-	movq	16(%r15), %r8
-	leaq	31(%rdi), %r9
-	leaq	1040(%rsp), %rax
-	movq	%rdx, 56(%rsp)
-	leaq	288(%rsp), %r10
-	movq	%r9, 72(%rsp)
-	movl	4(%r8,%r9,4), %ecx
-	movq	%r8, 80(%rsp)
-	movq	%rax, 296(%rsp)
-	movl	%ecx, 288(%rsp)
-	movl	%ecx, 64(%rsp)
-	call	bwg_wav_synth__sine_at___wrapped_statements.6
-	movq	56(%rsp), %rdx
-	movl	$32767, %r10d
-	cltq
-	subq	%rax, %r10
-	imulq	%rdx, %r10
-	jo	.L114
-	movabsq	$-9223090553287868407, %rax
-	movq	72(%rsp), %r9
-	movq	80(%rsp), %r8
-	imulq	%r10
-	movl	$10000, %eax
-	movl	64(%rsp), %ecx
-	addq	%r10, %rdx
-	sarq	$63, %r10
-	sarq	$15, %rdx
-	subq	%rdx, %r10
-	addq	$10000, %r10
-	cmpq	%rax, %r10
-	cmovg	%rax, %r10
-	xorl	%eax, %eax
-	testq	%r10, %r10
-	cmovs	%rax, %r10
-	addl	476(%rsp,%rdi,4), %ecx
-	movl	%ecx, 4(%r8,%r9,4)
-	jmp	.L112
-	.p2align 4,,10
-	.p2align 3
-.L215:
-	movq	16(%r15), %rax
-	movq	144(%rsp), %rdi
-	movq	%r9, 48(%rsp)
-	leaq	576(%rsp), %r10
-	movq	%r8, 40(%rsp)
-	movd	196(%rax), %xmm3
-	movd	188(%rax), %xmm2
-	movq	%rdi, 576(%rsp)
-	movd	192(%rax), %xmm1
-	movd	212(%rax), %xmm0
-	movl	180(%rax), %eax
-	punpckldq	%xmm2, %xmm1
-	punpckldq	%xmm3, %xmm0
-	punpcklqdq	%xmm1, %xmm0
-	movl	%eax, 604(%rsp)
-	movups	%xmm0, 588(%rsp)
-	call	bwg_wav_synth__step_channel_noise___wrapped_statements.5
-	movq	16(%r15), %rax
-	movl	604(%rsp), %edx
-	leaq	528(%rsp), %r10
-	movq	152(%rsp), %rcx
-	movslq	584(%rsp), %rdi
-	movl	%edx, 180(%rax)
-	movl	592(%rsp), %edx
-	movd	204(%rax), %xmm1
-	movd	200(%rax), %xmm5
-	movq	%rcx, 528(%rsp)
-	movd	600(%rsp), %xmm0
-	movl	%edx, 196(%rax)
-	movd	596(%rsp), %xmm4
-	movl	588(%rsp), %edx
-	punpckldq	%xmm5, %xmm1
-	movd	208(%rax), %xmm2
-	punpckldq	%xmm4, %xmm0
-	movl	%edx, 212(%rax)
-	movq	%xmm0, 188(%rax)
-	movd	216(%rax), %xmm0
-	movl	184(%rax), %eax
-	punpckldq	%xmm2, %xmm0
-	movl	%eax, 556(%rsp)
-	punpcklqdq	%xmm1, %xmm0
-	movups	%xmm0, 540(%rsp)
-	call	bwg_wav_synth__step_channel_noise___wrapped_statements.5
-	movq	16(%r15), %r13
-	movl	556(%rsp), %eax
-	movl	$10000, %r11d
-	movd	552(%rsp), %xmm0
-	movl	176(%rsp), %edx
-	movl	%eax, 184(%r13)
-	movl	544(%rsp), %eax
-	movd	548(%rsp), %xmm3
-	testl	%edx, %edx
-	movq	40(%rsp), %r8
-	movl	%eax, 208(%r13)
-	movl	540(%rsp), %eax
-	punpckldq	%xmm3, %xmm0
-	movslq	536(%rsp), %r14
-	movq	48(%rsp), %r9
-	movl	%eax, 216(%r13)
-	movq	%xmm0, 200(%r13)
-	jg	.L231
-.L130:
-	movl	116(%rsp), %eax
+	addl	524(%rsp,%rbx,4), %ecx
+	movl	%ecx, 12(%r15,%r13,4)
+.L162:
+	movq	1016(%rsp,%rbx,8), %rdx
 	movl	$10000, %ecx
-	testl	%eax, %eax
-	jg	.L232
-.L131:
-	movq	168(%rsp), %rax
+	testq	%rdx, %rdx
+	jle	.L163
+	leaq	31(%rbx), %r13
+	movq	%rdx, 112(%rsp)
+	movl	4(%r15,%r13,4), %r9d
+	movl	%r9d, %ecx
+	movl	%r9d, 104(%rsp)
+	call	bwg_wav_synth__sine_at
+	movq	112(%rsp), %rdx
+	movl	$32767, %ecx
+	movl	104(%rsp), %r9d
+	cltq
+	subq	%rax, %rcx
+	movabsq	$-9223090553287868407, %rax
+	imulq	%rdx, %rcx
+	imulq	%rcx
+	leaq	(%rdx,%rcx), %rax
+	sarq	$63, %rcx
+	sarq	$15, %rax
+	subq	%rax, %rcx
+	movl	$0, %eax
+	addq	$10000, %rcx
+	cmovs	%rax, %rcx
+	addl	572(%rsp,%rbx,4), %r9d
+	movl	%r9d, 4(%r15,%r13,4)
+.L163:
+	movq	88(%rsp), %rax
 	imulq	%rax, %r11
 	movabsq	$3777893186295716171, %rax
 	mulq	%r11
+	movslq	72(%rsp), %rax
 	shrq	$11, %rdx
-	movq	%rdx, %r10
-	imulq	%rdi, %r10
-	addq	%rbx, %r10
-	jo	.L133
-	movq	160(%rsp), %rax
+	imulq	%rax, %rdx
+	movq	96(%rsp), %rax
 	imulq	%rax, %rcx
 	movabsq	$3777893186295716171, %rax
+	addq	%rdx, %rdi
 	mulq	%rcx
-	movq	%rdx, %rax
-	shrq	$11, %rax
-	imulq	%r14, %rax
-	addq	%rsi, %rax
-	jo	.L233
-	movq	%r10, %rbx
-	movq	%rax, %rsi
-	jmp	.L129
-	.p2align 4,,10
-	.p2align 3
-.L230:
-	movq	120(%rsp), %r8
-	movl	136(%rsp), %r12d
-	movq	128(%rsp), %r9
-	movl	140(%rsp), %ebp
-	jmp	.L103
-	.p2align 4,,10
-	.p2align 3
-.L163:
-	xorl	%r9d, %r9d
-	jmp	.L95
-.L221:
-	movq	24(%r15), %rcx
-	movl	104(%rsp), %ebx
-	addl	%ebx, 108(%rsp)
-	movl	108(%rsp), %esi
-	cmpq	%rdx, 8(%rcx)
-	jle	.L63
-	movl	96(%rsp), %ebx
-	cmpl	%ebx, %esi
-	jl	.L153
-.L63:
-	movaps	944(%rsp), %xmm6
-	nop
-	addq	$968, %rsp
-	popq	%rbx
-	popq	%rsi
-	popq	%rdi
-	popq	%rbp
-	popq	%r12
-	popq	%r13
-	popq	%r14
-	popq	%r15
-	ret
-.L155:
-	xorl	%eax, %eax
-	jmp	.L76
-.L205:
-	movl	%r9d, 180(%rsp)
-	movl	%r9d, %ebp
-	movl	%r9d, 8(%r11)
-	jmp	.L70
-.L232:
-	movl	176(%r13), %eax
-	leaq	1040(%rsp), %rcx
-	movq	%r9, 48(%rsp)
-	leaq	320(%rsp), %r10
-	movq	%r8, 40(%rsp)
-	movq	%rcx, 328(%rsp)
-	movl	%eax, 320(%rsp)
-	call	bwg_wav_synth__sine_at___wrapped_statements.6
-	movl	$32767, %ecx
-	movq	48(%rsp), %r9
-	movq	40(%rsp), %r8
-	cltq
-	subq	%rax, %rcx
-	movq	200(%rsp), %rax
-	imulq	%rax, %rcx
-	movabsq	$-9223090553287868407, %rax
-	imulq	%rcx
-	leaq	(%rdx,%rcx), %rax
-	sarq	$63, %rcx
-	sarq	$15, %rax
-	subq	%rax, %rcx
-	movl	188(%rsp), %eax
-	addl	%eax, 176(%r13)
-	addq	$10000, %rcx
-	jmp	.L131
-.L231:
-	movl	172(%r13), %eax
-	leaq	1040(%rsp), %rcx
-	leaq	304(%rsp), %r10
-	movq	%rcx, 312(%rsp)
-	movl	%eax, 304(%rsp)
-	call	bwg_wav_synth__sine_at___wrapped_statements.6
-	movl	$32767, %ecx
-	movq	16(%r15), %r13
-	movq	48(%rsp), %r9
-	cltq
-	movq	40(%rsp), %r8
-	subq	%rax, %rcx
+	movslq	80(%rsp), %rax
+	shrq	$11, %rdx
+	imulq	%rax, %rdx
+	movq	128(%rsp), %rax
+	addq	%rdx, %r14
+	cmpq	%rax, %rbx
+	jne	.L164
+	movq	176(%rsp), %r15
+	cmpb	$0, 175(%rsp)
+	je	.L165
+.L250:
+	movl	156(%rsp), %esi
+	movq	216(%rsp), %rdx
+	movl	%r12d, %r8d
+	movq	232(%rsp), %rcx
+	movl	%esi, %r9d
+	call	bwg_wav_synth__lerp_bps
+	movq	208(%rsp), %rdx
+	movl	%esi, %r9d
+	movl	%r12d, %r8d
+	movq	224(%rsp), %rcx
+	movq	%rax, 72(%rsp)
+	call	bwg_wav_synth__lerp_bps
+	leaq	304(%rsp), %rcx
+	movq	%rax, 80(%rsp)
+	movq	120(%rsp), %rax
+	movq	16(%rax), %rbx
 	movq	192(%rsp), %rax
+	movl	208(%rbx), %r9d
+	movl	204(%rbx), %r8d
+	movl	180(%rbx), %edx
+	movq	%rax, 48(%rsp)
+	movl	228(%rbx), %eax
+	movl	%eax, 40(%rsp)
+	movl	212(%rbx), %eax
+	movl	%eax, 32(%rsp)
+	call	bwg_wav_synth__step_channel_noise
+	movl	304(%rsp), %eax
+	movl	184(%rbx), %edx
+	movl	220(%rbx), %r9d
+	movl	216(%rbx), %r8d
+	movl	%eax, 180(%rbx)
+	movq	308(%rsp), %rax
+	movl	324(%rsp), %r13d
+	movq	%rax, 204(%rbx)
+	movl	316(%rsp), %eax
+	movl	%eax, 212(%rbx)
+	movl	320(%rsp), %eax
+	movl	%eax, 228(%rbx)
+	movq	200(%rsp), %rax
+	movq	%rax, 48(%rsp)
+	movl	232(%rbx), %eax
+	movl	%eax, 40(%rsp)
+	movl	224(%rbx), %eax
+	movl	%eax, 32(%rsp)
+	call	bwg_wav_synth__step_channel_noise
+	movl	304(%rsp), %eax
+	movl	240(%rsp), %edx
+	movl	$10000, %r11d
+	movslq	324(%rsp), %rsi
+	movl	%eax, 184(%rbx)
+	movq	308(%rsp), %rax
+	movq	%rax, 216(%rbx)
+	movl	316(%rsp), %eax
+	movl	%eax, 224(%rbx)
+	movl	320(%rsp), %eax
+	movl	%eax, 232(%rbx)
+	testl	%edx, %edx
+	jg	.L261
+.L166:
+	movl	184(%rsp), %eax
+	movl	$10000, %ecx
+	testl	%eax, %eax
+	jg	.L262
+.L167:
+	movq	72(%rsp), %rax
+	imulq	%rax, %r11
+	movabsq	$3777893186295716171, %rax
+	mulq	%r11
+	movslq	%r13d, %rax
+	shrq	$11, %rdx
+	imulq	%rax, %rdx
+	movq	80(%rsp), %rax
+	imulq	%rax, %rcx
+	movabsq	$3777893186295716171, %rax
+	addq	%rdx, %rdi
+	mulq	%rcx
+	shrq	$11, %rdx
+	imulq	%rsi, %rdx
+	addq	%rdx, %r14
+	jmp	.L168
+	.p2align 4,,10
+	.p2align 3
+.L199:
+	movq	$0, 144(%rsp)
+	jmp	.L153
+	.p2align 4,,10
+	.p2align 3
+.L154:
+	cmpq	$881, %rcx
+	jg	.L200
+	movabsq	$922337203685477, %rax
+	movabsq	$1844674407370954, %rdi
+	addq	%rcx, %rax
+	cmpq	%rax, %rdi
+	jb	.L263
+	movq	$10000, 144(%rsp)
+	jmp	.L155
+	.p2align 4,,10
+	.p2align 3
+.L200:
+	movq	$10000, 144(%rsp)
+	jmp	.L153
+.L262:
+	movl	176(%rbx), %ebp
+	movl	%ebp, %ecx
+	call	bwg_wav_synth__sine_at
+	movl	$32767, %ecx
+	cltq
+	subq	%rax, %rcx
+	movq	248(%rsp), %rax
 	imulq	%rax, %rcx
 	movabsq	$-9223090553287868407, %rax
 	imulq	%rcx
@@ -1234,71 +1693,180 @@ bwg_wav_synth__render_wav_chunk___wrapped_statements.2:
 	sarq	$63, %rcx
 	sarq	$15, %rax
 	subq	%rax, %rcx
-	movl	184(%rsp), %eax
-	addl	%eax, 172(%r13)
+	movl	264(%rsp), %eax
+	addq	$10000, %rcx
+	addl	%eax, %ebp
+	movl	%ebp, 176(%rbx)
+	jmp	.L167
+.L261:
+	movl	172(%rbx), %ebp
+	movl	%ebp, %ecx
+	call	bwg_wav_synth__sine_at
+	movl	$32767, %ecx
+	cltq
+	subq	%rax, %rcx
+	movq	256(%rsp), %rax
+	imulq	%rax, %rcx
+	movabsq	$-9223090553287868407, %rax
+	imulq	%rcx
+	leaq	(%rdx,%rcx), %rax
+	sarq	$63, %rcx
+	sarq	$15, %rax
+	subq	%rax, %rcx
+	movl	244(%rsp), %eax
 	leaq	10000(%rcx), %r11
-	jmp	.L130
-.L211:
-	movl	92(%rsp), %eax
-	leaq	-1(%rbp), %r13
-	movq	%r9, 64(%rsp)
-	subq	$102880, %rsi
-	imulq	$120812, %r13, %r13
+	addl	%eax, %ebp
+	movl	%ebp, 172(%rbx)
+	jmp	.L166
+.L126:
+	movl	156(%rsp), %ecx
+	cmpq	%r8, %rcx
+	cmovg	%r8, %rcx
+	xorl	%eax, %eax
+	jmp	.L186
+.L242:
+	xorq	%r8, %r9
+	movl	$0, %eax
+	cmovs	%r8, %rax
+	addq	%rax, %rdx
+	jmp	.L127
+.L256:
+	movq	120(%rsp), %r13
+	movl	268(%rsp), %ebp
+	movq	24(%r13), %rdx
+	cmpq	8(%rdx), %rax
+	jge	.L108
+	movl	156(%rsp), %edx
+	movl	188(%rsp), %ebx
+	movl	160(%rsp), %eax
+	addl	%ebx, %edx
+	cmpl	%eax, %edx
+	jge	.L108
+	movl	%edx, 188(%rsp)
+	movl	32(%r13), %eax
+	movl	$1, %r10d
+	jmp	.L185
+.L249:
+	movl	168(%rsp), %eax
+	movl	%ebp, 112(%rsp)
 	movl	$1, %ebx
-	movabsq	$438612542263811039, %r12
-	movq	%rax, 40(%rsp)
-	jmp	.L90
+	leaq	-102880(%r15), %rsi
+	movq	%rax, 96(%rsp)
+	leaq	-1(%r12), %rax
+	imulq	$120812, %rax, %rax
+	movq	%rax, 104(%rsp)
+	jmp	.L148
 	.p2align 4,,10
 	.p2align 3
-.L235:
+.L265:
 	movl	$20000000, %eax
-	leaq	0(%rbp,%rbp,4), %rcx
-	cmpq	%rax, %r14
-	cmovle	%r14, %rax
+	movl	$20000000, %r10d
+	cmpq	%rax, %r15
+	cmovle	%r15, %rax
+	movslq	80(%rsp), %r15
 	xorl	%edx, %edx
+	leaq	(%r15,%r15,4), %r8
 	testq	%rax, %rax
 	cmovs	%rdx, %rax
-	addq	%rcx, %rcx
-.L199:
 	movl	$20000000, %edx
-	cmpq	%rdx, %rcx
-	cmovg	%rdx, %rcx
+	addq	%r8, %r8
+	cmpq	%rdx, %r8
+	cmovg	%rdx, %r8
 	xorl	%edx, %edx
-	testq	%rcx, %rcx
-	cmovs	%rdx, %rcx
+	testq	%r8, %r8
+	cmovs	%rdx, %r8
+	cmpq	%r10, %r9
+	cmovle	%r9, %r10
+	leaq	(%r12,%r12,4), %r9
+	testq	%r10, %r10
+	cmovs	%rdx, %r10
+	addq	%r9, %r9
+.L232:
+	movl	$20000000, %edx
+	cmpq	%rdx, %r9
+	cmovg	%rdx, %r9
+	xorl	%edx, %edx
+	testq	%r9, %r9
+	cmovs	%rdx, %r9
 	salq	$32, %rax
 	xorl	%edx, %edx
 	cmpq	$44099999, %rax
-	jle	.L86
+	jle	.L142
+	movabsq	$438612542263811039, %rdx
 	shrq	$5, %rax
-	mulq	%r12
+	mulq	%rdx
 	shrq	$15, %rdx
-.L86:
-	salq	$32, %rcx
+.L142:
+	salq	$32, %r8
 	movl	%edx, 332(%rsp,%rbx,4)
 	xorl	%edx, %edx
-	cmpq	$44099999, %rcx
-	jle	.L87
-	shrq	$5, %rcx
-	movq	%rcx, %rax
-	mulq	%r12
+	cmpq	$44099999, %r8
+	jle	.L143
+	movabsq	$438612542263811039, %rax
+	shrq	$5, %r8
+	mulq	%r8
 	shrq	$15, %rdx
-.L87:
-	leaq	2416(%r8,%rsi), %rcx
+.L143:
+	salq	$32, %r10
 	movl	%edx, 380(%rsp,%rbx,4)
+	xorl	%edx, %edx
+	cmpq	$44099999, %r10
+	jle	.L144
+	movabsq	$438612542263811039, %rax
+	shrq	$5, %r10
+	mulq	%r10
+	shrq	$15, %rdx
+.L144:
+	salq	$32, %r9
+	movl	%edx, 428(%rsp,%rbx,4)
+	xorl	%edx, %edx
+	cmpq	$44099999, %r9
+	jle	.L145
+	movabsq	$438612542263811039, %rax
+	shrq	$5, %r9
+	mulq	%r9
+	shrq	$15, %rdx
+.L145:
+	movl	%edx, 476(%rsp,%rbx,4)
 	movl	%edi, %edx
+	leaq	2416(%rcx,%rsi), %rcx
+	leaq	3624(%rsi), %rbp
 	call	bwg_curve_math__eval_curve
 	movl	$10000, %edx
+	movq	0(%r13), %rcx
 	cltq
 	cmpq	%rdx, %rax
 	cmovg	%rdx, %rax
 	xorl	%edx, %edx
 	testq	%rax, %rax
 	cmovs	%rdx, %rax
+	addq	%rbp, %rcx
 	movl	%edi, %edx
 	movq	%rax, 616(%rsp,%rbx,8)
-	movq	(%r15), %rax
-	leaq	3624(%rax,%rsi), %rcx
+	call	bwg_curve_math__eval_curve
+	movl	$10000, %edx
+	leaq	2416(%rsi), %rcx
+	cltq
+	cmpq	%rdx, %rax
+	cmovg	%rdx, %rax
+	xorl	%edx, %edx
+	testq	%rax, %rax
+	cmovs	%rdx, %rax
+	addq	0(%r13), %rcx
+	movl	%r14d, %edx
+	movq	%rax, 696(%rsp,%rbx,8)
+	call	bwg_curve_math__eval_curve
+	movl	$10000, %edx
+	movq	0(%r13), %rcx
+	cltq
+	cmpq	%rdx, %rax
+	cmovg	%rdx, %rax
+	xorl	%edx, %edx
+	testq	%rax, %rax
+	cmovs	%rdx, %rax
+	addq	%rbp, %rcx
+	movl	%r14d, %edx
+	movq	%rax, 776(%rsp,%rbx,8)
 	call	bwg_curve_math__eval_curve
 	movl	$10000, %edx
 	cltq
@@ -1308,12 +1876,12 @@ bwg_wav_synth__render_wav_chunk___wrapped_statements.2:
 	testq	%rax, %rax
 	cmovs	%rdx, %rax
 	movl	%edi, %edx
-	movq	%rax, 696(%rsp,%rbx,8)
-	movq	(%r15), %rax
+	movq	%rax, 856(%rsp,%rbx,8)
+	movq	0(%r13), %rax
 	leaq	4832(%rax,%rsi), %rcx
 	call	bwg_curve_math__eval_curve
 	movl	$10000, %edx
-	movl	%eax, %r14d
+	movl	%eax, %r12d
 	cltq
 	cmpq	%rdx, %rax
 	cmovg	%rdx, %rax
@@ -1321,8 +1889,8 @@ bwg_wav_synth__render_wav_chunk___wrapped_statements.2:
 	testq	%rax, %rax
 	cmovs	%rdx, %rax
 	movl	%edi, %edx
-	movq	%rax, 776(%rsp,%rbx,8)
-	movq	(%r15), %rax
+	movq	%rax, 936(%rsp,%rbx,8)
+	movq	0(%r13), %rax
 	leaq	6040(%rax,%rsi), %rcx
 	call	bwg_curve_math__eval_curve
 	movl	$10000, %edx
@@ -1333,10 +1901,10 @@ bwg_wav_synth__render_wav_chunk___wrapped_statements.2:
 	xorl	%edx, %edx
 	testq	%rax, %rax
 	cmovs	%rdx, %rax
-	movq	%rax, 856(%rsp,%rbx,8)
-	testl	%r14d, %r14d
-	jle	.L88
-	movq	(%r15), %rax
+	movq	%rax, 1016(%rsp,%rbx,8)
+	testl	%r12d, %r12d
+	jle	.L146
+	movq	0(%r13), %rax
 	movl	%edi, %edx
 	leaq	7248(%rax,%rsi), %rcx
 	call	bwg_curve_math__eval_curve
@@ -1350,14 +1918,15 @@ bwg_wav_synth__render_wav_chunk___wrapped_statements.2:
 	movl	$1000000000, %eax
 	cqto
 	idivq	%rcx
+	movabsq	$438612542263811039, %rdx
 	salq	$27, %rax
-	mulq	%r12
+	mulq	%rdx
 	shrq	$15, %rdx
-	movl	%edx, 428(%rsp,%rbx,4)
-.L88:
+	movl	%edx, 524(%rsp,%rbx,4)
+.L146:
 	testl	%ebp, %ebp
-	jle	.L89
-	movq	(%r15), %rax
+	jle	.L147
+	movq	0(%r13), %rax
 	movl	%edi, %edx
 	leaq	8456(%rax,%rsi), %rcx
 	call	bwg_curve_math__eval_curve
@@ -1371,246 +1940,277 @@ bwg_wav_synth__render_wav_chunk___wrapped_statements.2:
 	movl	$1000000000, %eax
 	cqto
 	idivq	%rcx
+	movabsq	$438612542263811039, %rdx
 	salq	$27, %rax
-	mulq	%r12
+	mulq	%rdx
 	shrq	$15, %rdx
-	movl	%edx, 476(%rsp,%rbx,4)
-.L89:
+	movl	%edx, 572(%rsp,%rbx,4)
+.L147:
 	addq	$10872, %rsi
-	cmpq	40(%rsp), %rbx
-	je	.L234
+	cmpq	96(%rsp), %rbx
+	je	.L264
 	addq	$1, %rbx
-.L90:
-	movq	(%r15), %rcx
+.L148:
+	movq	0(%r13), %rcx
 	movl	%edi, %edx
+	leaq	-1208(%rsi), %rbp
 	addq	%rsi, %rcx
 	call	bwg_curve_math__eval_curve
 	movl	%edi, %edx
+	leaq	1208(%rsi), %rcx
+	addq	0(%r13), %rcx
 	cltq
-	leaq	(%rax,%rax,4), %rcx
-	movq	(%r15), %rax
-	leaq	(%rcx,%rcx), %r14
-	leaq	1208(%rax,%rsi), %rcx
+	leaq	(%rax,%rax,4), %r8
+	leaq	(%r8,%r8), %r15
 	call	bwg_curve_math__eval_curve
+	movq	0(%r13), %rcx
 	movl	%edi, %edx
-	movslq	%eax, %rbp
-	movq	(%r15), %rax
-	leaq	-1208(%rax,%rsi), %rcx
+	movl	%eax, 80(%rsp)
+	addq	%rbp, %rcx
 	call	bwg_curve_math__eval_curve
-	movq	(%r15), %r8
-	movl	%eax, %edx
+	movq	0(%r13), %rcx
+	movl	%r14d, %edx
+	movl	%eax, 88(%rsp)
+	addq	%rsi, %rcx
+	call	bwg_curve_math__eval_curve
+	movl	%r14d, %edx
+	leaq	1208(%rsi), %rcx
+	addq	0(%r13), %rcx
+	cltq
+	leaq	(%rax,%rax,4), %r9
+	addq	%r9, %r9
+	movq	%r9, 72(%rsp)
+	call	bwg_curve_math__eval_curve
+	movq	0(%r13), %rcx
+	movl	%r14d, %edx
+	movslq	%eax, %r12
+	addq	%rbp, %rcx
+	call	bwg_curve_math__eval_curve
+	movq	0(%r13), %rcx
+	movq	72(%rsp), %r9
+	movslq	%eax, %rdx
 	imulq	$10872, %rbx, %rax
-	addq	%r13, %rax
-	cmpb	$0, 7064(%r8,%rax)
-	jne	.L235
-	movslq	%edx, %rax
-	movl	$20000000, %ecx
-	movq	%rax, %rdx
-	shrq	$63, %rdx
-	addq	%rax, %rdx
-	sarq	%rdx
-	leaq	(%rdx,%r14), %rax
-	cmpq	%rcx, %rax
-	cmovg	%rcx, %rax
-	xorl	%ecx, %ecx
+	addq	104(%rsp), %rax
+	cmpb	$0, 7064(%rcx,%rax)
+	jne	.L265
+	movslq	88(%rsp), %rbp
+	movl	$20000000, %r11d
+	movq	%r15, %r8
+	movq	%rbp, %r10
+	shrq	$63, %r10
+	addq	%rbp, %r10
+	sarq	%r10
+	leaq	(%r10,%r15), %rax
+	cmpq	%r11, %rax
+	cmovg	%r11, %rax
+	xorl	%r11d, %r11d
 	testq	%rax, %rax
-	cmovs	%rcx, %rax
-	movq	%r14, %rcx
-	subq	%rdx, %rcx
-	jmp	.L199
-.L234:
-	movq	64(%rsp), %r9
-	jmp	.L83
-.L208:
-	leaq	-110128(%rax,%rsi), %rcx
-	movl	%edi, %edx
-	call	bwg_curve_math__eval_curve
-	movslq	%eax, %rbx
-	movl	$10000, %eax
-	cmpq	%rax, %rbx
-	cmovg	%rax, %rbx
-	xorl	%eax, %eax
-	testq	%rbx, %rbx
-	cmovns	%rbx, %rax
-	movq	%rax, 152(%rsp)
-	movq	(%r15), %rax
-	jmp	.L80
-.L207:
-	leaq	-111336(%rax,%rsi), %rcx
-	movl	%edi, %edx
-	call	bwg_curve_math__eval_curve
-	movslq	%eax, %rbx
-	movl	$10000, %eax
-	cmpq	%rax, %rbx
-	cmovg	%rax, %rbx
-	xorl	%eax, %eax
-	testq	%rbx, %rbx
-	cmovns	%rbx, %rax
-	movq	%rax, 144(%rsp)
-	movq	(%r15), %rax
-	jmp	.L79
-.L210:
-	movq	(%r15), %rax
-	movl	%edi, %edx
-	movq	%r9, 40(%rsp)
-	leaq	-105296(%rax,%rsi), %rcx
-	call	bwg_curve_math__eval_curve
-	movl	$10000000, %ecx
-	movq	40(%rsp), %r9
-	cmpl	%ecx, %eax
-	cmovle	%eax, %ecx
-	movl	$20000, %eax
-	cmpl	%eax, %ecx
-	cmovl	%eax, %ecx
-	movl	$1000000000, %eax
-	cqto
-	idivq	%rcx
-	movabsq	$438612542263811039, %rcx
-	salq	$27, %rax
-	mulq	%rcx
-	shrq	$15, %rdx
-	movl	%edx, 188(%rsp)
-	jmp	.L82
-.L209:
-	movq	(%r15), %rax
-	movl	%edi, %edx
-	movq	%r9, 40(%rsp)
-	leaq	-106504(%rax,%rsi), %rcx
-	call	bwg_curve_math__eval_curve
-	movl	$10000000, %ecx
-	movq	40(%rsp), %r9
-	cmpl	%ecx, %eax
-	cmovle	%eax, %ecx
-	movl	$20000, %eax
-	cmpl	%eax, %ecx
-	cmovl	%eax, %ecx
-	movl	$1000000000, %eax
-	cqto
-	idivq	%rcx
-	movabsq	$438612542263811039, %rcx
-	salq	$27, %rax
-	mulq	%rcx
-	shrq	$15, %rdx
-	movl	%edx, 184(%rsp)
-	jmp	.L81
-.L107:
-	leaq	.LC13(%rip), %rax
-.L200:
-	movq	%rax, 224(%rsp)
-	leaq	224(%rsp), %rcx
-	leaq	.LC1(%rip), %rax
-	movq	%rax, 232(%rsp)
-	call	system__assertions__raise_assert_failure
-.L105:
-	leaq	.LC12(%rip), %rax
-	jmp	.L200
-.L173:
-	movl	$-32767, %ebx
-	jmp	.L140
-.L171:
-	movl	$-32767, %r8d
+	cmovs	%r11, %rax
+	subq	%r10, %r8
+	movl	$20000000, %r10d
+	movl	$20000000, %r11d
+	cmpq	%r10, %r8
+	cmovg	%r10, %r8
+	xorl	%r10d, %r10d
+	testq	%r8, %r8
+	cmovs	%r10, %r8
+	movq	%rdx, %r10
+	shrq	$63, %r10
+	addq	%r10, %rdx
+	sarq	%rdx
+	leaq	(%rdx,%r9), %r10
+	cmpq	%r11, %r10
+	cmovg	%r11, %r10
+	xorl	%r11d, %r11d
+	testq	%r10, %r10
+	cmovs	%r11, %r10
+	subq	%rdx, %r9
+	jmp	.L232
+.L264:
+	movl	112(%rsp), %ebp
 	jmp	.L139
-.L229:
-	movl	$626, %edx
-	leaq	.LC4(%rip), %rcx
-	call	__gnat_rcheck_CE_Overflow_Check
-.L117:
-	movl	$622, %edx
-	leaq	.LC4(%rip), %rcx
-	call	__gnat_rcheck_CE_Overflow_Check
-.L227:
-	movl	$623, %edx
-	leaq	.LC4(%rip), %rcx
-	call	__gnat_rcheck_CE_Overflow_Check
-.L228:
-	movl	$625, %edx
-	leaq	.LC4(%rip), %rcx
-	call	__gnat_rcheck_CE_Overflow_Check
-.L114:
-	movl	$614, %edx
-	leaq	.LC4(%rip), %rcx
-	call	__gnat_rcheck_CE_Overflow_Check
-.L110:
-	movl	$605, %edx
-	leaq	.LC4(%rip), %rcx
-	call	__gnat_rcheck_CE_Overflow_Check
-.L148:
-	movl	$688, %edx
-	leaq	.LC4(%rip), %rcx
-	call	__gnat_rcheck_CE_Overflow_Check
-.L204:
-	testb	%r10b, %r10b
-	je	.L74
-	movl	%r9d, 8(%r11)
-.L74:
-	movl	$482, %edx
-	leaq	.LC4(%rip), %rcx
-	call	__gnat_rcheck_CE_Range_Check
-.L201:
-	leaq	.LC6(%rip), %rax
-	jmp	.L200
-.L212:
-	movl	$431, %edx
-	leaq	.LC4(%rip), %rcx
-	call	__gnat_rcheck_CE_Overflow_Check
-.L224:
-	leaq	.LC11(%rip), %rax
-	jmp	.L200
-.L223:
-	leaq	.LC10(%rip), %rax
-	jmp	.L200
-.L222:
-	leaq	.LC9(%rip), %rax
-	jmp	.L200
-.L206:
-	movl	$494, %edx
-	leaq	.LC4(%rip), %rcx
-	call	__gnat_rcheck_CE_Overflow_Check
-.L216:
-	movl	$683, %edx
-	leaq	.LC4(%rip), %rcx
-	call	__gnat_rcheck_CE_Divide_By_Zero
-.L213:
-	movl	$437, %edx
-	leaq	.LC4(%rip), %rcx
-	call	__gnat_rcheck_CE_Overflow_Check
-.L99:
-	movl	$434, %edx
-	leaq	.LC4(%rip), %rcx
-	call	__gnat_rcheck_CE_Overflow_Check
-.L220:
-	movl	$692, %edx
-	leaq	.LC4(%rip), %rcx
-	call	__gnat_rcheck_CE_Range_Check
-.L217:
-	movl	$687, %edx
-	leaq	.LC4(%rip), %rcx
-	call	__gnat_rcheck_CE_Range_Check
-.L142:
-	movl	$687, %edx
-	leaq	.LC4(%rip), %rcx
-	call	__gnat_rcheck_CE_Overflow_Check
+.L240:
+	movl	%ebp, 8(%r11)
+	jmp	.L116
+.L248:
+	movq	0(%r13), %rax
+	movl	%edi, %edx
+	leaq	-105296(%rax,%r15), %rcx
+	call	bwg_curve_math__eval_curve
+	movl	$10000000, %edx
+	cmpl	%edx, %eax
+	cmovle	%eax, %edx
+	movl	$20000, %eax
+	cmpl	%eax, %edx
+	movl	%edx, %ecx
+	cmovl	%eax, %ecx
+	movl	$1000000000, %eax
+	cqto
+	idivq	%rcx
+	movabsq	$438612542263811039, %rdx
+	salq	$27, %rax
+	mulq	%rdx
+	shrq	$15, %rdx
+	movl	%edx, 264(%rsp)
+	jmp	.L137
+.L247:
+	movq	0(%r13), %rax
+	movl	%edi, %edx
+	leaq	-106504(%rax,%r15), %rcx
+	call	bwg_curve_math__eval_curve
+	movl	$10000000, %edx
+	cmpl	%edx, %eax
+	cmovle	%eax, %edx
+	movl	$20000, %eax
+	cmpl	%eax, %edx
+	movl	%edx, %ecx
+	cmovl	%eax, %ecx
+	movl	$1000000000, %eax
+	cqto
+	idivq	%rcx
+	movabsq	$438612542263811039, %rdx
+	salq	$27, %rax
+	mulq	%rdx
+	shrq	$15, %rdx
+	movl	%edx, 244(%rsp)
+	jmp	.L136
+.L246:
+	leaq	-110128(%rax,%r15), %rcx
+	movl	%edi, %edx
+	call	bwg_curve_math__eval_curve
+	movslq	%eax, %rsi
+	movl	$10000, %eax
+	cmpq	%rax, %rsi
+	cmovg	%rax, %rsi
+	xorl	%eax, %eax
+	testq	%rsi, %rsi
+	cmovns	%rsi, %rax
+	movq	%rax, 200(%rsp)
+	movq	0(%r13), %rax
+	jmp	.L135
+.L245:
+	leaq	-111336(%rax,%r15), %rcx
+	movl	%edi, %edx
+	call	bwg_curve_math__eval_curve
+	movslq	%eax, %rsi
+	movl	$10000, %eax
+	cmpq	%rax, %rsi
+	cmovg	%rax, %rsi
+	xorl	%eax, %eax
+	testq	%rsi, %rsi
+	cmovns	%rsi, %rax
+	movq	%rax, 192(%rsp)
+	movq	0(%r13), %rax
+	jmp	.L134
+.L108:
+	movaps	1104(%rsp), %xmm6
+	nop
+	addq	$1128, %rsp
+	popq	%rbx
+	popq	%rsi
+	popq	%rdi
+	popq	%rbp
+	popq	%r12
+	popq	%r13
+	popq	%r14
+	popq	%r15
+	ret
+.L160:
+	leaq	.LC21(%rip), %rax
 .L233:
-	movl	$668, %edx
-	leaq	.LC4(%rip), %rcx
+	movq	%rax, 288(%rsp)
+	leaq	288(%rsp), %rcx
+	leaq	.LC1(%rip), %rax
+	movq	%rax, 296(%rsp)
+	call	system__assertions__raise_assert_failure
+.L158:
+	leaq	.LC20(%rip), %rax
+	jmp	.L233
+.L209:
+	movl	$-32767, %r10d
+	jmp	.L170
+.L207:
+	movl	$-32767, %r9d
+	jmp	.L169
+.L179:
+	movl	$883, %edx
+	leaq	.LC7(%rip), %rcx
 	call	__gnat_rcheck_CE_Overflow_Check
-.L219:
-	movl	$690, %edx
-	leaq	.LC4(%rip), %rcx
+.L235:
+	leaq	.LC12(%rip), %rax
+	jmp	.L233
+.L237:
+	leaq	.LC14(%rip), %rax
+	jmp	.L233
+.L236:
+	leaq	.LC13(%rip), %rax
+	jmp	.L233
+.L263:
+	movl	$542, %edx
+	leaq	.LC7(%rip), %rcx
 	call	__gnat_rcheck_CE_Overflow_Check
-.L218:
-	movl	$688, %edx
-	leaq	.LC4(%rip), %rcx
+.L241:
+	movl	%ebp, 8(%r11)
+	leaq	.LC16(%rip), %rax
+.L234:
+	movq	%rax, 288(%rsp)
+	leaq	288(%rsp), %rcx
+	leaq	.LC4(%rip), %rax
+	movq	%rax, 296(%rsp)
+	call	system__assertions__raise_assert_failure
+.L243:
+	movl	$652, %edx
+	leaq	.LC7(%rip), %rcx
+	call	__gnat_rcheck_CE_Overflow_Check
+.L129:
+	movl	$648, %edx
+	leaq	.LC7(%rip), %rcx
+	call	__gnat_rcheck_CE_Overflow_Check
+	.p2align 4,,10
+	.p2align 3
+.L251:
+	movl	$878, %edx
+	leaq	.LC7(%rip), %rcx
 	call	__gnat_rcheck_CE_Range_Check
-.L203:
-	leaq	.LC8(%rip), %rax
-	jmp	.L200
-.L202:
-	leaq	.LC7(%rip), %rax
-	jmp	.L200
-.L133:
-	movl	$667, %edx
-	leaq	.LC4(%rip), %rcx
+.L253:
+	movl	$883, %edx
+	leaq	.LC7(%rip), %rcx
+	call	__gnat_rcheck_CE_Range_Check
+.L255:
+	movl	$887, %edx
+	leaq	.LC7(%rip), %rcx
+	call	__gnat_rcheck_CE_Range_Check
+.L254:
+	movl	$885, %edx
+	leaq	.LC7(%rip), %rcx
+	call	__gnat_rcheck_CE_Overflow_Check
+.L244:
+	movl	$654, %edx
+	leaq	.LC7(%rip), %rcx
+	call	__gnat_rcheck_CE_Overflow_Check
+	.p2align 4,,10
+	.p2align 3
+.L259:
+	leaq	.LC19(%rip), %rax
+	jmp	.L233
+.L258:
+	leaq	.LC18(%rip), %rax
+	jmp	.L233
+.L257:
+	leaq	.LC17(%rip), %rax
+	jmp	.L233
+.L238:
+	leaq	.LC15(%rip), %rax
+	jmp	.L234
+	.p2align 4,,10
+	.p2align 3
+.L252:
+	movl	$882, %edx
+	leaq	.LC7(%rip), %rcx
+	call	__gnat_rcheck_CE_Range_Check
+.L173:
+	movl	$882, %edx
+	leaq	.LC7(%rip), %rcx
 	call	__gnat_rcheck_CE_Overflow_Check
 	nop
 	.seh_endproc
@@ -1622,7 +2222,7 @@ bwg_wav_synth__render_wav_chunk___wrapped_statements.2:
 bwg_wav_synth__stage_spanIP:
 .LFB2:
 	.seh_endprologue
-	movdqa	.LC14(%rip), %xmm0
+	movdqa	.LC22(%rip), %xmm0
 	movl	$1, (%rcx)
 	movq	$0, 24(%rcx)
 	movups	%xmm0, 8(%rcx)
@@ -1642,17 +2242,17 @@ bwg_wav_synth__Tstage_span_arrayBIP:
 	movl	(%rax), %edx
 	movl	4(%rax), %eax
 	cmpl	%eax, %edx
-	jg	.L237
+	jg	.L267
 	movslq	%edx, %r8
 	subl	%edx, %eax
-	movdqa	.LC14(%rip), %xmm0
+	movdqa	.LC22(%rip), %xmm0
 	leaq	8(%r9), %rcx
 	leaq	1(%r8,%rax), %r10
 	movq	%r8, %rdx
 	.p2align 6
 	.p2align 4
 	.p2align 3
-.L239:
+.L269:
 	movq	%rdx, %rax
 	addq	$1, %rdx
 	addq	$32, %rcx
@@ -1662,8 +2262,8 @@ bwg_wav_synth__Tstage_span_arrayBIP:
 	movups	%xmm0, -32(%rcx)
 	movq	$0, 24(%rax,%r9)
 	cmpq	%r10, %rdx
-	jne	.L239
-.L237:
+	jne	.L269
+.L267:
 	nop
 	ret
 	.seh_endproc
@@ -1675,18 +2275,19 @@ bwg_wav_synth__Tstage_span_arrayBIP:
 bwg_wav_synth__wav_render_planIP:
 .LFB4:
 	.seh_endprologue
-	movdqa	.LC15(%rip), %xmm0
-	movl	$1, %eax
+	movdqa	.LC23(%rip), %xmm0
+	xorl	%eax, %eax
 	movb	$1, (%rcx)
 	movl	$0, 4(%rcx)
-	movb	$0, 24(%rcx)
 	movl	$0, 28(%rcx)
 	movups	%xmm0, 8(%rcx)
-	movdqa	.LC14(%rip), %xmm0
+	movdqa	.LC22(%rip), %xmm0
+	movw	%ax, 24(%rcx)
+	movl	$1, %eax
 	.p2align 6
 	.p2align 4
 	.p2align 3
-.L242:
+.L272:
 	movq	%rax, %rdx
 	salq	$5, %rdx
 	movl	$1, (%rdx,%rcx)
@@ -1696,7 +2297,7 @@ bwg_wav_synth__wav_render_planIP:
 	movq	$0, 24(%rcx,%rdx)
 	movups	%xmm0, 8(%rcx,%rdx)
 	cmpq	$26, %rax
-	jne	.L242
+	jne	.L272
 	nop
 	ret
 	.seh_endproc
@@ -1719,10 +2320,13 @@ bwg_wav_synth__Tvoice_phase_arrayBIP:
 bwg_wav_synth__synth_stateIP:
 .LFB6:
 	.seh_endprologue
-	movdqa	.LC16(%rip), %xmm1
+	movdqa	.LC24(%rip), %xmm1
 	pxor	%xmm0, %xmm0
+	movabsq	$6510590023109513780, %rax
 	movq	$0, (%rcx)
 	movl	$1, 8(%rcx)
+	movq	%rax, 188(%rcx)
+	movq	$0, 228(%rcx)
 	movups	%xmm0, 12(%rcx)
 	movups	%xmm0, 28(%rcx)
 	movups	%xmm0, 44(%rcx)
@@ -1734,8 +2338,8 @@ bwg_wav_synth__synth_stateIP:
 	movups	%xmm0, 140(%rcx)
 	movups	%xmm0, 156(%rcx)
 	movups	%xmm1, 172(%rcx)
-	movups	%xmm0, 188(%rcx)
-	movups	%xmm0, 204(%rcx)
+	movups	%xmm0, 196(%rcx)
+	movups	%xmm0, 212(%rcx)
 	nop
 	ret
 	.seh_endproc
@@ -1750,30 +2354,13 @@ bwg_wav_synth__Tbps_voice_arrBIP:
 	nop
 	ret
 	.seh_endproc
-	.align 2
-	.p2align 4
-	.globl	bwg_wav_synth__Tphase_inc_arrBIP
-	.def	bwg_wav_synth__Tphase_inc_arrBIP;	.scl	2;	.type	32;	.endef
-	.seh_proc	bwg_wav_synth__Tphase_inc_arrBIP
-bwg_wav_synth__Tphase_inc_arrBIP:
-.LFB8:
-	.seh_endprologue
-	nop
-	ret
-	.seh_endproc
 	.section .rdata,"dr"
 	.align 8
-.LC18:
-	.ascii "Loop_Invariant failed at bwg_wav_synth.adb:214"
+.LC27:
+	.ascii "Loop_Invariant failed at bwg_wav_synth.adb:317"
 	.align 8
-.LC19:
-	.ascii "Loop_Invariant failed at bwg_wav_synth.adb:215"
-	.align 8
-.LC20:
-	.ascii "Loop_Invariant failed at bwg_wav_synth.adb:262"
-	.align 8
-.LC21:
-	.ascii "Loop_Invariant failed at bwg_wav_synth.adb:271"
+.LC28:
+	.ascii "failed postcondition from bwg_wav_synth.ads:81"
 	.text
 	.align 2
 	.p2align 4
@@ -1781,7 +2368,7 @@ bwg_wav_synth__Tphase_inc_arrBIP:
 	.def	bwg_wav_synth__plan_wav_render;	.scl	2;	.type	32;	.endef
 	.seh_proc	bwg_wav_synth__plan_wav_render
 bwg_wav_synth__plan_wav_render:
-.LFB18:
+.LFB21:
 	pushq	%r15
 	.seh_pushreg	%r15
 	pushq	%r14
@@ -1801,261 +2388,230 @@ bwg_wav_synth__plan_wav_render:
 	orb	$0, -4096(%rsp)
 	orb	$0, -8192(%rsp)
 	orb	$0, -12288(%rsp)
-	orb	$0, -12408(%rsp)
-	subq	$120, %rsp
-	.seh_stackalloc	120
+	orb	$0, -12424(%rsp)
+	subq	$136, %rsp
+	.seh_stackalloc	136
 	.seh_endprologue
-	movdqa	.LC15(%rip), %xmm0
+	movdqa	.LC23(%rip), %xmm0
 	movl	$1, %eax
+	movq	%rcx, %r12
+	movl	%edx, %ecx
+	xorl	%edx, %edx
 	movb	$1, (%r9)
-	movq	%rcx, %r10
-	movl	%edx, %r13d
-	movl	%r8d, %edi
 	movl	$0, 4(%r9)
-	movq	%r9, %rsi
-	movb	$0, 24(%r9)
+	movl	%r8d, %ebx
+	movw	%dx, 24(%r9)
 	movl	$0, 28(%r9)
 	movups	%xmm0, 8(%r9)
-	movdqa	.LC14(%rip), %xmm0
+	movdqa	.LC22(%rip), %xmm0
 	.p2align 6
 	.p2align 4
 	.p2align 3
-.L249:
-	movq	%rax, %rcx
+.L278:
+	movq	%rax, %r8
 	addq	$1, %rax
-	salq	$5, %rcx
-	movl	$1, (%rsi,%rcx)
-	movq	$0, 24(%rsi,%rcx)
-	movups	%xmm0, 8(%rsi,%rcx)
+	salq	$5, %r8
+	movl	$1, (%r9,%r8)
+	movq	$0, 24(%r9,%r8)
+	movups	%xmm0, 8(%r9,%r8)
 	cmpq	$26, %rax
-	jne	.L249
-	movl	4360(%r10), %eax
+	jne	.L278
+	movl	4360(%r12), %eax
 	testl	%eax, %eax
-	je	.L248
+	je	.L277
 	cmpl	$25, %eax
-	ja	.L288
-	movq	%rax, 80(%rsp)
-	movl	$1, %ebp
-	movq	%r10, %rdx
-	xorl	%r11d, %r11d
-	movb	$0, 95(%rsp)
-	movb	%r13b, 200(%rsp)
+	ja	.L321
+	movq	%rax, 48(%rsp)
+	movl	$1, %r15d
 	xorl	%r13d, %r13d
-	movl	%edi, 208(%rsp)
-	movq	%rbp, %rdi
-	movq	%rsi, 216(%rsp)
-	movl	$10000, %esi
-.L253:
-	imulq	$120812, %rdi, %rax
-	addq	%r10, %rax
-	movl	-116172(%rax), %r9d
-	movl	-116176(%rax), %r8d
+	xorl	%ebp, %ebp
+	movq	$120812, 40(%rsp)
+	leaq	20348(%r12), %rdi
+	movl	$10000, %r8d
+	movabsq	$10000000000000, %r14
+	movb	$0, 63(%rsp)
+	movb	%cl, 216(%rsp)
+	movl	%ebx, 224(%rsp)
+	movq	%r9, 232(%rsp)
+	.p2align 4
+	.p2align 3
+.L281:
+	imulq	$120812, %r15, %rax
+	addq	%r12, %rax
+	movl	-116176(%rax), %edx
+	movl	-116172(%rax), %ecx
 	movl	$1000000, %eax
-	testl	%r9d, %r9d
-	jne	.L254
-	cmpl	%eax, %r8d
-	cmovbe	%r8d, %eax
-	imulq	$26460, %rax, %rax
-	movq	%rax, %rcx
-.L255:
-	movabsq	$10000000000000, %rbx
-	leaq	0(%r13,%rcx), %r9
-	subq	%rcx, %rbx
-	cmpq	%rbx, %r13
-	movabsq	$10000000000000, %r13
-	cmovle	%r9, %r13
-	testl	%r8d, %r8d
-	je	.L275
-	movl	$476280000, %r8d
-	subq	%rcx, %r8
-	cmpq	%r8, %r11
-	jg	.L276
-	leaq	(%r11,%rcx), %r8
-	cmpq	$476280000, %r8
-	jg	.L289
-.L258:
-	imulq	$120812, %rdi, %r14
-	movq	%rdi, %rcx
-	movq	%r8, 56(%rsp)
-	xorl	%r12d, %r12d
-	salq	$5, %rcx
-	addq	216(%rsp), %rcx
-	movq	%r13, 64(%rsp)
-	leaq	8268(%rdx), %r15
-	movq	%rax, 16(%rcx)
-	leaq	7060(%rdx), %rax
-	movl	%edi, (%rcx)
-	addq	%r10, %r14
-	movq	%r11, 8(%rcx)
-	movq	%r8, 24(%rcx)
-	movq	%rax, 32(%rsp)
-	movq	%r15, 40(%rsp)
-	movq	%rdx, 48(%rsp)
-	movq	%rdi, 72(%rsp)
-	movq	%r10, 192(%rsp)
-	jmp	.L265
-	.p2align 4,,10
-	.p2align 3
-.L262:
-	cmpq	%r13, %rsi
-	cmovl	%r13, %rsi
-	addl	$625, %r12d
-	cmpl	$10625, %r12d
-	je	.L290
-.L265:
-	leaq	-10000(%rsi), %rax
-	cmpq	$100000, %rax
-	ja	.L291
-	movq	32(%rsp), %rcx
-	movl	%r12d, %edx
-	call	bwg_curve_math__eval_curve
-	movq	40(%rsp), %rcx
-	movl	%r12d, %edx
-	movslq	%eax, %rbx
-	call	bwg_curve_math__eval_curve
-	movl	-116180(%r14), %edx
-	cmpl	$10, %edx
-	ja	.L292
-	movl	$10000, %ecx
-	cltq
-	cmpq	%rcx, %rbx
-	cmovg	%rcx, %rbx
-	cmpq	%rcx, %rax
-	cmovg	%rcx, %rax
-	cmpq	%rax, %rbx
-	cmovge	%rbx, %rax
-	movq	%rax, %r13
-	xorl	%eax, %eax
-	testq	%r13, %r13
-	cmovs	%rax, %r13
-	testl	%edx, %edx
-	je	.L262
-	movq	48(%rsp), %rax
-	leal	-1(%rdx), %ebp
-	xorl	%r15d, %r15d
-	imulq	$10000, %rbp, %rbp
-	leaq	20348(%rax), %rdi
-	jmp	.L263
-	.p2align 4,,10
-	.p2align 3
-.L277:
-	addq	$10000, %r15
-.L263:
-	movl	%r12d, %edx
-	movq	%rdi, %rcx
-	call	bwg_curve_math__eval_curve
-	leaq	1208(%rdi), %rcx
-	movl	%r12d, %edx
+	cmpl	%eax, %edx
+	cmovbe	%edx, %eax
+	testl	%ecx, %ecx
+	jne	.L282
 	movl	%eax, %ebx
-	call	bwg_curve_math__eval_curve
-	movl	$10000, %edx
-	movl	$10000, %ecx
-	cltq
-	cmpq	%rdx, %rax
-	cmovg	%rdx, %rax
-	movslq	%ebx, %rdx
-	cmpq	%rcx, %rdx
-	cmovg	%rcx, %rdx
-	cmpq	%rdx, %rax
-	cmovl	%rdx, %rax
-	xorl	%edx, %edx
-	testq	%rax, %rax
-	cmovs	%rdx, %rax
-	addq	%rax, %r13
-	cmpq	%r15, %rbp
-	je	.L262
-	leaq	20000(%r15), %rax
-	addq	$10872, %rdi
-	cmpq	%rax, %r13
-	jle	.L277
-	leaq	.LC21(%rip), %rax
-.L287:
-	movq	%rax, 96(%rsp)
-	leaq	96(%rsp), %rcx
-	leaq	.LC1(%rip), %rax
-	movq	%rax, 104(%rsp)
-	call	system__assertions__raise_assert_failure
+	imulq	$26460, %rbx, %rbx
+	movq	%rbx, %rsi
+.L283:
+	cmpl	$1025, 4368(%r12)
+	je	.L322
+.L285:
+	movq	%r14, %rcx
+	leaq	0(%rbp,%rsi), %rax
+	subq	%rsi, %rcx
+	cmpq	%rbp, %rcx
+	cmovl	%r14, %rax
+	movq	%rax, %rbp
+	testl	%edx, %edx
+	je	.L303
+	movl	$476280000, %eax
+	subq	%rsi, %rax
+	cmpq	%r13, %rax
+	jl	.L304
+	addq	%r13, %rsi
+	cmpq	$476280000, %rsi
+	jg	.L323
+.L288:
+	movq	%r15, %rax
+	salq	$5, %rax
+	addq	232(%rsp), %rax
+	movl	%r15d, (%rax)
+	movq	%rsi, 24(%rax)
+	movq	%r13, 8(%rax)
+	xorl	%r13d, %r13d
+	movq	%rbx, 16(%rax)
+	leaq	-15716(%rdi), %rbx
+	.p2align 4
+	.p2align 3
 .L290:
-	movq	56(%rsp), %r8
-	movq	64(%rsp), %r13
-	movq	48(%rsp), %rdx
-	movq	72(%rsp), %rdi
-	movq	192(%rsp), %r10
-	cmpq	%rdi, 80(%rsp)
-	je	.L293
-	movabsq	$10000000000000, %rax
-	cmpq	%rax, %r13
-	jg	.L294
-	leaq	-10000(%rsi), %rax
-	addq	$1, %rdi
-	addq	$120812, %rdx
+	leaq	208(%rsp), %rax
+	leaq	96(%rsp), %r10
+	movq	%r8, 96(%rsp)
+	movq	%rax, 120(%rsp)
+	movq	%rbx, 104(%rsp)
+	movl	%r13d, 112(%rsp)
+	call	bwg_wav_synth__update_peak_at_x___wrapped_statements.1
+	movq	96(%rsp), %r8
+	leaq	-10000(%r8), %rax
 	cmpq	$100000, %rax
-	ja	.L295
-	movq	%r8, %r11
-	jmp	.L253
-.L254:
-	cmpl	$10000, %r9d
-	jbe	.L256
-	cmpl	%eax, %r8d
-	movb	$1, 95(%rsp)
-	cmovbe	%r8d, %eax
-	movl	%eax, %ecx
-	imulq	$26460, %rcx, %rax
-	imulq	$264600000, %rcx, %rcx
-	jmp	.L255
-.L275:
-	movq	%r11, %r8
-	movl	$1, %eax
-	jmp	.L258
-.L276:
-	movl	$476280000, %r8d
-	jmp	.L258
-.L256:
-	cmpl	%eax, %r8d
-	movl	%r9d, %ecx
-	cmovbe	%r8d, %eax
-	imulq	$26460, %rax, %rax
-	imulq	%rax, %rcx
-	cmpl	$99, %r9d
-	seta	%r9b
-	orb	%r9b, 95(%rsp)
-	jmp	.L255
+	ja	.L324
+	addl	$625, %r13d
+	cmpl	$10625, %r13d
+	jne	.L290
+	leaq	-13288(%rdi), %rdx
+	movq	%rbx, %rcx
+	call	bwg_wav_synth__sample_curve_peaks
+	leaq	-12080(%rdi), %rdx
+	movq	%rbx, %rcx
+	movq	%rax, %r8
+	call	bwg_wav_synth__sample_curve_peaks
+	movq	%rax, %r8
+	imulq	$120812, %r15, %rax
+	movl	-116180(%r12,%rax), %eax
+	cmpl	$10, %eax
+	ja	.L325
+	testl	%eax, %eax
+	jne	.L326
+	cmpq	48(%rsp), %r15
+	je	.L327
+.L294:
+	addq	$120812, 40(%rsp)
+	addq	$1, %r15
+	addq	$120812, %rdi
+	cmpq	%r14, %rbp
+	jg	.L328
+	movq	%rsi, %r13
+	jmp	.L281
+	.p2align 4,,10
+	.p2align 3
+.L303:
+	movq	%r13, %rsi
+	movl	$1, %ebx
+	jmp	.L288
+	.p2align 4,,10
+	.p2align 3
+.L282:
+	cmpl	$10000, %ecx
+	jbe	.L284
+	movl	%eax, %esi
+	movb	$1, 63(%rsp)
+	imulq	$26460, %rsi, %rbx
+	imulq	$264600000, %rsi, %rsi
+	cmpl	$1025, 4368(%r12)
+	jne	.L285
+.L322:
+	movl	4628(%r12), %eax
+	testl	%eax, %eax
+	jle	.L285
+	leaq	-15704(%rdi), %rcx
+	movq	%r8, 72(%rsp)
+	movl	%edx, 64(%rsp)
+	call	bwg_curve_math__curve_has_nonzero
+	movl	64(%rsp), %edx
+	movq	72(%rsp), %r8
+	testb	%al, %al
+	je	.L329
+.L286:
+	movq	232(%rsp), %rax
+	movb	$1, 25(%rax)
+	jmp	.L285
+	.p2align 4,,10
+	.p2align 3
+.L326:
+	imulq	$10872, %rax, %rax
+	movq	40(%rsp), %rcx
+	movq	%rsi, 64(%rsp)
+	movq	%rdi, %rsi
+	leaq	-100464(%r12,%rcx), %r13
+	addq	%r13, %rax
+	movq	%rax, %r13
+	.p2align 4
+	.p2align 3
 .L293:
-	movq	%r13, %rcx
-	movq	%rsi, %rbx
-	movl	208(%rsp), %edi
-	movzbl	200(%rsp), %r13d
-	movq	216(%rsp), %rsi
-	testq	%r8, %r8
-	je	.L296
+	movq	%rsi, %rdx
+	movq	%rbx, %rcx
+	call	bwg_wav_synth__sample_curve_peaks
+	leaq	1208(%rsi), %rdx
+	movq	%rbx, %rcx
+	addq	$10872, %rsi
+	movq	%rax, %r8
+	call	bwg_wav_synth__sample_curve_peaks
+	movq	%rax, %r8
+	cmpq	%rsi, %r13
+	jne	.L293
+	movq	64(%rsp), %rsi
+	cmpq	48(%rsp), %r15
+	jne	.L294
+.L327:
+	movzbl	216(%rsp), %ecx
+	movl	224(%rsp), %ebx
+	movq	232(%rsp), %r9
+	testq	%rsi, %rsi
+	je	.L330
 	movabsq	$1713330243218011869, %rax
-	mulq	%rcx
+	mulq	%rbp
 	shrq	$12, %rdx
-	movl	%edx, 28(%rsi)
-	testl	%edi, %edi
-	jle	.L268
+	movl	%edx, 28(%r9)
+	testl	%ebx, %ebx
+	jle	.L296
 	movl	$10800, %eax
-	cmpl	%eax, %edi
-	cmovle	%edi, %eax
+	cmpl	%eax, %ebx
+	cmovle	%ebx, %eax
 	imulq	$44100, %rax, %rax
-	cmpq	%rax, %r8
-	jle	.L271
-	movb	$1, 24(%rsi)
-.L270:
-	movl	4360(%r10), %edx
-	movq	%rax, 8(%rsi)
-	movl	%edx, 4(%rsi)
-	testb	%r13b, %r13b
-	je	.L278
-	leaq	-10000(%rbx), %rax
-	cmpq	$100000, %rax
-	ja	.L297
-.L272:
-	movq	%rbx, 16(%rsi)
-	movb	$0, (%rsi)
-.L248:
+	cmpq	%rax, %rsi
+	jle	.L298
+	movb	$1, 24(%r9)
+	movq	%rax, %rsi
+.L298:
+	testb	%cl, %cl
+	movl	$10000, %edx
+	movl	4360(%r12), %eax
+	movq	%rsi, 8(%r9)
+	cmove	%rdx, %r8
+	movb	$0, (%r9)
+	movl	%eax, 4(%r9)
+	movq	%r8, 16(%r9)
+	testl	%eax, %eax
+	jle	.L331
+.L277:
 	nop
-	addq	$120, %rsp
+	addq	$136, %rsp
 	popq	%rbx
 	popq	%rsi
 	popq	%rdi
@@ -2065,53 +2621,73 @@ bwg_wav_synth__plan_wav_render:
 	popq	%r14
 	popq	%r15
 	ret
+	.p2align 4,,10
+	.p2align 3
+.L304:
+	movl	$476280000, %esi
+	jmp	.L288
+	.p2align 4,,10
+	.p2align 3
+.L284:
+	movl	%eax, %ebx
+	movl	%ecx, %esi
+	imulq	$26460, %rbx, %rbx
+	imulq	%rbx, %rsi
+	cmpl	$99, %ecx
+	seta	%al
+	orb	%al, 63(%rsp)
+	jmp	.L283
+.L329:
+	leaq	-14496(%rdi), %rcx
+	call	bwg_curve_math__curve_has_nonzero
+	movl	64(%rsp), %edx
+	movq	72(%rsp), %r8
+	testb	%al, %al
+	je	.L285
+	jmp	.L286
 .L296:
-	movb	$2, (%rsi)
-	jmp	.L248
-.L297:
-	movl	$329, %edx
-	leaq	.LC4(%rip), %rcx
-	call	__gnat_rcheck_CE_Range_Check
-	.p2align 4,,10
-	.p2align 3
-.L278:
-	movl	$10000, %ebx
-	jmp	.L272
-.L271:
-	movq	%r8, %rax
-	jmp	.L270
-.L268:
-	cmpq	$26460000, %r8
+	cmpq	$26460000, %rsi
 	setg	%al
-	testb	%al, 95(%rsp)
-	je	.L271
-	movb	$1, 24(%rsi)
-	movl	$26460000, %eax
-	jmp	.L270
-.L295:
-	leaq	.LC19(%rip), %rax
-	jmp	.L287
-.L294:
-	leaq	.LC18(%rip), %rax
-	jmp	.L287
+	testb	%al, 63(%rsp)
+	je	.L298
+	movb	$1, 24(%r9)
+	movl	$26460000, %esi
+	jmp	.L298
+.L330:
+	movb	$2, (%r9)
+	jmp	.L277
+.L324:
+	leaq	.LC11(%rip), %rax
+	leaq	80(%rsp), %rcx
+	movq	%rax, 80(%rsp)
+	leaq	.LC2(%rip), %rax
+	movq	%rax, 88(%rsp)
+	call	system__assertions__raise_assert_failure
+.L331:
+	leaq	.LC28(%rip), %rax
+.L320:
+	movq	%rax, 80(%rsp)
+	leaq	80(%rsp), %rcx
+	leaq	.LC1(%rip), %rax
+	movq	%rax, 88(%rsp)
+	call	system__assertions__raise_assert_failure
+.L325:
+	movl	$380, %edx
+	leaq	.LC7(%rip), %rcx
+	call	__gnat_rcheck_CE_Invalid_Data
+.L323:
+	movl	$361, %edx
+	leaq	.LC7(%rip), %rcx
+	call	__gnat_rcheck_CE_Range_Check
+.L321:
+	movl	$315, %edx
+	leaq	.LC7(%rip), %rcx
+	call	__gnat_rcheck_CE_Invalid_Data
 	.p2align 4,,10
 	.p2align 3
-.L292:
-	movl	$270, %edx
-	leaq	.LC4(%rip), %rcx
-	call	__gnat_rcheck_CE_Invalid_Data
-.L291:
-	leaq	.LC20(%rip), %rax
-	jmp	.L287
-.L289:
-	movl	$250, %edx
-	leaq	.LC4(%rip), %rcx
-	call	__gnat_rcheck_CE_Range_Check
-.L288:
-	movl	$212, %edx
-	leaq	.LC4(%rip), %rcx
-	call	__gnat_rcheck_CE_Invalid_Data
-	nop
+.L328:
+	leaq	.LC27(%rip), %rax
+	jmp	.L320
 	.seh_endproc
 	.align 2
 	.p2align 4
@@ -2119,15 +2695,15 @@ bwg_wav_synth__plan_wav_render:
 	.def	bwg_wav_synth__init_synth;	.scl	2;	.type	32;	.endef
 	.seh_proc	bwg_wav_synth__init_synth
 bwg_wav_synth__init_synth:
-.LFB19:
+.LFB23:
 	.seh_endprologue
 	pxor	%xmm0, %xmm0
 	xorl	%eax, %eax
-	movups	%xmm0, 160(%rcx)
 	movups	%xmm0, 176(%rcx)
 	movups	%xmm0, 192(%rcx)
 	movups	%xmm0, 208(%rcx)
-.L299:
+	movups	%xmm0, 224(%rcx)
+.L333:
 	movl	%eax, %edx
 	addl	$64, %eax
 	movups	%xmm0, (%rcx,%rdx)
@@ -2135,16 +2711,16 @@ bwg_wav_synth__init_synth:
 	movups	%xmm0, 32(%rcx,%rdx)
 	movups	%xmm0, 48(%rcx,%rdx)
 	cmpl	$192, %eax
-	jb	.L299
-	movabsq	$-7046029256216521096, %rax
+	jb	.L333
+	movdqa	.LC29(%rip), %xmm0
 	movl	$1, 8(%rcx)
-	movq	%rax, 180(%rcx)
+	movups	%xmm0, 180(%rcx)
 	nop
 	ret
 	.seh_endproc
 	.section .rdata,"dr"
 	.align 8
-.LC2:
+.LC3:
 	.long	0
 	.long	43
 	.text
@@ -2154,7 +2730,7 @@ bwg_wav_synth__init_synth:
 	.def	bwg_wav_synth__make_wav_header;	.scl	2;	.type	32;	.endef
 	.seh_proc	bwg_wav_synth__make_wav_header
 bwg_wav_synth__make_wav_header:
-.LFB24:
+.LFB28:
 	pushq	%rsi
 	.seh_pushreg	%rsi
 	pushq	%rbx
@@ -2179,13 +2755,13 @@ bwg_wav_synth__make_wav_header:
 	movups	%xmm0, 16(%rax)
 	movups	%xmm0, 32(%rax)
 	testq	%rbx, %rbx
-	js	.L303
+	js	.L337
 	leaq	0(,%rbx,4), %rdx
 	movl	$4294967295, %eax
 	cmpq	%rax, %rdx
-	jg	.L303
+	jg	.L337
 	movl	$1179011410, 8(%r9)
-	leaq	.LC2(%rip), %rdx
+	leaq	.LC3(%rip), %rdx
 	leaq	8(%r9), %r10
 	movq	%rdx, 40(%rsp)
 	leaq	32(%rsp), %rcx
@@ -2195,7 +2771,7 @@ bwg_wav_synth__make_wav_header:
 	call	bwg_wav_synth__put_u32_le.constprop.0
 	leaq	32(%rsp), %rcx
 	movabsq	$2338614392529502551, %rax
-	leaq	.LC2(%rip), %rdx
+	leaq	.LC3(%rip), %rdx
 	movq	%rax, 16(%r9)
 	movl	$16, %r8d
 	movq	%rdx, 40(%rsp)
@@ -2204,45 +2780,45 @@ bwg_wav_synth__make_wav_header:
 	call	bwg_wav_synth__put_u32_le.constprop.0
 	leaq	32(%rsp), %rcx
 	movl	$1, %r8d
-	leaq	.LC2(%rip), %rdx
+	leaq	.LC3(%rip), %rdx
 	movq	%rdx, 40(%rsp)
 	movl	$20, %edx
 	movq	%r10, 32(%rsp)
 	call	bwg_wav_synth__put_u16_le.constprop.0
 	movl	$2, %r8d
 	movq	%r10, 32(%rsp)
-	leaq	.LC2(%rip), %rdx
+	leaq	.LC3(%rip), %rdx
 	movq	%rdx, 40(%rsp)
 	movl	$22, %edx
 	call	bwg_wav_synth__put_u16_le.constprop.0
 	movl	$44100, %r8d
 	movq	%r10, 32(%rsp)
-	leaq	.LC2(%rip), %rdx
+	leaq	.LC3(%rip), %rdx
 	movq	%rdx, 40(%rsp)
 	movl	$24, %edx
 	call	bwg_wav_synth__put_u32_le.constprop.0
 	leaq	32(%rsp), %rcx
 	movl	$176400, %r8d
-	leaq	.LC2(%rip), %rdx
+	leaq	.LC3(%rip), %rdx
 	movq	%rdx, 40(%rsp)
 	movl	$28, %edx
 	movq	%r10, 32(%rsp)
 	call	bwg_wav_synth__put_u32_le.constprop.0
 	leaq	32(%rsp), %rcx
 	movl	$4, %r8d
-	leaq	.LC2(%rip), %rdx
+	leaq	.LC3(%rip), %rdx
 	movq	%rdx, 40(%rsp)
 	movl	$32, %edx
 	movq	%r10, 32(%rsp)
 	call	bwg_wav_synth__put_u16_le.constprop.0
 	movl	$16, %r8d
 	movq	%r10, 32(%rsp)
-	leaq	.LC2(%rip), %rdx
+	leaq	.LC3(%rip), %rdx
 	movq	%rdx, 40(%rsp)
 	movl	$34, %edx
 	call	bwg_wav_synth__put_u16_le.constprop.0
 	movl	$1635017060, 44(%r9)
-	leaq	.LC2(%rip), %rdx
+	leaq	.LC3(%rip), %rdx
 	leal	0(,%rbx,4), %r8d
 	movq	%rdx, 40(%rsp)
 	movl	$40, %edx
@@ -2256,41 +2832,48 @@ bwg_wav_synth__make_wav_header:
 	popq	%rbx
 	popq	%rsi
 	ret
-.L303:
-	movl	$388, %edx
-	leaq	.LC4(%rip), %rcx
+.L337:
+	movl	$491, %edx
+	leaq	.LC7(%rip), %rcx
 	call	__gnat_rcheck_CE_Overflow_Check
 	nop
 	.seh_endproc
+	.align 2
+	.p2align 4
+	.globl	bwg_wav_synth__Tsafe_inc_arrBIP
+	.def	bwg_wav_synth__Tsafe_inc_arrBIP;	.scl	2;	.type	32;	.endef
+	.seh_proc	bwg_wav_synth__Tsafe_inc_arrBIP
+bwg_wav_synth__Tsafe_inc_arrBIP:
+.LFB33:
+	.seh_endprologue
+	nop
+	ret
+	.seh_endproc
 	.section .rdata,"dr"
 	.align 8
-.LC28:
-	.ascii "failed precondition from bwg_wav_synth.ads:89"
-	.align 8
-.LC29:
-	.ascii "failed precondition from bwg_wav_synth.ads:90"
-	.align 8
-.LC30:
-	.ascii "failed precondition from bwg_wav_synth.ads:91"
-	.align 8
-.LC31:
-	.ascii "failed precondition from bwg_wav_synth.ads:92"
-	.align 8
-.LC32:
-	.ascii "failed precondition from bwg_wav_synth.ads:93"
-	.align 8
-.LC33:
-	.ascii "failed postcondition from bwg_wav_synth.ads:94"
-	.align 8
-.LC34:
-	.ascii "failed postcondition from bwg_wav_synth.ads:95"
-	.align 8
 .LC35:
-	.ascii "failed postcondition from bwg_wav_synth.ads:96"
+	.ascii "failed precondition from bwg_wav_synth.ads:102"
 	.align 8
-.LC3:
-	.long	1
-	.long	45
+.LC36:
+	.ascii "failed precondition from bwg_wav_synth.ads:103"
+	.align 8
+.LC37:
+	.ascii "failed precondition from bwg_wav_synth.ads:104"
+	.align 8
+.LC38:
+	.ascii "failed precondition from bwg_wav_synth.ads:105"
+	.align 8
+.LC39:
+	.ascii "failed precondition from bwg_wav_synth.ads:106"
+	.align 8
+.LC40:
+	.ascii "failed postcondition from bwg_wav_synth.ads:107"
+	.align 8
+.LC41:
+	.ascii "failed postcondition from bwg_wav_synth.ads:108"
+	.align 8
+.LC42:
+	.ascii "failed postcondition from bwg_wav_synth.ads:109"
 	.text
 	.align 2
 	.p2align 4
@@ -2298,7 +2881,7 @@ bwg_wav_synth__make_wav_header:
 	.def	bwg_wav_synth__render_wav_chunk;	.scl	2;	.type	32;	.endef
 	.seh_proc	bwg_wav_synth__render_wav_chunk
 bwg_wav_synth__render_wav_chunk:
-.LFB27:
+.LFB34:
 	orb	$0, -4096(%rsp)
 	orb	$0, -8192(%rsp)
 	orb	$0, -12288(%rsp)
@@ -2314,69 +2897,69 @@ bwg_wav_synth__render_wav_chunk:
 	movq	%rax, 72(%rsp)
 	movaps	%xmm0, 48(%rsp)
 	cmpb	$0, (%rdx)
-	jne	.L316
+	jne	.L351
 	movl	4(%rdx), %eax
 	testl	%eax, %eax
-	jle	.L317
+	jle	.L352
 	cmpl	8(%r8), %eax
-	jl	.L318
+	jl	.L353
 	movq	56(%rsp), %rax
 	movl	(%rax), %ecx
 	testl	%ecx, %ecx
-	jne	.L319
+	jne	.L354
 	cmpl	$16382, 4(%rax)
-	jle	.L320
+	jle	.L355
 	leaq	64(%rsp), %r10
 	movq	%rdx, 88(%rsp)
 	movq	%r8, 80(%rsp)
-	call	bwg_wav_synth__render_wav_chunk___wrapped_statements.2
+	call	bwg_wav_synth__render_wav_chunk___wrapped_statements.5
 	movq	88(%rsp), %rax
 	movq	80(%rsp), %rdx
 	movl	4(%rax), %eax
 	cmpl	%eax, 8(%rdx)
-	jg	.L321
+	jg	.L356
 	movl	96(%rsp), %eax
 	cmpl	$16384, %eax
-	jg	.L322
+	jg	.L357
 	testb	$3, %al
-	jne	.L323
+	jne	.L358
 	nop
 	addq	$120, %rsp
 	ret
-.L316:
-	leaq	.LC28(%rip), %rax
-.L314:
-	movq	%rax, 32(%rsp)
-	leaq	32(%rsp), %rcx
-	leaq	.LC3(%rip), %rax
-	movq	%rax, 40(%rsp)
-	call	system__assertions__raise_assert_failure
-.L323:
+.L351:
 	leaq	.LC35(%rip), %rax
-.L315:
+.L349:
 	movq	%rax, 32(%rsp)
 	leaq	32(%rsp), %rcx
 	leaq	.LC1(%rip), %rax
 	movq	%rax, 40(%rsp)
 	call	system__assertions__raise_assert_failure
-.L322:
-	leaq	.LC34(%rip), %rax
-	jmp	.L315
-.L321:
-	leaq	.LC33(%rip), %rax
-	jmp	.L315
-.L320:
-	leaq	.LC32(%rip), %rax
-	jmp	.L314
-.L319:
-	leaq	.LC31(%rip), %rax
-	jmp	.L314
-.L318:
-	leaq	.LC30(%rip), %rax
-	jmp	.L314
-.L317:
-	leaq	.LC29(%rip), %rax
-	jmp	.L314
+.L358:
+	leaq	.LC42(%rip), %rax
+.L350:
+	movq	%rax, 32(%rsp)
+	leaq	32(%rsp), %rcx
+	leaq	.LC2(%rip), %rax
+	movq	%rax, 40(%rsp)
+	call	system__assertions__raise_assert_failure
+.L357:
+	leaq	.LC41(%rip), %rax
+	jmp	.L350
+.L356:
+	leaq	.LC40(%rip), %rax
+	jmp	.L350
+.L355:
+	leaq	.LC39(%rip), %rax
+	jmp	.L349
+.L354:
+	leaq	.LC38(%rip), %rax
+	jmp	.L349
+.L353:
+	leaq	.LC37(%rip), %rax
+	jmp	.L349
+.L352:
+	leaq	.LC36(%rip), %rax
+	jmp	.L349
 	.seh_endproc
 	.globl	bwg_wav_synth__quarter_sine
 	.section .rdata,"dr"
@@ -2913,25 +3496,31 @@ bwg_wav_synth_E:
 	.space 2
 	.section .rdata,"dr"
 	.align 16
-.LC14:
+.LC22:
 	.quad	0
 	.quad	1
 	.align 16
-.LC15:
+.LC23:
 	.quad	0
 	.quad	10000
 	.align 16
-.LC16:
+.LC24:
 	.long	0
 	.long	0
 	.long	305419896
 	.long	-1640531527
+	.align 16
+.LC29:
+	.long	305419896
+	.long	-1640531527
+	.long	-1515908556
+	.long	1515864865
 	.ident	"GCC: (GNAT-FSF-builds) 16.1.0"
 	.def	__gnat_rcheck_CE_Overflow_Check;	.scl	2;	.type	32;	.endef
-	.def	__gnat_rcheck_CE_Range_Check;	.scl	2;	.type	32;	.endef
 	.def	system__assertions__raise_assert_failure;	.scl	2;	.type	32;	.endef
-	.def	memset;	.scl	2;	.type	32;	.endef
 	.def	bwg_curve_math__eval_curve;	.scl	2;	.type	32;	.endef
-	.def	__gnat_rcheck_CE_Divide_By_Zero;	.scl	2;	.type	32;	.endef
 	.def	__gnat_rcheck_CE_Invalid_Data;	.scl	2;	.type	32;	.endef
+	.def	memset;	.scl	2;	.type	32;	.endef
+	.def	__gnat_rcheck_CE_Range_Check;	.scl	2;	.type	32;	.endef
+	.def	bwg_curve_math__curve_has_nonzero;	.scl	2;	.type	32;	.endef
 	.def	system__secondary_stack__ss_allocate;	.scl	2;	.type	32;	.endef

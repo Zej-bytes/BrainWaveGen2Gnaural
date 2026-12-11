@@ -40,7 +40,7 @@ package ada_main is
    pragma Export (C, main, "main");
 
    type Version_32 is mod 2 ** 32;
-   u00001 : constant Version_32 := 16#279fb56f#;
+   u00001 : constant Version_32 := 16#c31dbc6d#;
    pragma Export (C, u00001, "gui_mainB");
    u00002 : constant Version_32 := 16#b2cfab41#;
    pragma Export (C, u00002, "system__standard_libraryB");
@@ -48,196 +48,196 @@ package ada_main is
    pragma Export (C, u00003, "system__standard_libraryS");
    u00004 : constant Version_32 := 16#76789da1#;
    pragma Export (C, u00004, "adaS");
-   u00005 : constant Version_32 := 16#5b4659fa#;
-   pragma Export (C, u00005, "ada__charactersS");
-   u00006 : constant Version_32 := 16#75913d83#;
-   pragma Export (C, u00006, "ada__characters__handlingB");
-   u00007 : constant Version_32 := 16#729cc5db#;
-   pragma Export (C, u00007, "ada__characters__handlingS");
-   u00008 : constant Version_32 := 16#cde9ea2d#;
-   pragma Export (C, u00008, "ada__characters__latin_1S");
-   u00009 : constant Version_32 := 16#e6d4fa36#;
-   pragma Export (C, u00009, "ada__stringsS");
-   u00010 : constant Version_32 := 16#898beeee#;
-   pragma Export (C, u00010, "systemS");
-   u00011 : constant Version_32 := 16#45e1965e#;
-   pragma Export (C, u00011, "system__exception_tableB");
-   u00012 : constant Version_32 := 16#04a098f7#;
-   pragma Export (C, u00012, "system__exception_tableS");
-   u00013 : constant Version_32 := 16#7fa0a598#;
-   pragma Export (C, u00013, "system__soft_linksB");
-   u00014 : constant Version_32 := 16#af37d7ac#;
-   pragma Export (C, u00014, "system__soft_linksS");
-   u00015 : constant Version_32 := 16#33935a56#;
-   pragma Export (C, u00015, "system__secondary_stackB");
-   u00016 : constant Version_32 := 16#b379e8af#;
-   pragma Export (C, u00016, "system__secondary_stackS");
-   u00017 : constant Version_32 := 16#6f094a22#;
-   pragma Export (C, u00017, "ada__exceptionsB");
-   u00018 : constant Version_32 := 16#0c4d3096#;
-   pragma Export (C, u00018, "ada__exceptionsS");
-   u00019 : constant Version_32 := 16#85bf25f7#;
-   pragma Export (C, u00019, "ada__exceptions__last_chance_handlerB");
-   u00020 : constant Version_32 := 16#c1262c0b#;
-   pragma Export (C, u00020, "ada__exceptions__last_chance_handlerS");
-   u00021 : constant Version_32 := 16#bb2e51dc#;
-   pragma Export (C, u00021, "system__exceptionsS");
-   u00022 : constant Version_32 := 16#c367aa24#;
-   pragma Export (C, u00022, "system__exceptions__machineB");
-   u00023 : constant Version_32 := 16#8d1d496c#;
-   pragma Export (C, u00023, "system__exceptions__machineS");
-   u00024 : constant Version_32 := 16#2f7ce883#;
-   pragma Export (C, u00024, "system__exceptions_debugB");
-   u00025 : constant Version_32 := 16#b985b6bd#;
-   pragma Export (C, u00025, "system__exceptions_debugS");
-   u00026 : constant Version_32 := 16#1eabfddc#;
-   pragma Export (C, u00026, "system__img_intS");
-   u00027 : constant Version_32 := 16#45553a06#;
-   pragma Export (C, u00027, "system__storage_elementsS");
-   u00028 : constant Version_32 := 16#5c7d9c20#;
-   pragma Export (C, u00028, "system__tracebackB");
-   u00029 : constant Version_32 := 16#0f111a53#;
-   pragma Export (C, u00029, "system__tracebackS");
-   u00030 : constant Version_32 := 16#5f6b6486#;
-   pragma Export (C, u00030, "system__traceback_entriesB");
-   u00031 : constant Version_32 := 16#41975162#;
-   pragma Export (C, u00031, "system__traceback_entriesS");
-   u00032 : constant Version_32 := 16#ef93d144#;
-   pragma Export (C, u00032, "system__traceback__symbolicB");
-   u00033 : constant Version_32 := 16#3e2e1203#;
-   pragma Export (C, u00033, "system__traceback__symbolicS");
-   u00034 : constant Version_32 := 16#179d7d28#;
-   pragma Export (C, u00034, "ada__containersS");
-   u00035 : constant Version_32 := 16#701f9d88#;
-   pragma Export (C, u00035, "ada__exceptions__tracebackB");
-   u00036 : constant Version_32 := 16#47e3d2a3#;
-   pragma Export (C, u00036, "ada__exceptions__tracebackS");
-   u00037 : constant Version_32 := 16#9111f9c1#;
-   pragma Export (C, u00037, "interfacesS");
-   u00038 : constant Version_32 := 16#b9ada65a#;
-   pragma Export (C, u00038, "interfaces__cB");
-   u00039 : constant Version_32 := 16#62e98794#;
-   pragma Export (C, u00039, "interfaces__cS");
-   u00040 : constant Version_32 := 16#3007a9ef#;
-   pragma Export (C, u00040, "system__parametersB");
-   u00041 : constant Version_32 := 16#282545b2#;
-   pragma Export (C, u00041, "system__parametersS");
-   u00042 : constant Version_32 := 16#0978786d#;
-   pragma Export (C, u00042, "system__bounded_stringsB");
-   u00043 : constant Version_32 := 16#fe76cff7#;
-   pragma Export (C, u00043, "system__bounded_stringsS");
-   u00044 : constant Version_32 := 16#d77133d3#;
-   pragma Export (C, u00044, "system__crtlB");
-   u00045 : constant Version_32 := 16#aa1e2084#;
-   pragma Export (C, u00045, "system__crtlS");
-   u00046 : constant Version_32 := 16#71c7401b#;
-   pragma Export (C, u00046, "system__dwarf_linesB");
-   u00047 : constant Version_32 := 16#69a115c3#;
-   pragma Export (C, u00047, "system__dwarf_linesS");
-   u00048 : constant Version_32 := 16#f9910acc#;
-   pragma Export (C, u00048, "system__address_imageB");
-   u00049 : constant Version_32 := 16#286773d4#;
-   pragma Export (C, u00049, "system__address_imageS");
-   u00050 : constant Version_32 := 16#bc35044b#;
-   pragma Export (C, u00050, "system__img_address_32S");
-   u00051 : constant Version_32 := 16#9115a5c9#;
-   pragma Export (C, u00051, "system__img_address_64S");
-   u00052 : constant Version_32 := 16#d2d62200#;
-   pragma Export (C, u00052, "system__img_unsS");
-   u00053 : constant Version_32 := 16#73a191b7#;
-   pragma Export (C, u00053, "system__unsigned_typesS");
-   u00054 : constant Version_32 := 16#20ec7aa3#;
-   pragma Export (C, u00054, "system__ioB");
-   u00055 : constant Version_32 := 16#17c919a1#;
-   pragma Export (C, u00055, "system__ioS");
-   u00056 : constant Version_32 := 16#264c804d#;
-   pragma Export (C, u00056, "system__mmapB");
-   u00057 : constant Version_32 := 16#3627bde4#;
-   pragma Export (C, u00057, "system__mmapS");
-   u00058 : constant Version_32 := 16#367911c4#;
-   pragma Export (C, u00058, "ada__io_exceptionsS");
-   u00059 : constant Version_32 := 16#eabc4cdd#;
-   pragma Export (C, u00059, "system__mmap__os_interfaceB");
-   u00060 : constant Version_32 := 16#52ab6463#;
-   pragma Export (C, u00060, "system__mmap__os_interfaceS");
-   u00061 : constant Version_32 := 16#861c956a#;
-   pragma Export (C, u00061, "system__os_libB");
-   u00062 : constant Version_32 := 16#b75e9030#;
-   pragma Export (C, u00062, "system__os_libS");
-   u00063 : constant Version_32 := 16#94d23d25#;
-   pragma Export (C, u00063, "system__atomic_operations__test_and_setB");
-   u00064 : constant Version_32 := 16#57acee8e#;
-   pragma Export (C, u00064, "system__atomic_operations__test_and_setS");
-   u00065 : constant Version_32 := 16#4ee894cb#;
-   pragma Export (C, u00065, "system__atomic_operationsS");
-   u00066 : constant Version_32 := 16#553a519e#;
-   pragma Export (C, u00066, "system__atomic_primitivesB");
-   u00067 : constant Version_32 := 16#b3cac880#;
-   pragma Export (C, u00067, "system__atomic_primitivesS");
-   u00068 : constant Version_32 := 16#14fb286b#;
-   pragma Export (C, u00068, "system__case_utilB");
-   u00069 : constant Version_32 := 16#57730f84#;
-   pragma Export (C, u00069, "system__case_utilS");
-   u00070 : constant Version_32 := 16#8b956324#;
-   pragma Export (C, u00070, "system__case_util_nssB");
-   u00071 : constant Version_32 := 16#ece46ac4#;
-   pragma Export (C, u00071, "system__case_util_nssS");
-   u00072 : constant Version_32 := 16#256dbbe5#;
-   pragma Export (C, u00072, "system__stringsB");
-   u00073 : constant Version_32 := 16#1209eef6#;
-   pragma Export (C, u00073, "system__stringsS");
-   u00074 : constant Version_32 := 16#8d759e14#;
-   pragma Export (C, u00074, "system__object_readerB");
-   u00075 : constant Version_32 := 16#851f7bf7#;
-   pragma Export (C, u00075, "system__object_readerS");
-   u00076 : constant Version_32 := 16#da778bc3#;
-   pragma Export (C, u00076, "system__val_lliS");
-   u00077 : constant Version_32 := 16#16705b28#;
-   pragma Export (C, u00077, "system__val_lluS");
-   u00078 : constant Version_32 := 16#0d1904b9#;
-   pragma Export (C, u00078, "system__val_utilB");
-   u00079 : constant Version_32 := 16#65200ccd#;
-   pragma Export (C, u00079, "system__val_utilS");
-   u00080 : constant Version_32 := 16#382ef1e7#;
-   pragma Export (C, u00080, "system__exception_tracesB");
-   u00081 : constant Version_32 := 16#65138788#;
-   pragma Export (C, u00081, "system__exception_tracesS");
-   u00082 : constant Version_32 := 16#a52f52d5#;
-   pragma Export (C, u00082, "system__win32S");
-   u00083 : constant Version_32 := 16#fd158a37#;
-   pragma Export (C, u00083, "system__wch_conB");
-   u00084 : constant Version_32 := 16#5088cd8d#;
-   pragma Export (C, u00084, "system__wch_conS");
-   u00085 : constant Version_32 := 16#5c289972#;
-   pragma Export (C, u00085, "system__wch_stwB");
-   u00086 : constant Version_32 := 16#7d99e18c#;
-   pragma Export (C, u00086, "system__wch_stwS");
-   u00087 : constant Version_32 := 16#7cd63de5#;
-   pragma Export (C, u00087, "system__wch_cnvB");
-   u00088 : constant Version_32 := 16#564807fd#;
-   pragma Export (C, u00088, "system__wch_cnvS");
-   u00089 : constant Version_32 := 16#e538de43#;
-   pragma Export (C, u00089, "system__wch_jisB");
-   u00090 : constant Version_32 := 16#e3ff65d7#;
-   pragma Export (C, u00090, "system__wch_jisS");
-   u00091 : constant Version_32 := 16#0286ce9f#;
-   pragma Export (C, u00091, "system__soft_links__initializeB");
-   u00092 : constant Version_32 := 16#ac2e8b53#;
-   pragma Export (C, u00092, "system__soft_links__initializeS");
-   u00093 : constant Version_32 := 16#8599b27b#;
-   pragma Export (C, u00093, "system__stack_checkingB");
-   u00094 : constant Version_32 := 16#4ed4fbf8#;
-   pragma Export (C, u00094, "system__stack_checkingS");
-   u00095 : constant Version_32 := 16#9a8aed35#;
-   pragma Export (C, u00095, "ada__strings__mapsB");
-   u00096 : constant Version_32 := 16#879d83f1#;
-   pragma Export (C, u00096, "ada__strings__mapsS");
-   u00097 : constant Version_32 := 16#d55f7fbe#;
-   pragma Export (C, u00097, "system__bit_opsB");
-   u00098 : constant Version_32 := 16#447842d2#;
-   pragma Export (C, u00098, "system__bit_opsS");
-   u00099 : constant Version_32 := 16#5c2ece6d#;
-   pragma Export (C, u00099, "ada__strings__maps__constantsS");
+   u00005 : constant Version_32 := 16#179d7d28#;
+   pragma Export (C, u00005, "ada__containersS");
+   u00006 : constant Version_32 := 16#898beeee#;
+   pragma Export (C, u00006, "systemS");
+   u00007 : constant Version_32 := 16#45e1965e#;
+   pragma Export (C, u00007, "system__exception_tableB");
+   u00008 : constant Version_32 := 16#04a098f7#;
+   pragma Export (C, u00008, "system__exception_tableS");
+   u00009 : constant Version_32 := 16#7fa0a598#;
+   pragma Export (C, u00009, "system__soft_linksB");
+   u00010 : constant Version_32 := 16#af37d7ac#;
+   pragma Export (C, u00010, "system__soft_linksS");
+   u00011 : constant Version_32 := 16#33935a56#;
+   pragma Export (C, u00011, "system__secondary_stackB");
+   u00012 : constant Version_32 := 16#b379e8af#;
+   pragma Export (C, u00012, "system__secondary_stackS");
+   u00013 : constant Version_32 := 16#6f094a22#;
+   pragma Export (C, u00013, "ada__exceptionsB");
+   u00014 : constant Version_32 := 16#0c4d3096#;
+   pragma Export (C, u00014, "ada__exceptionsS");
+   u00015 : constant Version_32 := 16#85bf25f7#;
+   pragma Export (C, u00015, "ada__exceptions__last_chance_handlerB");
+   u00016 : constant Version_32 := 16#c1262c0b#;
+   pragma Export (C, u00016, "ada__exceptions__last_chance_handlerS");
+   u00017 : constant Version_32 := 16#bb2e51dc#;
+   pragma Export (C, u00017, "system__exceptionsS");
+   u00018 : constant Version_32 := 16#c367aa24#;
+   pragma Export (C, u00018, "system__exceptions__machineB");
+   u00019 : constant Version_32 := 16#8d1d496c#;
+   pragma Export (C, u00019, "system__exceptions__machineS");
+   u00020 : constant Version_32 := 16#2f7ce883#;
+   pragma Export (C, u00020, "system__exceptions_debugB");
+   u00021 : constant Version_32 := 16#b985b6bd#;
+   pragma Export (C, u00021, "system__exceptions_debugS");
+   u00022 : constant Version_32 := 16#1eabfddc#;
+   pragma Export (C, u00022, "system__img_intS");
+   u00023 : constant Version_32 := 16#45553a06#;
+   pragma Export (C, u00023, "system__storage_elementsS");
+   u00024 : constant Version_32 := 16#5c7d9c20#;
+   pragma Export (C, u00024, "system__tracebackB");
+   u00025 : constant Version_32 := 16#0f111a53#;
+   pragma Export (C, u00025, "system__tracebackS");
+   u00026 : constant Version_32 := 16#5f6b6486#;
+   pragma Export (C, u00026, "system__traceback_entriesB");
+   u00027 : constant Version_32 := 16#41975162#;
+   pragma Export (C, u00027, "system__traceback_entriesS");
+   u00028 : constant Version_32 := 16#ef93d144#;
+   pragma Export (C, u00028, "system__traceback__symbolicB");
+   u00029 : constant Version_32 := 16#3e2e1203#;
+   pragma Export (C, u00029, "system__traceback__symbolicS");
+   u00030 : constant Version_32 := 16#701f9d88#;
+   pragma Export (C, u00030, "ada__exceptions__tracebackB");
+   u00031 : constant Version_32 := 16#47e3d2a3#;
+   pragma Export (C, u00031, "ada__exceptions__tracebackS");
+   u00032 : constant Version_32 := 16#9111f9c1#;
+   pragma Export (C, u00032, "interfacesS");
+   u00033 : constant Version_32 := 16#b9ada65a#;
+   pragma Export (C, u00033, "interfaces__cB");
+   u00034 : constant Version_32 := 16#62e98794#;
+   pragma Export (C, u00034, "interfaces__cS");
+   u00035 : constant Version_32 := 16#3007a9ef#;
+   pragma Export (C, u00035, "system__parametersB");
+   u00036 : constant Version_32 := 16#282545b2#;
+   pragma Export (C, u00036, "system__parametersS");
+   u00037 : constant Version_32 := 16#0978786d#;
+   pragma Export (C, u00037, "system__bounded_stringsB");
+   u00038 : constant Version_32 := 16#fe76cff7#;
+   pragma Export (C, u00038, "system__bounded_stringsS");
+   u00039 : constant Version_32 := 16#d77133d3#;
+   pragma Export (C, u00039, "system__crtlB");
+   u00040 : constant Version_32 := 16#aa1e2084#;
+   pragma Export (C, u00040, "system__crtlS");
+   u00041 : constant Version_32 := 16#71c7401b#;
+   pragma Export (C, u00041, "system__dwarf_linesB");
+   u00042 : constant Version_32 := 16#69a115c3#;
+   pragma Export (C, u00042, "system__dwarf_linesS");
+   u00043 : constant Version_32 := 16#5b4659fa#;
+   pragma Export (C, u00043, "ada__charactersS");
+   u00044 : constant Version_32 := 16#75913d83#;
+   pragma Export (C, u00044, "ada__characters__handlingB");
+   u00045 : constant Version_32 := 16#729cc5db#;
+   pragma Export (C, u00045, "ada__characters__handlingS");
+   u00046 : constant Version_32 := 16#cde9ea2d#;
+   pragma Export (C, u00046, "ada__characters__latin_1S");
+   u00047 : constant Version_32 := 16#e6d4fa36#;
+   pragma Export (C, u00047, "ada__stringsS");
+   u00048 : constant Version_32 := 16#9a8aed35#;
+   pragma Export (C, u00048, "ada__strings__mapsB");
+   u00049 : constant Version_32 := 16#879d83f1#;
+   pragma Export (C, u00049, "ada__strings__mapsS");
+   u00050 : constant Version_32 := 16#d55f7fbe#;
+   pragma Export (C, u00050, "system__bit_opsB");
+   u00051 : constant Version_32 := 16#447842d2#;
+   pragma Export (C, u00051, "system__bit_opsS");
+   u00052 : constant Version_32 := 16#73a191b7#;
+   pragma Export (C, u00052, "system__unsigned_typesS");
+   u00053 : constant Version_32 := 16#5c2ece6d#;
+   pragma Export (C, u00053, "ada__strings__maps__constantsS");
+   u00054 : constant Version_32 := 16#f9910acc#;
+   pragma Export (C, u00054, "system__address_imageB");
+   u00055 : constant Version_32 := 16#286773d4#;
+   pragma Export (C, u00055, "system__address_imageS");
+   u00056 : constant Version_32 := 16#bc35044b#;
+   pragma Export (C, u00056, "system__img_address_32S");
+   u00057 : constant Version_32 := 16#9115a5c9#;
+   pragma Export (C, u00057, "system__img_address_64S");
+   u00058 : constant Version_32 := 16#d2d62200#;
+   pragma Export (C, u00058, "system__img_unsS");
+   u00059 : constant Version_32 := 16#20ec7aa3#;
+   pragma Export (C, u00059, "system__ioB");
+   u00060 : constant Version_32 := 16#17c919a1#;
+   pragma Export (C, u00060, "system__ioS");
+   u00061 : constant Version_32 := 16#264c804d#;
+   pragma Export (C, u00061, "system__mmapB");
+   u00062 : constant Version_32 := 16#3627bde4#;
+   pragma Export (C, u00062, "system__mmapS");
+   u00063 : constant Version_32 := 16#367911c4#;
+   pragma Export (C, u00063, "ada__io_exceptionsS");
+   u00064 : constant Version_32 := 16#eabc4cdd#;
+   pragma Export (C, u00064, "system__mmap__os_interfaceB");
+   u00065 : constant Version_32 := 16#52ab6463#;
+   pragma Export (C, u00065, "system__mmap__os_interfaceS");
+   u00066 : constant Version_32 := 16#861c956a#;
+   pragma Export (C, u00066, "system__os_libB");
+   u00067 : constant Version_32 := 16#b75e9030#;
+   pragma Export (C, u00067, "system__os_libS");
+   u00068 : constant Version_32 := 16#94d23d25#;
+   pragma Export (C, u00068, "system__atomic_operations__test_and_setB");
+   u00069 : constant Version_32 := 16#57acee8e#;
+   pragma Export (C, u00069, "system__atomic_operations__test_and_setS");
+   u00070 : constant Version_32 := 16#4ee894cb#;
+   pragma Export (C, u00070, "system__atomic_operationsS");
+   u00071 : constant Version_32 := 16#553a519e#;
+   pragma Export (C, u00071, "system__atomic_primitivesB");
+   u00072 : constant Version_32 := 16#b3cac880#;
+   pragma Export (C, u00072, "system__atomic_primitivesS");
+   u00073 : constant Version_32 := 16#14fb286b#;
+   pragma Export (C, u00073, "system__case_utilB");
+   u00074 : constant Version_32 := 16#57730f84#;
+   pragma Export (C, u00074, "system__case_utilS");
+   u00075 : constant Version_32 := 16#8b956324#;
+   pragma Export (C, u00075, "system__case_util_nssB");
+   u00076 : constant Version_32 := 16#ece46ac4#;
+   pragma Export (C, u00076, "system__case_util_nssS");
+   u00077 : constant Version_32 := 16#256dbbe5#;
+   pragma Export (C, u00077, "system__stringsB");
+   u00078 : constant Version_32 := 16#1209eef6#;
+   pragma Export (C, u00078, "system__stringsS");
+   u00079 : constant Version_32 := 16#8d759e14#;
+   pragma Export (C, u00079, "system__object_readerB");
+   u00080 : constant Version_32 := 16#851f7bf7#;
+   pragma Export (C, u00080, "system__object_readerS");
+   u00081 : constant Version_32 := 16#da778bc3#;
+   pragma Export (C, u00081, "system__val_lliS");
+   u00082 : constant Version_32 := 16#16705b28#;
+   pragma Export (C, u00082, "system__val_lluS");
+   u00083 : constant Version_32 := 16#0d1904b9#;
+   pragma Export (C, u00083, "system__val_utilB");
+   u00084 : constant Version_32 := 16#65200ccd#;
+   pragma Export (C, u00084, "system__val_utilS");
+   u00085 : constant Version_32 := 16#382ef1e7#;
+   pragma Export (C, u00085, "system__exception_tracesB");
+   u00086 : constant Version_32 := 16#65138788#;
+   pragma Export (C, u00086, "system__exception_tracesS");
+   u00087 : constant Version_32 := 16#a52f52d5#;
+   pragma Export (C, u00087, "system__win32S");
+   u00088 : constant Version_32 := 16#fd158a37#;
+   pragma Export (C, u00088, "system__wch_conB");
+   u00089 : constant Version_32 := 16#5088cd8d#;
+   pragma Export (C, u00089, "system__wch_conS");
+   u00090 : constant Version_32 := 16#5c289972#;
+   pragma Export (C, u00090, "system__wch_stwB");
+   u00091 : constant Version_32 := 16#7d99e18c#;
+   pragma Export (C, u00091, "system__wch_stwS");
+   u00092 : constant Version_32 := 16#7cd63de5#;
+   pragma Export (C, u00092, "system__wch_cnvB");
+   u00093 : constant Version_32 := 16#564807fd#;
+   pragma Export (C, u00093, "system__wch_cnvS");
+   u00094 : constant Version_32 := 16#e538de43#;
+   pragma Export (C, u00094, "system__wch_jisB");
+   u00095 : constant Version_32 := 16#e3ff65d7#;
+   pragma Export (C, u00095, "system__wch_jisS");
+   u00096 : constant Version_32 := 16#0286ce9f#;
+   pragma Export (C, u00096, "system__soft_links__initializeB");
+   u00097 : constant Version_32 := 16#ac2e8b53#;
+   pragma Export (C, u00097, "system__soft_links__initializeS");
+   u00098 : constant Version_32 := 16#8599b27b#;
+   pragma Export (C, u00098, "system__stack_checkingB");
+   u00099 : constant Version_32 := 16#4ed4fbf8#;
+   pragma Export (C, u00099, "system__stack_checkingS");
    u00100 : constant Version_32 := 16#c3b32edd#;
    pragma Export (C, u00100, "ada__containers__helpersB");
    u00101 : constant Version_32 := 16#f29f054d#;
@@ -396,84 +396,208 @@ package ada_main is
    pragma Export (C, u00177, "system__storage_poolsB");
    u00178 : constant Version_32 := 16#098cb8a4#;
    pragma Export (C, u00178, "system__storage_poolsS");
-   u00179 : constant Version_32 := 16#ad3c6f7d#;
-   pragma Export (C, u00179, "bwg_file_ioB");
-   u00180 : constant Version_32 := 16#0c19977a#;
-   pragma Export (C, u00180, "bwg_file_ioS");
-   u00181 : constant Version_32 := 16#4655465e#;
-   pragma Export (C, u00181, "ada__streams__stream_ioB");
-   u00182 : constant Version_32 := 16#44ae819b#;
-   pragma Export (C, u00182, "ada__streams__stream_ioS");
-   u00183 : constant Version_32 := 16#5de653db#;
-   pragma Export (C, u00183, "system__communicationB");
-   u00184 : constant Version_32 := 16#c6f12230#;
-   pragma Export (C, u00184, "system__communicationS");
-   u00185 : constant Version_32 := 16#ba04b56d#;
-   pragma Export (C, u00185, "gnaural_xmlB");
-   u00186 : constant Version_32 := 16#8113d957#;
-   pragma Export (C, u00186, "gnaural_xmlS");
-   u00187 : constant Version_32 := 16#83571fa6#;
-   pragma Export (C, u00187, "system__assertionsB");
-   u00188 : constant Version_32 := 16#af889175#;
-   pragma Export (C, u00188, "system__assertionsS");
-   u00189 : constant Version_32 := 16#8b2c6428#;
-   pragma Export (C, u00189, "ada__assertionsB");
-   u00190 : constant Version_32 := 16#cc3ec2fd#;
-   pragma Export (C, u00190, "ada__assertionsS");
-   u00191 : constant Version_32 := 16#75e4f62c#;
-   pragma Export (C, u00191, "bwg_typesS");
-   u00192 : constant Version_32 := 16#cf7a8d1a#;
-   pragma Export (C, u00192, "bwg_wav_synthB");
-   u00193 : constant Version_32 := 16#ab3e2016#;
-   pragma Export (C, u00193, "bwg_wav_synthS");
-   u00194 : constant Version_32 := 16#b6d2791d#;
-   pragma Export (C, u00194, "bwg_curve_mathB");
-   u00195 : constant Version_32 := 16#358d9636#;
-   pragma Export (C, u00195, "bwg_curve_mathS");
-   u00196 : constant Version_32 := 16#b9484896#;
-   pragma Export (C, u00196, "bwg_parserB");
-   u00197 : constant Version_32 := 16#a549ffeb#;
-   pragma Export (C, u00197, "bwg_parserS");
-   u00198 : constant Version_32 := 16#cee1a6ab#;
-   pragma Export (C, u00198, "gnaural_converterB");
-   u00199 : constant Version_32 := 16#0b334100#;
-   pragma Export (C, u00199, "gnaural_converterS");
-   u00200 : constant Version_32 := 16#08af0550#;
-   pragma Export (C, u00200, "interfaces__c__stringsB");
-   u00201 : constant Version_32 := 16#9231d660#;
-   pragma Export (C, u00201, "interfaces__c__stringsS");
-   u00202 : constant Version_32 := 16#b1fe70a8#;
-   pragma Export (C, u00202, "system__img_lliS");
-   u00203 : constant Version_32 := 16#02e43f40#;
-   pragma Export (C, u00203, "system__pool_globalB");
-   u00204 : constant Version_32 := 16#91602361#;
-   pragma Export (C, u00204, "system__pool_globalS");
-   u00205 : constant Version_32 := 16#a56a70fa#;
-   pragma Export (C, u00205, "system__memoryB");
-   u00206 : constant Version_32 := 16#911f72f4#;
-   pragma Export (C, u00206, "system__memoryS");
-   u00207 : constant Version_32 := 16#36601f03#;
-   pragma Export (C, u00207, "system__storage_pools__subpoolsB");
-   u00208 : constant Version_32 := 16#219014ff#;
-   pragma Export (C, u00208, "system__storage_pools__subpoolsS");
-   u00209 : constant Version_32 := 16#3676fd0b#;
-   pragma Export (C, u00209, "system__storage_pools__subpools__finalizationB");
-   u00210 : constant Version_32 := 16#4c972977#;
-   pragma Export (C, u00210, "system__storage_pools__subpools__finalizationS");
-   u00211 : constant Version_32 := 16#be6f5d2e#;
-   pragma Export (C, u00211, "system__strings__stream_opsB");
-   u00212 : constant Version_32 := 16#9a9c0b11#;
-   pragma Export (C, u00212, "system__strings__stream_opsS");
+   u00179 : constant Version_32 := 16#8f49eb78#;
+   pragma Export (C, u00179, "bwg_app_commonB");
+   u00180 : constant Version_32 := 16#0842ace1#;
+   pragma Export (C, u00180, "bwg_app_commonS");
+   u00181 : constant Version_32 := 16#b1fe70a8#;
+   pragma Export (C, u00181, "system__img_lliS");
+   u00182 : constant Version_32 := 16#26693882#;
+   pragma Export (C, u00182, "system__tasking__protected_objectsB");
+   u00183 : constant Version_32 := 16#4f637f16#;
+   pragma Export (C, u00183, "system__tasking__protected_objectsS");
+   u00184 : constant Version_32 := 16#202da2c8#;
+   pragma Export (C, u00184, "system__soft_links__taskingB");
+   u00185 : constant Version_32 := 16#13803e06#;
+   pragma Export (C, u00185, "system__soft_links__taskingS");
+   u00186 : constant Version_32 := 16#3880736e#;
+   pragma Export (C, u00186, "ada__exceptions__is_null_occurrenceB");
+   u00187 : constant Version_32 := 16#4e579345#;
+   pragma Export (C, u00187, "ada__exceptions__is_null_occurrenceS");
+   u00188 : constant Version_32 := 16#6c9ca1aa#;
+   pragma Export (C, u00188, "system__task_primitivesS");
+   u00189 : constant Version_32 := 16#5f148137#;
+   pragma Export (C, u00189, "system__os_interfaceS");
+   u00190 : constant Version_32 := 16#08af0550#;
+   pragma Export (C, u00190, "interfaces__c__stringsB");
+   u00191 : constant Version_32 := 16#9231d660#;
+   pragma Export (C, u00191, "interfaces__c__stringsS");
+   u00192 : constant Version_32 := 16#1e971071#;
+   pragma Export (C, u00192, "system__task_primitives__operationsB");
+   u00193 : constant Version_32 := 16#b2c96b80#;
+   pragma Export (C, u00193, "system__task_primitives__operationsS");
+   u00194 : constant Version_32 := 16#1b28662b#;
+   pragma Export (C, u00194, "system__float_controlB");
+   u00195 : constant Version_32 := 16#6977add2#;
+   pragma Export (C, u00195, "system__float_controlS");
+   u00196 : constant Version_32 := 16#2cd40a52#;
+   pragma Export (C, u00196, "system__interrupt_managementB");
+   u00197 : constant Version_32 := 16#cdef2bfc#;
+   pragma Export (C, u00197, "system__interrupt_managementS");
+   u00198 : constant Version_32 := 16#414d8432#;
+   pragma Export (C, u00198, "system__multiprocessorsB");
+   u00199 : constant Version_32 := 16#b127719d#;
+   pragma Export (C, u00199, "system__multiprocessorsS");
+   u00200 : constant Version_32 := 16#6c8afeef#;
+   pragma Export (C, u00200, "system__task_infoB");
+   u00201 : constant Version_32 := 16#1eed0240#;
+   pragma Export (C, u00201, "system__task_infoS");
+   u00202 : constant Version_32 := 16#579d64c6#;
+   pragma Export (C, u00202, "system__taskingB");
+   u00203 : constant Version_32 := 16#1dfbb52d#;
+   pragma Export (C, u00203, "system__taskingS");
+   u00204 : constant Version_32 := 16#7c6f2528#;
+   pragma Export (C, u00204, "system__stack_usageB");
+   u00205 : constant Version_32 := 16#785c8e50#;
+   pragma Export (C, u00205, "system__stack_usageS");
+   u00206 : constant Version_32 := 16#d78ede03#;
+   pragma Export (C, u00206, "system__tasking__debugB");
+   u00207 : constant Version_32 := 16#77973bad#;
+   pragma Export (C, u00207, "system__tasking__debugS");
+   u00208 : constant Version_32 := 16#ca878138#;
+   pragma Export (C, u00208, "system__concat_2B");
+   u00209 : constant Version_32 := 16#3c709d19#;
+   pragma Export (C, u00209, "system__concat_2S");
+   u00210 : constant Version_32 := 16#752a67ed#;
+   pragma Export (C, u00210, "system__concat_3B");
+   u00211 : constant Version_32 := 16#03f1f74c#;
+   pragma Export (C, u00211, "system__concat_3S");
+   u00212 : constant Version_32 := 16#52f14466#;
+   pragma Export (C, u00212, "bwg_typesS");
+   u00213 : constant Version_32 := 16#719e7197#;
+   pragma Export (C, u00213, "bwg_batch_poolB");
+   u00214 : constant Version_32 := 16#07cb0e8f#;
+   pragma Export (C, u00214, "bwg_batch_poolS");
+   u00215 : constant Version_32 := 16#0513e9ec#;
+   pragma Export (C, u00215, "ada__calendar__delaysB");
+   u00216 : constant Version_32 := 16#205f84f4#;
+   pragma Export (C, u00216, "ada__calendar__delaysS");
+   u00217 : constant Version_32 := 16#4c20176b#;
+   pragma Export (C, u00217, "bwg_parserB");
+   u00218 : constant Version_32 := 16#8a140c60#;
+   pragma Export (C, u00218, "bwg_parserS");
+   u00219 : constant Version_32 := 16#83571fa6#;
+   pragma Export (C, u00219, "system__assertionsB");
+   u00220 : constant Version_32 := 16#af889175#;
+   pragma Export (C, u00220, "system__assertionsS");
+   u00221 : constant Version_32 := 16#8b2c6428#;
+   pragma Export (C, u00221, "ada__assertionsB");
+   u00222 : constant Version_32 := 16#cc3ec2fd#;
+   pragma Export (C, u00222, "ada__assertionsS");
+   u00223 : constant Version_32 := 16#36601f03#;
+   pragma Export (C, u00223, "system__storage_pools__subpoolsB");
+   u00224 : constant Version_32 := 16#219014ff#;
+   pragma Export (C, u00224, "system__storage_pools__subpoolsS");
+   u00225 : constant Version_32 := 16#3676fd0b#;
+   pragma Export (C, u00225, "system__storage_pools__subpools__finalizationB");
+   u00226 : constant Version_32 := 16#4c972977#;
+   pragma Export (C, u00226, "system__storage_pools__subpools__finalizationS");
+   u00227 : constant Version_32 := 16#4396362c#;
+   pragma Export (C, u00227, "system__tasking__protected_objects__entriesB");
+   u00228 : constant Version_32 := 16#cb7c0568#;
+   pragma Export (C, u00228, "system__tasking__protected_objects__entriesS");
+   u00229 : constant Version_32 := 16#49c205ec#;
+   pragma Export (C, u00229, "system__restrictionsB");
+   u00230 : constant Version_32 := 16#24e8bc7f#;
+   pragma Export (C, u00230, "system__restrictionsS");
+   u00231 : constant Version_32 := 16#9d855b97#;
+   pragma Export (C, u00231, "system__tasking__initializationB");
+   u00232 : constant Version_32 := 16#a640675f#;
+   pragma Export (C, u00232, "system__tasking__initializationS");
+   u00233 : constant Version_32 := 16#a9888037#;
+   pragma Export (C, u00233, "system__tasking__task_attributesB");
+   u00234 : constant Version_32 := 16#1b9d5095#;
+   pragma Export (C, u00234, "system__tasking__task_attributesS");
+   u00235 : constant Version_32 := 16#9154a8e6#;
+   pragma Export (C, u00235, "system__tasking__protected_objects__operationsB");
+   u00236 : constant Version_32 := 16#15b668af#;
+   pragma Export (C, u00236, "system__tasking__protected_objects__operationsS");
+   u00237 : constant Version_32 := 16#c6c29203#;
+   pragma Export (C, u00237, "system__tasking__entry_callsB");
+   u00238 : constant Version_32 := 16#392166f7#;
+   pragma Export (C, u00238, "system__tasking__entry_callsS");
+   u00239 : constant Version_32 := 16#9579476d#;
+   pragma Export (C, u00239, "system__tasking__queuingB");
+   u00240 : constant Version_32 := 16#18afeff7#;
+   pragma Export (C, u00240, "system__tasking__queuingS");
+   u00241 : constant Version_32 := 16#ada70375#;
+   pragma Export (C, u00241, "system__tasking__utilitiesB");
+   u00242 : constant Version_32 := 16#0e2c7d81#;
+   pragma Export (C, u00242, "system__tasking__utilitiesS");
+   u00243 : constant Version_32 := 16#3c653e49#;
+   pragma Export (C, u00243, "system__tasking__rendezvousB");
+   u00244 : constant Version_32 := 16#a3fb0543#;
+   pragma Export (C, u00244, "system__tasking__rendezvousS");
+   u00245 : constant Version_32 := 16#4e50a72b#;
+   pragma Export (C, u00245, "system__tasking__stagesB");
+   u00246 : constant Version_32 := 16#3fb7991c#;
+   pragma Export (C, u00246, "system__tasking__stagesS");
+   u00247 : constant Version_32 := 16#2d236812#;
+   pragma Export (C, u00247, "ada__task_initializationB");
+   u00248 : constant Version_32 := 16#d7b0c315#;
+   pragma Export (C, u00248, "ada__task_initializationS");
+   u00249 : constant Version_32 := 16#363dd500#;
+   pragma Export (C, u00249, "ada__real_timeB");
+   u00250 : constant Version_32 := 16#cd39c108#;
+   pragma Export (C, u00250, "ada__real_timeS");
+   u00251 : constant Version_32 := 16#fa6ea635#;
+   pragma Export (C, u00251, "bwg_file_ioB");
+   u00252 : constant Version_32 := 16#89bc21d8#;
+   pragma Export (C, u00252, "bwg_file_ioS");
+   u00253 : constant Version_32 := 16#4655465e#;
+   pragma Export (C, u00253, "ada__streams__stream_ioB");
+   u00254 : constant Version_32 := 16#44ae819b#;
+   pragma Export (C, u00254, "ada__streams__stream_ioS");
+   u00255 : constant Version_32 := 16#5de653db#;
+   pragma Export (C, u00255, "system__communicationB");
+   u00256 : constant Version_32 := 16#c6f12230#;
+   pragma Export (C, u00256, "system__communicationS");
+   u00257 : constant Version_32 := 16#0f75c125#;
+   pragma Export (C, u00257, "gnaural_converterB");
+   u00258 : constant Version_32 := 16#9372ca6c#;
+   pragma Export (C, u00258, "gnaural_converterS");
+   u00259 : constant Version_32 := 16#975f1750#;
+   pragma Export (C, u00259, "bwg_curve_mathB");
+   u00260 : constant Version_32 := 16#33154a31#;
+   pragma Export (C, u00260, "bwg_curve_mathS");
+   u00261 : constant Version_32 := 16#22e214ea#;
+   pragma Export (C, u00261, "gnaural_xmlB");
+   u00262 : constant Version_32 := 16#6f45a82a#;
+   pragma Export (C, u00262, "gnaural_xmlS");
+   u00263 : constant Version_32 := 16#77982335#;
+   pragma Export (C, u00263, "bwg_wav_synthB");
+   u00264 : constant Version_32 := 16#001e4bf3#;
+   pragma Export (C, u00264, "bwg_wav_synthS");
+   u00265 : constant Version_32 := 16#02e43f40#;
+   pragma Export (C, u00265, "system__pool_globalB");
+   u00266 : constant Version_32 := 16#91602361#;
+   pragma Export (C, u00266, "system__pool_globalS");
+   u00267 : constant Version_32 := 16#a56a70fa#;
+   pragma Export (C, u00267, "system__memoryB");
+   u00268 : constant Version_32 := 16#911f72f4#;
+   pragma Export (C, u00268, "system__memoryS");
+   u00269 : constant Version_32 := 16#be6f5d2e#;
+   pragma Export (C, u00269, "system__strings__stream_opsB");
+   u00270 : constant Version_32 := 16#9a9c0b11#;
+   pragma Export (C, u00270, "system__strings__stream_opsS");
+   u00271 : constant Version_32 := 16#c844aee9#;
+   pragma Export (C, u00271, "win32_unicode_apiB");
+   u00272 : constant Version_32 := 16#5997a2c9#;
+   pragma Export (C, u00272, "win32_unicode_apiS");
 
    --  BEGIN ELABORATION ORDER
    --  ada%s
    --  ada.characters%s
    --  ada.characters.latin_1%s
+   --  ada.task_initialization%s
+   --  ada.task_initialization%b
    --  interfaces%s
    --  system%s
    --  system.atomic_operations%s
    --  system.case_util_nss%s
    --  system.case_util_nss%b
+   --  system.float_control%s
+   --  system.float_control%b
    --  system.io%s
    --  system.io%b
    --  system.parameters%s
@@ -482,6 +606,8 @@ package ada_main is
    --  system.crtl%b
    --  interfaces.c_streams%s
    --  interfaces.c_streams%b
+   --  system.restrictions%s
+   --  system.restrictions%b
    --  system.storage_elements%s
    --  system.img_address_32%s
    --  system.img_address_64%s
@@ -503,7 +629,13 @@ package ada_main is
    --  system.wch_jis%b
    --  system.wch_cnv%s
    --  system.wch_cnv%b
+   --  system.concat_2%s
+   --  system.concat_2%b
+   --  system.concat_3%s
+   --  system.concat_3%b
    --  system.img_int%s
+   --  system.stack_usage%s
+   --  system.stack_usage%b
    --  system.img_lli%s
    --  system.img_uns%s
    --  system.traceback%s
@@ -576,6 +708,8 @@ package ada_main is
    --  ada.exceptions%b
    --  ada.assertions%s
    --  ada.assertions%b
+   --  ada.exceptions.is_null_occurrence%s
+   --  ada.exceptions.is_null_occurrence%b
    --  ada.strings.search%s
    --  ada.strings.search%b
    --  ada.strings.fixed%s
@@ -603,10 +737,15 @@ package ada_main is
    --  system.fat_flt%s
    --  system.fat_lflt%s
    --  system.fat_llf%s
+   --  system.multiprocessors%s
+   --  system.multiprocessors%b
    --  system.os_constants%s
    --  system.os_locks%s
    --  system.finalization_primitives%s
    --  system.finalization_primitives%b
+   --  system.os_interface%s
+   --  system.interrupt_management%s
+   --  system.interrupt_management%b
    --  system.put_images%s
    --  system.put_images%b
    --  ada.streams%s
@@ -635,20 +774,33 @@ package ada_main is
    --  system.stream_attributes%b
    --  ada.strings.unbounded%s
    --  ada.strings.unbounded%b
+   --  system.task_info%s
+   --  system.task_info%b
    --  system.task_lock%s
    --  system.task_lock%b
+   --  system.task_primitives%s
    --  system.val_fixed_64%s
    --  system.val_uns%s
    --  system.val_int%s
    --  system.win32.ext%s
    --  system.os_primitives%s
    --  system.os_primitives%b
+   --  system.tasking%s
+   --  system.task_primitives.operations%s
+   --  system.tasking.debug%s
+   --  system.tasking.debug%b
+   --  system.task_primitives.operations%b
+   --  system.tasking%b
    --  ada.calendar%s
    --  ada.calendar%b
+   --  ada.calendar.delays%s
+   --  ada.calendar.delays%b
    --  ada.calendar.time_zones%s
    --  ada.calendar.time_zones%b
    --  ada.calendar.formatting%s
    --  ada.calendar.formatting%b
+   --  ada.real_time%s
+   --  ada.real_time%b
    --  system.assertions%s
    --  system.assertions%b
    --  system.file_attributes%s
@@ -662,9 +814,33 @@ package ada_main is
    --  ada.directories.validity%b
    --  ada.directories%b
    --  ada.directories.hierarchical_file_names%b
+   --  system.soft_links.tasking%s
+   --  system.soft_links.tasking%b
    --  system.strings.stream_ops%s
    --  system.strings.stream_ops%b
+   --  system.tasking.initialization%s
+   --  system.tasking.task_attributes%s
+   --  system.tasking.task_attributes%b
+   --  system.tasking.initialization%b
+   --  system.tasking.protected_objects%s
+   --  system.tasking.protected_objects%b
+   --  system.tasking.protected_objects.entries%s
+   --  system.tasking.protected_objects.entries%b
+   --  system.tasking.queuing%s
+   --  system.tasking.queuing%b
+   --  system.tasking.utilities%s
+   --  system.tasking.utilities%b
+   --  system.tasking.entry_calls%s
+   --  system.tasking.rendezvous%s
+   --  system.tasking.protected_objects.operations%s
+   --  system.tasking.protected_objects.operations%b
+   --  system.tasking.entry_calls%b
+   --  system.tasking.rendezvous%b
+   --  system.tasking.stages%s
+   --  system.tasking.stages%b
    --  bwg_types%s
+   --  bwg_app_common%s
+   --  bwg_app_common%b
    --  bwg_curve_math%s
    --  bwg_curve_math%b
    --  bwg_parser%s
@@ -677,6 +853,10 @@ package ada_main is
    --  gnaural_xml%b
    --  bwg_file_io%s
    --  bwg_file_io%b
+   --  bwg_batch_pool%s
+   --  bwg_batch_pool%b
+   --  win32_unicode_api%s
+   --  win32_unicode_api%b
    --  gui_main%b
    --  END ELABORATION ORDER
 

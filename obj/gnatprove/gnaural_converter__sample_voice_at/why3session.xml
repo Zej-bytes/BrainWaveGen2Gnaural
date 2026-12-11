@@ -64,14 +64,14 @@
   <proof prover="3"><result status="valid" steps="1"/></proof>
   </goal>
   <goal name="def&#39;vc.14" proved="true">
-  <proof prover="0"><result status="valid" steps="166"/></proof>
-  <proof prover="1"><result status="valid" steps="9788"/></proof>
-  <proof prover="2"><result status="valid" steps="25475"/></proof>
+  <proof prover="0" timelimit="15"><result status="highfailure"/></proof>
+  <proof prover="1" timelimit="15"><result status="valid" steps="9785"/></proof>
+  <proof prover="2" timelimit="15"><result status="valid" steps="25475"/></proof>
   </goal>
   <goal name="def&#39;vc.15" proved="true">
-  <proof prover="0"><result status="valid" steps="166"/></proof>
-  <proof prover="1"><result status="valid"/></proof>
-  <proof prover="2"><result status="valid" steps="25474"/></proof>
+  <proof prover="0" timelimit="15"><result status="highfailure"/></proof>
+  <proof prover="1" timelimit="15"><result status="valid" steps="9784"/></proof>
+  <proof prover="2" timelimit="15"><result status="valid" steps="25474"/></proof>
   </goal>
   <goal name="def&#39;vc.16" proved="true">
   <proof prover="3"><result status="valid" steps="1"/></proof>

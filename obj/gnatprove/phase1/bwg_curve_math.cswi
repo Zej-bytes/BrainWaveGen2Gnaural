@@ -1,4 +1,4 @@
-20261125174118
+20261211165230
 -c
 -x
 ada
@@ -11,5 +11,5 @@ ada
 -gnatwC
 -fstack-check
 -gnatc
--gnates=D:\Projects\Bia2Gna\obj\gnatprove\036926ac.tmp
+-gnates=D:\Projects\Bia2Gna\BrainWaveGen2Gnaural\obj\gnatprove\ac3b5778.tmp
 -gnatis

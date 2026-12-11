@@ -2,9 +2,9 @@
 	.text
 	.section .rdata,"dr"
 	.align 8
-.LC30:
-	.ascii "failed precondition from gnaural_xml.adb:11"
-.LC31:
+.LC32:
+	.ascii "failed precondition from gnaural_xml.adb:23"
+.LC33:
 	.ascii "gnaural_xml.adb"
 	.space 1
 	.align 8
@@ -46,28 +46,28 @@ gnaural_xml__append_char:
 	addq	$56, %rsp
 	ret
 .L3:
-	leaq	.LC30(%rip), %rax
+	leaq	.LC32(%rip), %rax
 	leaq	32(%rsp), %rcx
 	movq	%rax, 32(%rsp)
 	leaq	.LC0(%rip), %rax
 	movq	%rax, 40(%rsp)
 	call	system__assertions__raise_assert_failure
 .L7:
-	movl	$17, %edx
-	leaq	.LC31(%rip), %rcx
+	movl	$29, %edx
+	leaq	.LC33(%rip), %rcx
 	call	__gnat_rcheck_CE_Index_Check
 	nop
 	.seh_endproc
 	.section .rdata,"dr"
 	.align 8
-.LC32:
-	.ascii "failed precondition from gnaural_xml.adb:25"
-	.align 8
-.LC33:
-	.ascii "Loop_Invariant failed at gnaural_xml.adb:30"
-	.align 8
 .LC34:
-	.ascii "failed postcondition from gnaural_xml.adb:26"
+	.ascii "failed precondition from gnaural_xml.adb:37"
+	.align 8
+.LC35:
+	.ascii "Loop_Invariant failed at gnaural_xml.adb:42"
+	.align 8
+.LC36:
+	.ascii "failed postcondition from gnaural_xml.adb:38"
 	.align 8
 .LC1:
 	.long	1
@@ -142,14 +142,14 @@ gnaural_xml__append_str:
 	jne	.L14
 	cmpl	%eax, %edx
 	jle	.L12
-	leaq	.LC34(%rip), %rax
+	leaq	.LC36(%rip), %rax
 	leaq	32(%rsp), %rcx
 	movq	%rax, 32(%rsp)
 	leaq	.LC1(%rip), %rax
 	movq	%rax, 40(%rsp)
 	call	system__assertions__raise_assert_failure
 .L17:
-	leaq	.LC33(%rip), %rax
+	leaq	.LC35(%rip), %rax
 .L16:
 	movq	%rax, 32(%rsp)
 	leaq	32(%rsp), %rcx
@@ -157,25 +157,32 @@ gnaural_xml__append_str:
 	movq	%rax, 40(%rsp)
 	call	system__assertions__raise_assert_failure
 .L11:
-	leaq	.LC32(%rip), %rax
+	leaq	.LC34(%rip), %rax
 	jmp	.L16
 	.seh_endproc
 	.section .rdata,"dr"
 	.align 8
-.LC35:
-	.ascii "failed precondition from gnaural_xml.adb:39"
-	.align 8
-.LC36:
-	.ascii "failed precondition from gnaural_xml.adb:40"
-	.align 8
 .LC37:
-	.ascii "failed precondition from gnaural_xml.adb:41"
+	.ascii "failed precondition from gnaural_xml.adb:51"
 	.align 8
 .LC38:
-	.ascii "Loop_Invariant failed at gnaural_xml.adb:66"
+	.ascii "failed precondition from gnaural_xml.adb:52"
 	.align 8
 .LC39:
-	.ascii "failed postcondition from gnaural_xml.adb:42"
+	.ascii "failed precondition from gnaural_xml.adb:53"
+	.align 8
+.LC40:
+	.ascii "Loop_Variant failed at gnaural_xml.adb:68"
+	.align 8
+.LC41:
+	.ascii "Loop_Invariant failed at gnaural_xml.adb:79"
+	.align 8
+.LC42:
+	.ascii "failed postcondition from gnaural_xml.adb:54"
+	.align 8
+.LC3:
+	.long	1
+	.long	41
 	.text
 	.align 2
 	.p2align 4
@@ -200,79 +207,82 @@ gnaural_xml__append_natural:
 	subq	$80, %rsp
 	.seh_stackalloc	80
 	.seh_endprologue
-	movq	8(%rcx), %rsi
+	movq	8(%rcx), %rdi
 	movq	(%rcx), %rbx
-	movl	%edx, %r10d
-	cmpl	$1, (%rsi)
-	jne	.L38
-	cmpl	%edx, 4(%rsi)
-	jl	.L39
+	movl	%edx, %r11d
+	cmpl	$1, (%rdi)
+	jne	.L39
+	cmpl	%edx, 4(%rdi)
+	jl	.L40
 	testq	%r8, %r8
-	js	.L40
-	movdqa	.LC40(%rip), %xmm0
-	leaq	48(%rsp), %rcx
+	js	.L41
+	movdqa	.LC43(%rip), %xmm0
+	leaq	48(%rsp), %r9
 	movabsq	$3472328296227680304, %rax
-	movl	$0, %r9d
+	movl	$0, %r10d
 	movq	%rax, 64(%rsp)
 	movaps	%xmm0, 48(%rsp)
-	je	.L36
-	movabsq	$-3689348814741910323, %rbp
-	movl	$2147483648, %edi
-	movl	$4294967295, %r11d
-	jmp	.L27
-	.p2align 4,,10
+	je	.L37
+	movabsq	$-3689348814741910323, %r12
+	movl	$2147483648, %ebp
+	movl	$4294967295, %esi
+	.p2align 4
 	.p2align 3
-.L32:
-	movl	%eax, %r9d
-.L27:
+.L24:
 	movq	%r8, %rax
-	mulq	%rbp
+	mulq	%r12
 	shrq	$3, %rdx
 	leaq	(%rdx,%rdx,4), %rax
-	movq	%rdx, %r12
+	movq	%rdx, %rcx
 	movq	%r8, %rdx
 	addq	%rax, %rax
 	subq	%rax, %rdx
-	leaq	(%rdx,%rdi), %rax
-	cmpq	%rax, %r11
-	jb	.L41
+	leaq	(%rdx,%rbp), %rax
+	cmpq	%rax, %rsi
+	jb	.L42
 	cmpl	$2147483599, %edx
-	jg	.L42
+	jg	.L43
 	addl	$48, %edx
 	cmpl	$255, %edx
-	jg	.L43
-	movb	%dl, (%rcx)
-	leal	1(%r9), %eax
-	movq	%r12, %r8
-	addq	$1, %rcx
-	testq	%r12, %r12
-	je	.L33
+	jg	.L44
+	movb	%dl, (%r9)
+	leal	1(%r10), %eax
+	testq	%rcx, %rcx
+	je	.L34
 	cmpl	$24, %eax
-	jne	.L32
-.L33:
-	leal	2(%r9), %edi
-	leaq	32(%rsp), %rbp
-	leaq	47(%rsp), %r12
-	jmp	.L29
+	je	.L34
+	addq	$1, %r9
+	cmpq	%rcx, %r8
+	jle	.L45
+	movl	%eax, %r10d
+	movq	%rcx, %r8
+	jmp	.L24
 	.p2align 4,,10
 	.p2align 3
+.L34:
+	leal	2(%r10), %esi
+	leaq	32(%rsp), %rbp
+	leaq	47(%rsp), %r12
+	jmp	.L30
+	.p2align 4,,10
+	.p2align 3
+.L31:
+	cmpl	%r11d, 4(%rdi)
+	jl	.L46
 .L30:
-	cmpl	%r10d, 4(%rsi)
-	jl	.L44
-.L29:
-	subq	$1, %rdi
-	movl	%r10d, %edx
+	subq	$1, %rsi
+	movl	%r11d, %edx
 	movq	%rbp, %rcx
-	movsbl	(%r12,%rdi), %r8d
+	movsbl	(%r12,%rsi), %r8d
 	movq	%rbx, 32(%rsp)
-	movq	%rsi, 40(%rsp)
+	movq	%rdi, 40(%rsp)
 	call	gnaural_xml__append_char
-	movl	%eax, %r10d
-	cmpq	$1, %rdi
-	jne	.L30
+	movl	%eax, %r11d
+	cmpq	$1, %rsi
+	jne	.L31
 .L23:
-	cmpl	%eax, 4(%rsi)
-	jl	.L45
+	cmpl	%eax, 4(%rdi)
+	jl	.L47
 	nop
 	addq	$80, %rsp
 	popq	%rbx
@@ -281,88 +291,95 @@ gnaural_xml__append_natural:
 	popq	%rbp
 	popq	%r12
 	ret
-.L36:
+.L37:
 	leaq	32(%rsp), %rbp
 	movl	$48, %r8d
 	movq	%rbx, 32(%rsp)
 	movq	%rbp, %rcx
-	movq	%rsi, 40(%rsp)
+	movq	%rdi, 40(%rsp)
 	call	gnaural_xml__append_char
 	jmp	.L23
-.L43:
-	movl	$60, %edx
-	leaq	.LC31(%rip), %rcx
-	call	__gnat_rcheck_CE_Range_Check
-.L42:
-	movl	$60, %edx
-	leaq	.LC31(%rip), %rcx
-	call	__gnat_rcheck_CE_Overflow_Check
-.L41:
-	movl	$57, %edx
-	leaq	.LC31(%rip), %rcx
-	call	__gnat_rcheck_CE_Overflow_Check
 .L44:
-	leaq	.LC38(%rip), %rax
+	movl	$73, %edx
+	leaq	.LC33(%rip), %rcx
+	call	__gnat_rcheck_CE_Range_Check
+.L43:
+	movl	$73, %edx
+	leaq	.LC33(%rip), %rcx
+	call	__gnat_rcheck_CE_Overflow_Check
+.L42:
+	movl	$70, %edx
+	leaq	.LC33(%rip), %rcx
+	call	__gnat_rcheck_CE_Overflow_Check
+.L45:
+	leaq	.LC40(%rip), %rax
+	leaq	32(%rsp), %rcx
+	movq	%rax, 32(%rsp)
+	leaq	.LC3(%rip), %rax
+	movq	%rax, 40(%rsp)
+	call	system__assertions__raise_assert_failure
+.L46:
+	leaq	.LC41(%rip), %rax
 	movq	%rbp, %rcx
 	movq	%rax, 32(%rsp)
 	leaq	.LC0(%rip), %rax
 	movq	%rax, 40(%rsp)
 	call	system__assertions__raise_assert_failure
-.L39:
-	leaq	.LC36(%rip), %rax
-.L37:
+.L41:
+	leaq	.LC39(%rip), %rax
+.L38:
 	movq	%rax, 32(%rsp)
 	leaq	32(%rsp), %rcx
 	leaq	.LC0(%rip), %rax
 	movq	%rax, 40(%rsp)
 	call	system__assertions__raise_assert_failure
-.L45:
-	leaq	.LC39(%rip), %rax
+.L47:
+	leaq	.LC42(%rip), %rax
 	movq	%rbp, %rcx
 	movq	%rax, 32(%rsp)
 	leaq	.LC1(%rip), %rax
 	movq	%rax, 40(%rsp)
 	call	system__assertions__raise_assert_failure
-.L38:
-	leaq	.LC35(%rip), %rax
-	jmp	.L37
 .L40:
+	leaq	.LC38(%rip), %rax
+	jmp	.L38
+.L39:
 	leaq	.LC37(%rip), %rax
-	jmp	.L37
+	jmp	.L38
 	.seh_endproc
 	.section .rdata,"dr"
 	.align 8
-.LC41:
-	.ascii "Loop_Invariant failed at gnaural_xml.adb:80"
-.LC42:
-	.ascii "&amp;"
-.LC43:
-	.ascii "&lt;"
 .LC44:
-	.ascii "&gt;"
+	.ascii "Loop_Invariant failed at gnaural_xml.adb:93"
 .LC45:
-	.ascii "&quot;"
+	.ascii "&amp;"
 .LC46:
-	.ascii "&apos;"
+	.ascii "&lt;"
 .LC47:
+	.ascii "&gt;"
+.LC48:
+	.ascii "&quot;"
+.LC49:
+	.ascii "&apos;"
+.LC50:
 	.ascii "&#"
 	.align 8
-.LC48:
-	.ascii "failed postcondition from gnaural_xml.adb:76"
+.LC51:
+	.ascii "failed postcondition from gnaural_xml.adb:89"
 	.align 8
-.LC24:
+.LC25:
 	.long	1
 	.long	6
 	.align 8
-.LC23:
+.LC24:
 	.long	1
 	.long	4
 	.align 8
-.LC22:
+.LC23:
 	.long	1
 	.long	5
 	.align 8
-.LC25:
+.LC26:
 	.long	1
 	.long	2
 	.text
@@ -371,7 +388,7 @@ gnaural_xml__append_natural:
 	.def	gnaural_xml__append_xml_escaped.constprop.0;	.scl	3;	.type	32;	.endef
 	.seh_proc	gnaural_xml__append_xml_escaped.constprop.0
 gnaural_xml__append_xml_escaped.constprop.0:
-.LFB23:
+.LFB28:
 	pushq	%r15
 	.seh_pushreg	%r15
 	pushq	%r14
@@ -403,78 +420,86 @@ gnaural_xml__append_xml_escaped.constprop.0:
 	movslq	(%rax), %rsi
 	movslq	4(%rax), %rdi
 	cmpl	%esi, %edi
-	jl	.L47
+	jl	.L49
 	leaq	-1(%rsi), %r15
-	leaq	.L52(%rip), %rbp
-	leaq	.LC24(%rip), %r14
-	leaq	.LC23(%rip), %r13
+	leaq	.L54(%rip), %rbp
+	leaq	.LC25(%rip), %r14
+	leaq	.LC24(%rip), %r13
 	.p2align 4
 	.p2align 3
-.L48:
+.L50:
 	addq	$1, %r15
 	movq	%r15, %rax
 	subq	%rsi, %rax
 	movzbl	(%r12,%rax), %r9d
 	leal	-34(%r9), %eax
 	cmpb	$28, %al
-	ja	.L50
+	ja	.L52
 	movzbl	%al, %eax
 	movslq	0(%rbp,%rax,4), %rax
 	addq	%rbp, %rax
 	jmp	*%rax
 	.section .rdata,"dr"
 	.align 4
-.L52:
-	.long	.L56-.L52
-	.long	.L50-.L52
-	.long	.L50-.L52
-	.long	.L50-.L52
-	.long	.L55-.L52
-	.long	.L54-.L52
-	.long	.L50-.L52
-	.long	.L50-.L52
-	.long	.L50-.L52
-	.long	.L50-.L52
-	.long	.L50-.L52
-	.long	.L50-.L52
-	.long	.L50-.L52
-	.long	.L50-.L52
-	.long	.L50-.L52
-	.long	.L50-.L52
-	.long	.L50-.L52
-	.long	.L50-.L52
-	.long	.L50-.L52
-	.long	.L50-.L52
-	.long	.L50-.L52
-	.long	.L50-.L52
-	.long	.L50-.L52
-	.long	.L50-.L52
-	.long	.L50-.L52
-	.long	.L50-.L52
-	.long	.L53-.L52
-	.long	.L50-.L52
-	.long	.L51-.L52
+.L54:
+	.long	.L58-.L54
+	.long	.L52-.L54
+	.long	.L52-.L54
+	.long	.L52-.L54
+	.long	.L57-.L54
+	.long	.L56-.L54
+	.long	.L52-.L54
+	.long	.L52-.L54
+	.long	.L52-.L54
+	.long	.L52-.L54
+	.long	.L52-.L54
+	.long	.L52-.L54
+	.long	.L52-.L54
+	.long	.L52-.L54
+	.long	.L52-.L54
+	.long	.L52-.L54
+	.long	.L52-.L54
+	.long	.L52-.L54
+	.long	.L52-.L54
+	.long	.L52-.L54
+	.long	.L52-.L54
+	.long	.L52-.L54
+	.long	.L52-.L54
+	.long	.L52-.L54
+	.long	.L52-.L54
+	.long	.L52-.L54
+	.long	.L55-.L54
+	.long	.L52-.L54
+	.long	.L53-.L54
 	.text
 	.p2align 4,,10
 	.p2align 3
-.L50:
+.L52:
 	movzbl	%r9b, %eax
-	subl	$32, %eax
-	cmpl	$94, %eax
-	jbe	.L63
-	leal	-9(%r9), %eax
-	cmpb	$1, %al
-	jbe	.L63
-	cmpb	$-97, %r9b
-	ja	.L60
+	leal	-32(%rax), %ecx
+	cmpl	$94, %ecx
+	jbe	.L70
+	leal	-9(%r9), %ecx
+	cmpb	$1, %cl
+	jbe	.L70
+	cmpb	$13, %r9b
+	je	.L71
+	addl	$-128, %eax
+	cmpl	$31, %eax
+	ja	.L65
+	leaq	gnaural_xml__cp1252_unicode(%rip), %rax
+	movl	-512(%rax,%r9,4), %r9d
+	testl	%r9d, %r9d
+	jne	.L66
+.L71:
 	cmpq	%rdi, %r15
-	jne	.L48
+	jne	.L50
 	.p2align 4
 	.p2align 3
-.L61:
+.L68:
 	cmpl	$32768, %edx
-	jg	.L66
-.L47:
+	jg	.L75
+.L49:
 	movl	%edx, %eax
 	movaps	80(%rsp), %xmm6
 	nop
@@ -490,24 +515,24 @@ gnaural_xml__append_xml_escaped.constprop.0:
 	ret
 	.p2align 4,,10
 	.p2align 3
-.L51:
+.L53:
 	movaps	%xmm6, 64(%rsp)
-	leaq	.LC44(%rip), %rax
-.L65:
+	leaq	.LC47(%rip), %rax
+.L74:
 	movq	%rax, 48(%rsp)
 	movq	%r13, 56(%rsp)
-.L64:
+.L72:
 	leaq	64(%rsp), %rbx
 	leaq	48(%rsp), %r8
 	movq	%rbx, %rcx
 	call	gnaural_xml__append_str
 	movl	%eax, %edx
-.L57:
+.L59:
 	cmpq	%rdi, %r15
-	je	.L61
+	je	.L68
 	cmpl	$32768, %edx
-	jle	.L48
-	leaq	.LC41(%rip), %rax
+	jle	.L50
+	leaq	.LC44(%rip), %rax
 	movq	%rbx, %rcx
 	movq	%rax, 64(%rsp)
 	leaq	.LC0(%rip), %rax
@@ -515,62 +540,69 @@ gnaural_xml__append_xml_escaped.constprop.0:
 	call	system__assertions__raise_assert_failure
 	.p2align 4,,10
 	.p2align 3
-.L53:
-	movaps	%xmm6, 64(%rsp)
-	leaq	.LC43(%rip), %rax
-	jmp	.L65
-	.p2align 4,,10
-	.p2align 3
-.L54:
-	leaq	.LC46(%rip), %rax
-	movq	%r14, 56(%rsp)
-	movq	%rax, 48(%rsp)
-	movaps	%xmm6, 64(%rsp)
-	jmp	.L64
-	.p2align 4,,10
-	.p2align 3
 .L55:
-	leaq	.LC42(%rip), %rax
 	movaps	%xmm6, 64(%rsp)
-	movq	%rax, 48(%rsp)
-	leaq	.LC22(%rip), %rax
-	movq	%rax, 56(%rsp)
-	jmp	.L64
+	leaq	.LC46(%rip), %rax
+	jmp	.L74
 	.p2align 4,,10
 	.p2align 3
 .L56:
-	leaq	.LC45(%rip), %rax
+	leaq	.LC49(%rip), %rax
 	movq	%r14, 56(%rsp)
 	movq	%rax, 48(%rsp)
 	movaps	%xmm6, 64(%rsp)
-	jmp	.L64
+	jmp	.L72
 	.p2align 4,,10
 	.p2align 3
-.L63:
+.L57:
+	leaq	.LC45(%rip), %rax
+	movaps	%xmm6, 64(%rsp)
+	movq	%rax, 48(%rsp)
+	leaq	.LC23(%rip), %rax
+	movq	%rax, 56(%rsp)
+	jmp	.L72
+	.p2align 4,,10
+	.p2align 3
+.L58:
+	leaq	.LC48(%rip), %rax
+	movq	%r14, 56(%rsp)
+	movq	%rax, 48(%rsp)
+	movaps	%xmm6, 64(%rsp)
+	jmp	.L72
+	.p2align 4,,10
+	.p2align 3
+.L70:
 	leaq	64(%rsp), %rbx
 	movsbl	%r9b, %r8d
 	movaps	%xmm6, 64(%rsp)
 	movq	%rbx, %rcx
 	call	gnaural_xml__append_char
 	movl	%eax, %edx
-	jmp	.L57
+	jmp	.L59
 	.p2align 4,,10
 	.p2align 3
-.L60:
+.L65:
+	cmpb	$-97, %r9b
+	ja	.L67
+	cmpq	%r15, %rdi
+	jne	.L50
+	jmp	.L68
+.L67:
 	leaq	64(%rsp), %rbx
 	leaq	48(%rsp), %r8
-	movb	%r9b, 47(%rsp)
-	leaq	.LC47(%rip), %rax
+	movb	%r9b, 44(%rsp)
+	leaq	.LC50(%rip), %rax
 	movq	%rbx, %rcx
 	movaps	%xmm6, 64(%rsp)
 	movq	%rax, 48(%rsp)
-	leaq	.LC25(%rip), %rax
+	leaq	.LC26(%rip), %rax
 	movq	%rax, 56(%rsp)
 	call	gnaural_xml__append_str
-	movzbl	47(%rsp), %r8d
-	movq	%rbx, %rcx
+	movzbl	44(%rsp), %r8d
 	movaps	%xmm6, 64(%rsp)
+.L73:
 	movl	%eax, %edx
+	movq	%rbx, %rcx
 	call	gnaural_xml__append_natural
 	movl	$59, %r8d
 	movq	%rbx, %rcx
@@ -578,9 +610,23 @@ gnaural_xml__append_xml_escaped.constprop.0:
 	movl	%eax, %edx
 	call	gnaural_xml__append_char
 	movl	%eax, %edx
-	jmp	.L57
+	jmp	.L59
 .L66:
-	leaq	.LC48(%rip), %rax
+	leaq	64(%rsp), %rbx
+	leaq	48(%rsp), %r8
+	movl	%r9d, 44(%rsp)
+	leaq	.LC50(%rip), %rax
+	movq	%rbx, %rcx
+	movaps	%xmm6, 64(%rsp)
+	movq	%rax, 48(%rsp)
+	leaq	.LC26(%rip), %rax
+	movq	%rax, 56(%rsp)
+	call	gnaural_xml__append_str
+	movl	44(%rsp), %r8d
+	movaps	%xmm6, 64(%rsp)
+	jmp	.L73
+.L75:
+	leaq	.LC51(%rip), %rax
 	leaq	64(%rsp), %rcx
 	movq	%rax, 64(%rsp)
 	leaq	.LC1(%rip), %rax
@@ -590,29 +636,29 @@ gnaural_xml__append_xml_escaped.constprop.0:
 	.seh_endproc
 	.section .rdata,"dr"
 	.align 8
-.LC49:
-	.ascii "failed precondition from gnaural_xml.ads:19"
-	.align 8
-.LC50:
-	.ascii "failed precondition from gnaural_xml.ads:20"
-	.align 8
-.LC51:
-	.ascii "failed precondition from gnaural_xml.ads:21"
-	.align 8
 .LC52:
-	.ascii "failed precondition from gnaural_xml.ads:22"
-	.align 8
-.LC53:
-	.ascii "failed precondition from gnaural_xml.ads:23"
-	.align 8
-.LC54:
 	.ascii "failed precondition from gnaural_xml.ads:24"
 	.align 8
+.LC53:
+	.ascii "failed precondition from gnaural_xml.ads:25"
+	.align 8
+.LC54:
+	.ascii "failed precondition from gnaural_xml.ads:26"
+	.align 8
 .LC55:
-	.ascii "Loop_Invariant failed at gnaural_xml.adb:154"
+	.ascii "failed precondition from gnaural_xml.ads:27"
 	.align 8
 .LC56:
-	.ascii "failed postcondition from gnaural_xml.ads:25"
+	.ascii "failed precondition from gnaural_xml.ads:28"
+	.align 8
+.LC57:
+	.ascii "failed precondition from gnaural_xml.ads:29"
+	.align 8
+.LC58:
+	.ascii "Loop_Invariant failed at gnaural_xml.adb:178"
+	.align 8
+.LC59:
+	.ascii "failed postcondition from gnaural_xml.ads:30"
 	.text
 	.align 2
 	.p2align 4
@@ -640,35 +686,35 @@ gnaural_xml__format_scaled:
 	orb	$0, -4096(%rsp)
 	orb	$0, -8192(%rsp)
 	orb	$0, -12288(%rsp)
-	orb	$0, -12360(%rsp)
-	subq	$72, %rsp
-	.seh_stackalloc	72
+	orb	$0, -12376(%rsp)
+	subq	$88, %rsp
+	.seh_stackalloc	88
 	.seh_endprologue
 	movq	(%r8), %rdi
-	movq	8(%r8), %rbp
+	movq	8(%r8), %r12
 	movl	%edx, %r10d
 	cmpl	$1000, %edx
 	setne	%dl
 	cmpl	$10000, %r10d
 	setne	%al
 	testb	%al, %dl
-	jne	.L95
-	cmpl	$1, 0(%rbp)
-	jne	.L96
-	movl	4(%rbp), %eax
+	jne	.L105
+	cmpl	$1, (%r12)
+	jne	.L106
+	movl	4(%r12), %eax
 	cmpl	%r9d, %eax
-	jl	.L97
+	jl	.L107
 	cmpl	$63, %eax
-	jle	.L98
+	jle	.L108
 	movabsq	$-100000000000, %rax
 	cmpq	%rax, %rcx
-	jl	.L99
+	jl	.L109
 	movabsq	$100000000000, %rax
 	cmpq	%rax, %rcx
-	jg	.L100
+	jg	.L110
 	movq	%rcx, %r8
 	movl	%r10d, %r11d
-	movl	$808464432, 60(%rsp)
+	movl	$808464432, 76(%rsp)
 	negq	%r8
 	cmovs	%rcx, %r8
 	xorl	%esi, %esi
@@ -682,31 +728,31 @@ gnaural_xml__format_scaled:
 	cmpl	$1000, %r10d
 	setne	%sil
 	addl	$3, %esi
-	movq	%rdx, %r12
+	movq	%rdx, %rbp
 	movq	%rdx, %rbx
 	testq	%rcx, %rcx
-	js	.L101
-.L76:
+	js	.L111
+.L85:
 	movl	%r9d, %edx
 	movq	%r13, %r8
-	leaq	32(%rsp), %rcx
-	movq	%rdi, 32(%rsp)
-	movq	%rbp, 40(%rsp)
+	leaq	48(%rsp), %rcx
+	movq	%rdi, 48(%rsp)
+	movq	%r12, 56(%rsp)
 	call	gnaural_xml__append_natural
 	movl	%eax, %r9d
-	testq	%r12, %r12
-	jle	.L84
-	movl	%esi, %r8d
-	leaq	60(%rsp), %r12
-	movl	$2, %r10d
+	testq	%rbp, %rbp
+	jle	.L93
+	movl	%esi, %r11d
+	leaq	76(%rsp), %rbp
+	movl	$2, %r8d
 	movabsq	$-3689348814741910323, %r14
-	leaq	59(%rsp,%r8), %rcx
+	leaq	75(%rsp,%r11), %rcx
 	movl	$2147483648, %r13d
-	movl	$4294967295, %r11d
-	subq	%r12, %r10
+	movl	$4294967295, %r10d
+	subq	%rbp, %r8
 	.p2align 4
 	.p2align 3
-.L81:
+.L90:
 	movq	%rbx, %rax
 	mulq	%r14
 	shrq	$3, %rdx
@@ -716,35 +762,39 @@ gnaural_xml__format_scaled:
 	subq	%r15, %rbx
 	movq	%rbx, %rdx
 	leaq	(%rbx,%r13), %rbx
-	cmpq	%rbx, %r11
-	jb	.L102
+	cmpq	%rbx, %r10
+	jb	.L112
 	cmpl	$2147483599, %edx
-	jg	.L103
+	jg	.L113
 	addl	$48, %edx
 	cmpl	$255, %edx
-	ja	.L104
+	ja	.L114
 	movb	%dl, (%rcx)
 	subq	$1, %rcx
 	movq	%rax, %rbx
-	leaq	(%r10,%rcx), %rax
+	leaq	(%r8,%rcx), %rax
 	cmpq	$1, %rax
-	jne	.L81
-	addq	%r12, %r8
+	jne	.L90
+	leaq	(%r11,%rbp), %rax
+	cmpb	$48, -1(%rax)
+	je	.L94
+	jmp	.L91
 	.p2align 4
-	.p2align 4
+	.p2align 4,,10
 	.p2align 3
-.L83:
-	cmpb	$48, -1(%r8)
-	jne	.L82
-	subq	$1, %r8
+.L116:
+	subq	$1, %rax
+	cmpb	$48, -1(%rax)
+	jne	.L115
+.L94:
 	subl	$1, %esi
-	jne	.L83
-.L84:
-	cmpl	%r9d, 4(%rbp)
-	jl	.L105
+	jne	.L116
+.L93:
+	cmpl	%r9d, 4(%r12)
+	jl	.L117
 	movl	%r9d, %eax
 	nop
-	addq	$72, %rsp
+	addq	$88, %rsp
 	popq	%rbx
 	popq	%rsi
 	popq	%rdi
@@ -756,229 +806,228 @@ gnaural_xml__format_scaled:
 	ret
 	.p2align 4,,10
 	.p2align 3
-.L101:
+.L111:
 	movl	%r9d, %edx
 	movl	$45, %r8d
-	leaq	32(%rsp), %rcx
-	movq	%rdi, 32(%rsp)
-	movq	%rbp, 40(%rsp)
+	leaq	48(%rsp), %rcx
+	movq	%rdi, 48(%rsp)
+	movq	%r12, 56(%rsp)
 	call	gnaural_xml__append_char
 	movl	%eax, %r9d
-	jmp	.L76
+	jmp	.L85
 	.p2align 4,,10
 	.p2align 3
-.L82:
+.L115:
+	movl	%esi, %r11d
+.L91:
 	movl	%r9d, %edx
 	movl	$46, %r8d
-	leaq	32(%rsp), %rcx
-	movl	%esi, %ebx
-	movq	%rdi, 32(%rsp)
-	addq	%r12, %rbx
-	movq	%rbp, 40(%rsp)
+	leaq	48(%rsp), %rcx
+	movq	%r11, 40(%rsp)
+	movq	%rdi, 48(%rsp)
+	movq	%r12, 56(%rsp)
 	call	gnaural_xml__append_char
+	movq	40(%rsp), %r11
 	movl	%eax, %r9d
+	leaq	(%r11,%rbp), %rbx
 	.p2align 4
 	.p2align 3
-.L86:
-	cmpl	4(%rbp), %r9d
-	jg	.L106
-	movsbl	(%r12), %r8d
+.L96:
+	cmpl	4(%r12), %r9d
+	jg	.L118
+	movsbl	0(%rbp), %r8d
 	movl	%r9d, %edx
-	leaq	32(%rsp), %rcx
-	addq	$1, %r12
-	movq	%rdi, 32(%rsp)
-	movq	%rbp, 40(%rsp)
+	leaq	48(%rsp), %rcx
+	addq	$1, %rbp
+	movq	%rdi, 48(%rsp)
+	movq	%r12, 56(%rsp)
 	call	gnaural_xml__append_char
 	movl	%eax, %r9d
-	cmpq	%rbx, %r12
-	jne	.L86
-	jmp	.L84
-.L102:
-	movl	$139, %edx
-	leaq	.LC31(%rip), %rcx
-	call	__gnat_rcheck_CE_Overflow_Check
-.L104:
-	movl	$141, %edx
-	leaq	.LC31(%rip), %rcx
+	cmpq	%rbp, %rbx
+	jne	.L96
+	jmp	.L93
+.L114:
+	movl	$164, %edx
+	leaq	.LC33(%rip), %rcx
 	call	__gnat_rcheck_CE_Range_Check
-.L103:
-	movl	$141, %edx
-	leaq	.LC31(%rip), %rcx
+.L113:
+	movl	$164, %edx
+	leaq	.LC33(%rip), %rcx
 	call	__gnat_rcheck_CE_Overflow_Check
-.L106:
-	leaq	.LC55(%rip), %rax
-.L94:
-	movq	%rax, 32(%rsp)
-	leaq	32(%rsp), %rcx
+.L112:
+	movl	$162, %edx
+	leaq	.LC33(%rip), %rcx
+	call	__gnat_rcheck_CE_Overflow_Check
+.L118:
+	leaq	.LC58(%rip), %rax
+.L104:
+	movq	%rax, 48(%rsp)
+	leaq	48(%rsp), %rcx
 	leaq	.LC1(%rip), %rax
-	movq	%rax, 40(%rsp)
+	movq	%rax, 56(%rsp)
 	call	system__assertions__raise_assert_failure
-.L99:
-	leaq	.LC53(%rip), %rax
-.L93:
-	movq	%rax, 32(%rsp)
-	leaq	32(%rsp), %rcx
+.L107:
+	leaq	.LC54(%rip), %rax
+.L103:
+	movq	%rax, 48(%rsp)
+	leaq	48(%rsp), %rcx
 	leaq	.LC0(%rip), %rax
-	movq	%rax, 40(%rsp)
+	movq	%rax, 56(%rsp)
 	call	system__assertions__raise_assert_failure
 .L105:
-	leaq	.LC56(%rip), %rax
-	jmp	.L94
-.L100:
-	leaq	.LC54(%rip), %rax
-	jmp	.L93
-.L98:
 	leaq	.LC52(%rip), %rax
-	jmp	.L93
-.L97:
-	leaq	.LC51(%rip), %rax
-	jmp	.L93
-.L96:
-	leaq	.LC50(%rip), %rax
-	jmp	.L93
-.L95:
-	leaq	.LC49(%rip), %rax
-	jmp	.L93
+	jmp	.L103
+.L110:
+	leaq	.LC57(%rip), %rax
+	jmp	.L103
+.L109:
+	leaq	.LC56(%rip), %rax
+	jmp	.L103
+.L108:
+	leaq	.LC55(%rip), %rax
+	jmp	.L103
+.L117:
+	leaq	.LC59(%rip), %rax
+	jmp	.L104
+.L106:
+	leaq	.LC53(%rip), %rax
+	jmp	.L103
 	.seh_endproc
 	.section .rdata,"dr"
-.LC57:
+.LC60:
 	.ascii "<?xml version=\"1.0\"?>\12"
 	.align 8
-.LC58:
+.LC61:
 	.ascii "<!-- Converted from BrainWave Generator (.bwg) by bwg2gnaural -->\12"
-.LC59:
+.LC62:
 	.ascii "<schedule>\12"
 	.align 8
-.LC60:
+.LC63:
 	.ascii "<gnauralfile_version>1.20101006</gnauralfile_version>\12"
 	.align 8
-.LC61:
+.LC64:
 	.ascii "<gnaural_version>1.0.20110606</gnaural_version>\12"
 	.align 8
-.LC62:
-	.ascii "<date>Converted by bwg2gnaural</date>\12"
-.LC63:
-	.ascii "<title>"
-.LC64:
-	.ascii "Untitled BWG Preset"
 .LC65:
-	.ascii "</title>\12"
+	.ascii "<date>Converted by bwg2gnaural</date>\12"
 .LC66:
+	.ascii "<title>"
+.LC67:
+	.ascii "Untitled BWG Preset"
+.LC68:
+	.ascii "</title>\12"
+.LC69:
 	.ascii "<schedule_description>"
 	.align 8
-.LC67:
+.LC70:
 	.ascii "Converted from BrainWave Generator preset"
-.LC68:
+.LC71:
 	.ascii "</schedule_description>\12"
 	.align 8
-.LC69:
-	.ascii "<author>BrainWave Generator (bwg2gnaural)</author>\12"
-.LC70:
-	.ascii "<totaltime>"
-.LC71:
-	.ascii "</totaltime>\12"
 .LC72:
-	.ascii "<voicecount>"
+	.ascii "<author>BrainWave Generator (bwg2gnaural)</author>\12"
 .LC73:
-	.ascii "</voicecount>\12"
+	.ascii "<totaltime>"
 .LC74:
-	.ascii "<totalentrycount>"
+	.ascii "</totaltime>\12"
 .LC75:
-	.ascii "</totalentrycount>\12"
+	.ascii "<voicecount>"
 .LC76:
-	.ascii "<loops>"
+	.ascii "</voicecount>\12"
 .LC77:
+	.ascii "<totalentrycount>"
+.LC78:
+	.ascii "</totalentrycount>\12"
+.LC79:
+	.ascii "<loops>"
+.LC80:
 	.ascii "</loops>\12"
 	.align 8
-.LC78:
+.LC81:
 	.ascii "<overallvolume_left>1</overallvolume_left>\12"
 	.align 8
-.LC79:
+.LC82:
 	.ascii "<overallvolume_right>1</overallvolume_right>\12"
-.LC80:
+.LC83:
 	.ascii "<stereoswap>0</stereoswap>\12"
-.LC81:
+.LC84:
 	.ascii "<graphview>1</graphview>\12"
-	.align 8
-.LC3:
-	.long	1
-	.long	32768
-	.align 8
-.LC2:
-	.long	1
-	.long	22
-	.align 8
-.LC4:
-	.long	1
-	.long	66
 	.align 8
 .LC5:
 	.long	1
-	.long	11
+	.long	32768
+	.align 8
+.LC4:
+	.long	1
+	.long	22
 	.align 8
 .LC6:
 	.long	1
-	.long	54
+	.long	66
 	.align 8
 .LC7:
 	.long	1
-	.long	48
+	.long	11
 	.align 8
 .LC8:
 	.long	1
-	.long	38
+	.long	54
 	.align 8
 .LC9:
 	.long	1
-	.long	7
-	.align 8
-.LC11:
-	.long	1
-	.long	9
-	.align 8
-.LC13:
-	.long	1
-	.long	24
-	.align 8
-.LC14:
-	.long	1
-	.long	51
-	.align 8
-.LC15:
-	.long	1
-	.long	13
-	.align 8
-.LC16:
-	.long	1
-	.long	12
-	.align 8
-.LC17:
-	.long	1
-	.long	14
-	.align 8
-.LC18:
-	.long	1
-	.long	17
+	.long	48
 	.align 8
 .LC10:
 	.long	1
-	.long	19
+	.long	38
+	.align 8
+.LC11:
+	.long	1
+	.long	7
+	.align 8
+.LC13:
+	.long	1
+	.long	9
+	.align 8
+.LC14:
+	.long	1
+	.long	24
+	.align 8
+.LC15:
+	.long	1
+	.long	51
+	.align 8
+.LC16:
+	.long	1
+	.long	13
+	.align 8
+.LC17:
+	.long	1
+	.long	12
+	.align 8
+.LC18:
+	.long	1
+	.long	14
 	.align 8
 .LC19:
 	.long	1
-	.long	45
-	.align 8
-.LC20:
-	.long	1
-	.long	27
-	.align 8
-.LC21:
-	.long	1
-	.long	25
+	.long	17
 	.align 8
 .LC12:
 	.long	1
-	.long	41
+	.long	19
+	.align 8
+.LC20:
+	.long	1
+	.long	45
+	.align 8
+.LC21:
+	.long	1
+	.long	27
+	.align 8
+.LC22:
+	.long	1
+	.long	25
 	.text
 	.align 2
 	.p2align 4
@@ -1007,60 +1056,34 @@ gnaural_xml__format_schedule_header:
 	leaq	32(%rsp), %r8
 	leaq	48(%rsp), %rcx
 	movq	%rbx, 48(%rsp)
-	leaq	.LC3(%rip), %rdx
-	leaq	.LC57(%rip), %rax
+	leaq	.LC5(%rip), %rdx
+	leaq	.LC60(%rip), %rax
 	movq	%rdx, 56(%rsp)
 	xorl	%edx, %edx
 	movq	%rax, 32(%rsp)
-	leaq	.LC2(%rip), %rax
+	leaq	.LC4(%rip), %rax
 	movq	%rax, 40(%rsp)
 	call	gnaural_xml__append_str
 	cmpl	$32768, %eax
-	ja	.L142
-	leaq	.LC58(%rip), %rcx
-	leaq	.LC3(%rip), %r9
+	ja	.L154
+	leaq	.LC61(%rip), %rcx
+	leaq	.LC5(%rip), %r9
 	movl	%eax, %edx
 	movq	%rbx, 48(%rsp)
 	movq	%rcx, 32(%rsp)
-	leaq	.LC4(%rip), %rcx
-	leaq	32(%rsp), %r8
-	movq	%rcx, 40(%rsp)
-	leaq	48(%rsp), %rcx
-	movq	%r9, 56(%rsp)
-	call	gnaural_xml__append_str
-	cmpl	$32768, %eax
-	ja	.L143
-	leaq	32(%rsp), %r8
-	leaq	48(%rsp), %rcx
-	movq	%rbx, 48(%rsp)
-	leaq	.LC59(%rip), %rdx
-	leaq	.LC3(%rip), %r9
-	movq	%rdx, 32(%rsp)
-	leaq	.LC5(%rip), %rdx
-	movq	%rdx, 40(%rsp)
-	movl	%eax, %edx
-	movq	%r9, 56(%rsp)
-	call	gnaural_xml__append_str
-	cmpl	$32768, %eax
-	ja	.L144
-	leaq	.LC60(%rip), %rdx
-	leaq	32(%rsp), %r8
-	movq	%rbx, 48(%rsp)
 	leaq	.LC6(%rip), %rcx
-	movq	%rdx, 32(%rsp)
-	movl	%eax, %edx
-	leaq	.LC3(%rip), %r9
+	leaq	32(%rsp), %r8
 	movq	%rcx, 40(%rsp)
 	leaq	48(%rsp), %rcx
 	movq	%r9, 56(%rsp)
 	call	gnaural_xml__append_str
 	cmpl	$32768, %eax
-	ja	.L145
+	ja	.L155
 	leaq	32(%rsp), %r8
 	leaq	48(%rsp), %rcx
 	movq	%rbx, 48(%rsp)
-	leaq	.LC61(%rip), %rdx
-	leaq	.LC3(%rip), %r9
+	leaq	.LC62(%rip), %rdx
+	leaq	.LC5(%rip), %r9
 	movq	%rdx, 32(%rsp)
 	leaq	.LC7(%rip), %rdx
 	movq	%rdx, 40(%rsp)
@@ -1068,43 +1091,69 @@ gnaural_xml__format_schedule_header:
 	movq	%r9, 56(%rsp)
 	call	gnaural_xml__append_str
 	cmpl	$32768, %eax
-	ja	.L146
-	leaq	.LC62(%rip), %rdx
+	ja	.L156
+	leaq	.LC63(%rip), %rdx
 	leaq	32(%rsp), %r8
 	movq	%rbx, 48(%rsp)
 	leaq	.LC8(%rip), %rcx
 	movq	%rdx, 32(%rsp)
 	movl	%eax, %edx
-	leaq	.LC3(%rip), %r9
+	leaq	.LC5(%rip), %r9
 	movq	%rcx, 40(%rsp)
 	leaq	48(%rsp), %rcx
 	movq	%r9, 56(%rsp)
 	call	gnaural_xml__append_str
 	cmpl	$32768, %eax
-	ja	.L147
+	ja	.L157
 	leaq	32(%rsp), %r8
 	leaq	48(%rsp), %rcx
 	movq	%rbx, 48(%rsp)
-	leaq	.LC63(%rip), %rdx
-	leaq	.LC3(%rip), %r9
+	leaq	.LC64(%rip), %rdx
+	leaq	.LC5(%rip), %r9
 	movq	%rdx, 32(%rsp)
 	leaq	.LC9(%rip), %rdx
 	movq	%rdx, 40(%rsp)
 	movl	%eax, %edx
 	movq	%r9, 56(%rsp)
 	call	gnaural_xml__append_str
+	cmpl	$32768, %eax
+	ja	.L158
+	leaq	.LC65(%rip), %rdx
+	leaq	32(%rsp), %r8
+	movq	%rbx, 48(%rsp)
+	leaq	.LC10(%rip), %rcx
+	movq	%rdx, 32(%rsp)
+	movl	%eax, %edx
+	leaq	.LC5(%rip), %r9
+	movq	%rcx, 40(%rsp)
+	leaq	48(%rsp), %rcx
+	movq	%r9, 56(%rsp)
+	call	gnaural_xml__append_str
+	cmpl	$32768, %eax
+	ja	.L159
+	leaq	32(%rsp), %r8
+	leaq	48(%rsp), %rcx
+	movq	%rbx, 48(%rsp)
+	leaq	.LC66(%rip), %rdx
+	leaq	.LC5(%rip), %r9
+	movq	%rdx, 32(%rsp)
+	leaq	.LC11(%rip), %rdx
+	movq	%rdx, 40(%rsp)
+	movl	%eax, %edx
+	movq	%r9, 56(%rsp)
+	call	gnaural_xml__append_str
 	movl	%eax, %edx
 	cmpl	$32768, %eax
-	ja	.L148
+	ja	.L160
 	movl	256(%rsi), %eax
 	testl	%eax, %eax
-	jle	.L115
+	jle	.L127
 	cmpl	$255, %eax
-	jg	.L117
+	jg	.L129
 	movl	%eax, 68(%rsp)
 	leaq	32(%rsp), %r8
 	leaq	64(%rsp), %rax
-	leaq	.LC3(%rip), %r9
+	leaq	.LC5(%rip), %r9
 	leaq	48(%rsp), %rcx
 	movq	%rbx, 48(%rsp)
 	movl	$1, 64(%rsp)
@@ -1114,42 +1163,42 @@ gnaural_xml__format_schedule_header:
 	call	gnaural_xml__append_xml_escaped.constprop.0
 	movl	%eax, %edx
 	cmpl	$32768, %eax
-	ja	.L117
-.L118:
+	ja	.L129
+.L130:
 	leaq	32(%rsp), %r8
 	leaq	48(%rsp), %rcx
 	movq	%rbx, 48(%rsp)
-	leaq	.LC65(%rip), %rax
-	leaq	.LC3(%rip), %r9
+	leaq	.LC68(%rip), %rax
+	leaq	.LC5(%rip), %r9
 	movq	%rax, 32(%rsp)
-	leaq	.LC11(%rip), %rax
+	leaq	.LC13(%rip), %rax
 	movq	%r9, 56(%rsp)
 	movq	%rax, 40(%rsp)
 	call	gnaural_xml__append_str
 	cmpl	$32768, %eax
-	ja	.L149
+	ja	.L161
 	leaq	32(%rsp), %r8
 	leaq	48(%rsp), %rcx
 	movq	%rbx, 48(%rsp)
-	leaq	.LC66(%rip), %rdx
-	leaq	.LC3(%rip), %r9
+	leaq	.LC69(%rip), %rdx
+	leaq	.LC5(%rip), %r9
 	movq	%rdx, 32(%rsp)
-	leaq	.LC2(%rip), %rdx
+	leaq	.LC4(%rip), %rdx
 	movq	%rdx, 40(%rsp)
 	movl	%eax, %edx
 	movq	%r9, 56(%rsp)
 	call	gnaural_xml__append_str
 	movl	%eax, %edx
 	cmpl	$32768, %eax
-	ja	.L150
+	ja	.L162
 	movl	4356(%rsi), %eax
 	testl	%eax, %eax
-	jle	.L121
+	jle	.L133
 	cmpl	$4096, %eax
-	jg	.L151
+	jg	.L163
 	leaq	260(%rsi), %rcx
 	movl	%eax, 76(%rsp)
-	leaq	.LC3(%rip), %r9
+	leaq	.LC5(%rip), %r9
 	movq	%rcx, 32(%rsp)
 	leaq	72(%rsp), %rax
 	leaq	32(%rsp), %r8
@@ -1161,38 +1210,38 @@ gnaural_xml__format_schedule_header:
 	call	gnaural_xml__append_xml_escaped.constprop.0
 	movl	%eax, %edx
 	cmpl	$32768, %eax
-	ja	.L152
-.L123:
+	ja	.L164
+.L135:
 	leaq	32(%rsp), %r8
 	leaq	48(%rsp), %rcx
 	movq	%rbx, 48(%rsp)
-	leaq	.LC68(%rip), %rax
-	leaq	.LC3(%rip), %r9
+	leaq	.LC71(%rip), %rax
+	leaq	.LC5(%rip), %r9
 	movq	%rax, 32(%rsp)
-	leaq	.LC13(%rip), %rax
+	leaq	.LC14(%rip), %rax
 	movq	%r9, 56(%rsp)
 	movq	%rax, 40(%rsp)
 	call	gnaural_xml__append_str
 	cmpl	$32768, %eax
-	ja	.L153
+	ja	.L165
 	leaq	32(%rsp), %r8
 	leaq	48(%rsp), %rcx
 	movq	%rbx, 48(%rsp)
-	leaq	.LC69(%rip), %rdx
-	leaq	.LC3(%rip), %r9
+	leaq	.LC72(%rip), %rdx
+	leaq	.LC5(%rip), %r9
 	movq	%rdx, 32(%rsp)
-	leaq	.LC14(%rip), %rdx
+	leaq	.LC15(%rip), %rdx
 	movq	%rdx, 40(%rsp)
 	movl	%eax, %edx
 	movq	%r9, 56(%rsp)
 	call	gnaural_xml__append_str
 	cmpl	$32768, %eax
-	ja	.L154
-	leaq	.LC70(%rip), %rdx
+	ja	.L166
+	leaq	.LC73(%rip), %rdx
 	leaq	32(%rsp), %r8
 	movq	%rbx, 48(%rsp)
-	leaq	.LC5(%rip), %rcx
-	leaq	.LC3(%rip), %r9
+	leaq	.LC7(%rip), %rcx
+	leaq	.LC5(%rip), %r9
 	movq	%rdx, 32(%rsp)
 	movl	%eax, %edx
 	movq	%rcx, 40(%rsp)
@@ -1201,8 +1250,8 @@ gnaural_xml__format_schedule_header:
 	call	gnaural_xml__append_str
 	movl	%eax, %r9d
 	cmpl	$32768, %eax
-	ja	.L155
-	leaq	.LC3(%rip), %rdx
+	ja	.L167
+	leaq	.LC5(%rip), %rdx
 	leaq	48(%rsp), %r8
 	movq	%rbx, 48(%rsp)
 	movq	4360(%rsi), %rcx
@@ -1210,60 +1259,47 @@ gnaural_xml__format_schedule_header:
 	movl	$1000, %edx
 	call	gnaural_xml__format_scaled
 	cmpl	$32768, %eax
-	ja	.L156
+	ja	.L168
 	leaq	32(%rsp), %r8
 	leaq	48(%rsp), %rcx
 	movq	%rbx, 48(%rsp)
-	leaq	.LC71(%rip), %rdx
-	leaq	.LC3(%rip), %r9
+	leaq	.LC74(%rip), %rdx
+	leaq	.LC5(%rip), %r9
 	movq	%rdx, 32(%rsp)
-	leaq	.LC15(%rip), %rdx
+	leaq	.LC16(%rip), %rdx
 	movq	%rdx, 40(%rsp)
 	movl	%eax, %edx
 	movq	%r9, 56(%rsp)
 	call	gnaural_xml__append_str
 	cmpl	$32768, %eax
-	ja	.L157
-	leaq	.LC72(%rip), %rdx
+	ja	.L169
+	leaq	.LC75(%rip), %rdx
 	leaq	32(%rsp), %r8
 	movq	%rbx, 48(%rsp)
-	leaq	.LC16(%rip), %rcx
+	leaq	.LC17(%rip), %rcx
 	movq	%rdx, 32(%rsp)
 	movl	%eax, %edx
-	leaq	.LC3(%rip), %r9
+	leaq	.LC5(%rip), %r9
 	movq	%rcx, 40(%rsp)
 	leaq	48(%rsp), %rcx
 	movq	%r9, 56(%rsp)
 	call	gnaural_xml__append_str
 	cmpl	$32768, %eax
-	ja	.L158
+	ja	.L170
 	movslq	4372(%rsi), %r8
-	leaq	.LC3(%rip), %r9
+	leaq	.LC5(%rip), %r9
 	movl	%eax, %edx
 	leaq	48(%rsp), %rcx
 	movq	%rbx, 48(%rsp)
 	movq	%r9, 56(%rsp)
 	call	gnaural_xml__append_natural
 	cmpl	$32768, %eax
-	ja	.L159
+	ja	.L171
 	leaq	32(%rsp), %r8
 	leaq	48(%rsp), %rcx
 	movq	%rbx, 48(%rsp)
-	leaq	.LC73(%rip), %rdx
-	leaq	.LC3(%rip), %r9
-	movq	%rdx, 32(%rsp)
-	leaq	.LC17(%rip), %rdx
-	movq	%rdx, 40(%rsp)
-	movl	%eax, %edx
-	movq	%r9, 56(%rsp)
-	call	gnaural_xml__append_str
-	cmpl	$32768, %eax
-	ja	.L160
-	leaq	32(%rsp), %r8
-	leaq	48(%rsp), %rcx
-	movq	%rbx, 48(%rsp)
-	leaq	.LC74(%rip), %rdx
-	leaq	.LC3(%rip), %r9
+	leaq	.LC76(%rip), %rdx
+	leaq	.LC5(%rip), %r9
 	movq	%rdx, 32(%rsp)
 	leaq	.LC18(%rip), %rdx
 	movq	%rdx, 40(%rsp)
@@ -1271,66 +1307,79 @@ gnaural_xml__format_schedule_header:
 	movq	%r9, 56(%rsp)
 	call	gnaural_xml__append_str
 	cmpl	$32768, %eax
-	ja	.L161
-	movslq	4376(%rsi), %r8
-	leaq	.LC3(%rip), %r9
-	movl	%eax, %edx
-	leaq	48(%rsp), %rcx
-	movq	%rbx, 48(%rsp)
-	movq	%r9, 56(%rsp)
-	call	gnaural_xml__append_natural
-	cmpl	$32768, %eax
-	ja	.L162
+	ja	.L172
 	leaq	32(%rsp), %r8
 	leaq	48(%rsp), %rcx
 	movq	%rbx, 48(%rsp)
-	leaq	.LC75(%rip), %rdx
-	leaq	.LC3(%rip), %r9
+	leaq	.LC77(%rip), %rdx
+	leaq	.LC5(%rip), %r9
 	movq	%rdx, 32(%rsp)
-	leaq	.LC10(%rip), %rdx
+	leaq	.LC19(%rip), %rdx
 	movq	%rdx, 40(%rsp)
 	movl	%eax, %edx
 	movq	%r9, 56(%rsp)
 	call	gnaural_xml__append_str
 	cmpl	$32768, %eax
-	ja	.L163
-	leaq	.LC76(%rip), %rdx
-	leaq	32(%rsp), %r8
-	movq	%rbx, 48(%rsp)
-	leaq	.LC9(%rip), %rcx
-	movq	%rdx, 32(%rsp)
-	movl	%eax, %edx
-	leaq	.LC3(%rip), %r9
-	movq	%rcx, 40(%rsp)
-	leaq	48(%rsp), %rcx
-	movq	%r9, 56(%rsp)
-	call	gnaural_xml__append_str
-	cmpl	$32768, %eax
-	ja	.L164
-	movslq	4368(%rsi), %r8
-	leaq	.LC3(%rip), %r9
+	ja	.L173
+	movslq	4376(%rsi), %r8
+	leaq	.LC5(%rip), %r9
 	movl	%eax, %edx
 	leaq	48(%rsp), %rcx
 	movq	%rbx, 48(%rsp)
 	movq	%r9, 56(%rsp)
 	call	gnaural_xml__append_natural
 	cmpl	$32768, %eax
-	ja	.L165
-	leaq	.LC77(%rip), %rsi
-	leaq	.LC3(%rip), %r9
+	ja	.L174
+	leaq	32(%rsp), %r8
+	leaq	48(%rsp), %rcx
+	movq	%rbx, 48(%rsp)
+	leaq	.LC78(%rip), %rdx
+	leaq	.LC5(%rip), %r9
+	movq	%rdx, 32(%rsp)
+	leaq	.LC12(%rip), %rdx
+	movq	%rdx, 40(%rsp)
+	movl	%eax, %edx
+	movq	%r9, 56(%rsp)
+	call	gnaural_xml__append_str
+	cmpl	$32768, %eax
+	ja	.L175
+	leaq	.LC79(%rip), %rdx
+	leaq	32(%rsp), %r8
+	movq	%rbx, 48(%rsp)
+	leaq	.LC11(%rip), %rcx
+	movq	%rdx, 32(%rsp)
+	movl	%eax, %edx
+	leaq	.LC5(%rip), %r9
+	movq	%rcx, 40(%rsp)
+	leaq	48(%rsp), %rcx
+	movq	%r9, 56(%rsp)
+	call	gnaural_xml__append_str
+	cmpl	$32768, %eax
+	ja	.L176
+	movslq	4368(%rsi), %r8
+	leaq	.LC5(%rip), %r9
+	movl	%eax, %edx
+	leaq	48(%rsp), %rcx
+	movq	%rbx, 48(%rsp)
+	movq	%r9, 56(%rsp)
+	call	gnaural_xml__append_natural
+	cmpl	$32768, %eax
+	ja	.L177
+	leaq	.LC80(%rip), %rsi
+	leaq	.LC5(%rip), %r9
 	movl	%eax, %edx
 	movq	%rbx, 48(%rsp)
 	movq	%rsi, 32(%rsp)
 	leaq	32(%rsp), %r8
-	leaq	.LC11(%rip), %rsi
+	leaq	.LC13(%rip), %rsi
 	leaq	48(%rsp), %rcx
 	movq	%r9, 56(%rsp)
 	movq	%rsi, 40(%rsp)
 	call	gnaural_xml__append_str
 	cmpl	$32768, %eax
-	ja	.L166
-	leaq	.LC78(%rip), %rsi
-	leaq	.LC3(%rip), %r9
+	ja	.L178
+	leaq	.LC81(%rip), %rsi
+	leaq	.LC5(%rip), %r9
 	movl	%eax, %edx
 	movq	%rbx, 48(%rsp)
 	movq	%rsi, 32(%rsp)
@@ -1341,47 +1390,47 @@ gnaural_xml__format_schedule_header:
 	movq	%rsi, 40(%rsp)
 	call	gnaural_xml__append_str
 	cmpl	$32768, %eax
-	ja	.L167
-	leaq	.LC79(%rip), %rsi
-	leaq	.LC3(%rip), %r9
+	ja	.L179
+	leaq	.LC82(%rip), %rsi
+	leaq	.LC5(%rip), %r9
 	movl	%eax, %edx
 	movq	%rbx, 48(%rsp)
 	movq	%rsi, 32(%rsp)
 	leaq	32(%rsp), %r8
-	leaq	.LC19(%rip), %rsi
+	leaq	.LC20(%rip), %rsi
 	leaq	48(%rsp), %rcx
 	movq	%r9, 56(%rsp)
 	movq	%rsi, 40(%rsp)
 	call	gnaural_xml__append_str
 	cmpl	$32768, %eax
-	ja	.L168
-	leaq	.LC80(%rip), %rsi
-	leaq	.LC3(%rip), %r9
+	ja	.L180
+	leaq	.LC83(%rip), %rsi
+	leaq	.LC5(%rip), %r9
 	movl	%eax, %edx
 	movq	%rbx, 48(%rsp)
 	movq	%rsi, 32(%rsp)
 	leaq	48(%rsp), %rcx
-	leaq	.LC20(%rip), %rsi
+	leaq	.LC21(%rip), %rsi
 	leaq	32(%rsp), %r8
 	movq	%r9, 56(%rsp)
 	movq	%rsi, 40(%rsp)
 	call	gnaural_xml__append_str
 	movl	%eax, %ecx
 	cmpl	$32768, %eax
-	ja	.L169
-	leaq	.LC3(%rip), %rdx
+	ja	.L181
+	leaq	.LC5(%rip), %rdx
 	leaq	32(%rsp), %r8
 	movq	%rbx, 48(%rsp)
-	leaq	.LC81(%rip), %rax
+	leaq	.LC84(%rip), %rax
 	movq	%rdx, 56(%rsp)
 	movl	%ecx, %edx
 	leaq	48(%rsp), %rcx
 	movq	%rax, 32(%rsp)
-	leaq	.LC21(%rip), %rax
+	leaq	.LC22(%rip), %rax
 	movq	%rax, 40(%rsp)
 	call	gnaural_xml__append_str
 	cmpl	$32768, %eax
-	ja	.L170
+	ja	.L182
 	nop
 	addq	$88, %rsp
 	popq	%rbx
@@ -1389,31 +1438,12 @@ gnaural_xml__format_schedule_header:
 	ret
 	.p2align 4,,10
 	.p2align 3
-.L115:
-	leaq	32(%rsp), %r8
-	leaq	48(%rsp), %rcx
-	movq	%rbx, 48(%rsp)
-	leaq	.LC64(%rip), %rax
-	leaq	.LC3(%rip), %r9
-	movq	%rax, 32(%rsp)
-	leaq	.LC10(%rip), %rax
-	movq	%r9, 56(%rsp)
-	movq	%rax, 40(%rsp)
-	call	gnaural_xml__append_str
-	movl	%eax, %edx
-	cmpl	$32768, %eax
-	jbe	.L118
-	movl	$181, %edx
-	leaq	.LC31(%rip), %rcx
-	call	__gnat_rcheck_CE_Range_Check
-	.p2align 4,,10
-	.p2align 3
-.L121:
+.L127:
 	leaq	32(%rsp), %r8
 	leaq	48(%rsp), %rcx
 	movq	%rbx, 48(%rsp)
 	leaq	.LC67(%rip), %rax
-	leaq	.LC3(%rip), %r9
+	leaq	.LC5(%rip), %r9
 	movq	%rax, 32(%rsp)
 	leaq	.LC12(%rip), %rax
 	movq	%r9, 56(%rsp)
@@ -1421,178 +1451,197 @@ gnaural_xml__format_schedule_header:
 	call	gnaural_xml__append_str
 	movl	%eax, %edx
 	cmpl	$32768, %eax
-	jbe	.L123
-	movl	$190, %edx
-	leaq	.LC31(%rip), %rcx
+	jbe	.L130
+	movl	$205, %edx
+	leaq	.LC33(%rip), %rcx
 	call	__gnat_rcheck_CE_Range_Check
-.L117:
-	movl	$179, %edx
-	leaq	.LC31(%rip), %rcx
-	call	__gnat_rcheck_CE_Range_Check
-.L167:
-	movl	$212, %edx
-	leaq	.LC31(%rip), %rcx
-	call	__gnat_rcheck_CE_Range_Check
-.L166:
-	movl	$210, %edx
-	leaq	.LC31(%rip), %rcx
-	call	__gnat_rcheck_CE_Range_Check
-.L165:
-	movl	$209, %edx
-	leaq	.LC31(%rip), %rcx
-	call	__gnat_rcheck_CE_Range_Check
-.L164:
-	movl	$208, %edx
-	leaq	.LC31(%rip), %rcx
-	call	__gnat_rcheck_CE_Range_Check
-.L163:
-	movl	$206, %edx
-	leaq	.LC31(%rip), %rcx
-	call	__gnat_rcheck_CE_Range_Check
-.L147:
-	movl	$175, %edx
-	leaq	.LC31(%rip), %rcx
-	call	__gnat_rcheck_CE_Range_Check
-.L146:
-	movl	$174, %edx
-	leaq	.LC31(%rip), %rcx
-	call	__gnat_rcheck_CE_Range_Check
-.L143:
-	movl	$171, %edx
-	leaq	.LC31(%rip), %rcx
-	call	__gnat_rcheck_CE_Range_Check
-.L142:
-	movl	$170, %edx
-	leaq	.LC31(%rip), %rcx
-	call	__gnat_rcheck_CE_Range_Check
-.L170:
-	movl	$215, %edx
-	leaq	.LC31(%rip), %rcx
-	call	__gnat_rcheck_CE_Range_Check
-.L169:
+	.p2align 4,,10
+	.p2align 3
+.L133:
+	leaq	32(%rsp), %r8
+	leaq	48(%rsp), %rcx
+	movq	%rbx, 48(%rsp)
+	leaq	.LC70(%rip), %rax
+	leaq	.LC5(%rip), %r9
+	movq	%rax, 32(%rsp)
+	leaq	.LC3(%rip), %rax
+	movq	%r9, 56(%rsp)
+	movq	%rax, 40(%rsp)
+	call	gnaural_xml__append_str
+	movl	%eax, %edx
+	cmpl	$32768, %eax
+	jbe	.L135
 	movl	$214, %edx
-	leaq	.LC31(%rip), %rcx
+	leaq	.LC33(%rip), %rcx
 	call	__gnat_rcheck_CE_Range_Check
-.L145:
-	movl	$173, %edx
-	leaq	.LC31(%rip), %rcx
+.L129:
+	movl	$203, %edx
+	leaq	.LC33(%rip), %rcx
 	call	__gnat_rcheck_CE_Range_Check
-.L168:
-	movl	$213, %edx
-	leaq	.LC31(%rip), %rcx
+.L179:
+	movl	$236, %edx
+	leaq	.LC33(%rip), %rcx
 	call	__gnat_rcheck_CE_Range_Check
-.L155:
-	movl	$196, %edx
-	leaq	.LC31(%rip), %rcx
+.L178:
+	movl	$234, %edx
+	leaq	.LC33(%rip), %rcx
 	call	__gnat_rcheck_CE_Range_Check
-.L149:
-	movl	$183, %edx
-	leaq	.LC31(%rip), %rcx
+.L177:
+	movl	$233, %edx
+	leaq	.LC33(%rip), %rcx
+	call	__gnat_rcheck_CE_Range_Check
+.L176:
+	movl	$232, %edx
+	leaq	.LC33(%rip), %rcx
+	call	__gnat_rcheck_CE_Range_Check
+.L175:
+	movl	$230, %edx
+	leaq	.LC33(%rip), %rcx
 	call	__gnat_rcheck_CE_Range_Check
 .L159:
-	movl	$201, %edx
-	leaq	.LC31(%rip), %rcx
+	movl	$199, %edx
+	leaq	.LC33(%rip), %rcx
 	call	__gnat_rcheck_CE_Range_Check
 .L158:
-	movl	$200, %edx
-	leaq	.LC31(%rip), %rcx
-	call	__gnat_rcheck_CE_Range_Check
-.L157:
 	movl	$198, %edx
-	leaq	.LC31(%rip), %rcx
+	leaq	.LC33(%rip), %rcx
 	call	__gnat_rcheck_CE_Range_Check
-.L156:
-	movl	$197, %edx
-	leaq	.LC31(%rip), %rcx
-	call	__gnat_rcheck_CE_Range_Check
-.L144:
-	movl	$172, %edx
-	leaq	.LC31(%rip), %rcx
-	call	__gnat_rcheck_CE_Range_Check
-.L148:
-	movl	$177, %edx
-	leaq	.LC31(%rip), %rcx
-	call	__gnat_rcheck_CE_Range_Check
-.L150:
-	movl	$185, %edx
-	leaq	.LC31(%rip), %rcx
+.L155:
+	movl	$195, %edx
+	leaq	.LC33(%rip), %rcx
 	call	__gnat_rcheck_CE_Range_Check
 .L154:
 	movl	$194, %edx
-	leaq	.LC31(%rip), %rcx
+	leaq	.LC33(%rip), %rcx
 	call	__gnat_rcheck_CE_Range_Check
-.L153:
-	movl	$192, %edx
-	leaq	.LC31(%rip), %rcx
+.L182:
+	movl	$239, %edx
+	leaq	.LC33(%rip), %rcx
 	call	__gnat_rcheck_CE_Range_Check
-.L162:
-	movl	$205, %edx
-	leaq	.LC31(%rip), %rcx
+.L181:
+	movl	$238, %edx
+	leaq	.LC33(%rip), %rcx
+	call	__gnat_rcheck_CE_Range_Check
+.L157:
+	movl	$197, %edx
+	leaq	.LC33(%rip), %rcx
+	call	__gnat_rcheck_CE_Range_Check
+.L180:
+	movl	$237, %edx
+	leaq	.LC33(%rip), %rcx
+	call	__gnat_rcheck_CE_Range_Check
+.L167:
+	movl	$220, %edx
+	leaq	.LC33(%rip), %rcx
 	call	__gnat_rcheck_CE_Range_Check
 .L161:
-	movl	$204, %edx
-	leaq	.LC31(%rip), %rcx
+	movl	$207, %edx
+	leaq	.LC33(%rip), %rcx
+	call	__gnat_rcheck_CE_Range_Check
+.L171:
+	movl	$225, %edx
+	leaq	.LC33(%rip), %rcx
+	call	__gnat_rcheck_CE_Range_Check
+.L170:
+	movl	$224, %edx
+	leaq	.LC33(%rip), %rcx
+	call	__gnat_rcheck_CE_Range_Check
+.L169:
+	movl	$222, %edx
+	leaq	.LC33(%rip), %rcx
+	call	__gnat_rcheck_CE_Range_Check
+.L168:
+	movl	$221, %edx
+	leaq	.LC33(%rip), %rcx
+	call	__gnat_rcheck_CE_Range_Check
+.L156:
+	movl	$196, %edx
+	leaq	.LC33(%rip), %rcx
 	call	__gnat_rcheck_CE_Range_Check
 .L160:
-	movl	$202, %edx
-	leaq	.LC31(%rip), %rcx
+	movl	$201, %edx
+	leaq	.LC33(%rip), %rcx
 	call	__gnat_rcheck_CE_Range_Check
-.L152:
-	movl	$187, %edx
-	leaq	.LC31(%rip), %rcx
+.L162:
+	movl	$209, %edx
+	leaq	.LC33(%rip), %rcx
 	call	__gnat_rcheck_CE_Range_Check
-.L151:
-	movl	$188, %edx
-	leaq	.LC31(%rip), %rcx
+.L166:
+	movl	$218, %edx
+	leaq	.LC33(%rip), %rcx
+	call	__gnat_rcheck_CE_Range_Check
+.L165:
+	movl	$216, %edx
+	leaq	.LC33(%rip), %rcx
+	call	__gnat_rcheck_CE_Range_Check
+.L174:
+	movl	$229, %edx
+	leaq	.LC33(%rip), %rcx
+	call	__gnat_rcheck_CE_Range_Check
+.L173:
+	movl	$228, %edx
+	leaq	.LC33(%rip), %rcx
+	call	__gnat_rcheck_CE_Range_Check
+.L172:
+	movl	$226, %edx
+	leaq	.LC33(%rip), %rcx
+	call	__gnat_rcheck_CE_Range_Check
+.L164:
+	movl	$211, %edx
+	leaq	.LC33(%rip), %rcx
+	call	__gnat_rcheck_CE_Range_Check
+.L163:
+	movl	$212, %edx
+	leaq	.LC33(%rip), %rcx
 	call	__gnat_rcheck_CE_Range_Check
 	nop
 	.seh_endproc
 	.section .rdata,"dr"
-.LC82:
-	.ascii "<voice>\12"
-.LC83:
-	.ascii "<description>"
-.LC84:
-	.ascii "Voice"
 .LC85:
-	.ascii "</description>\12"
+	.ascii "<voice>\12"
 .LC86:
-	.ascii "<id>"
+	.ascii "<description>"
 .LC87:
-	.ascii "</id>\12"
+	.ascii "Voice"
 .LC88:
-	.ascii "<type>"
+	.ascii "</description>\12"
 .LC89:
+	.ascii "<id>"
+.LC90:
+	.ascii "</id>\12"
+.LC91:
+	.ascii "<type>"
+.LC92:
 	.ascii "bwg_types.ads"
 	.space 1
-.LC90:
-	.ascii "</type>\12"
-.LC91:
-	.ascii "<voice_state>"
-.LC92:
-	.ascii "</voice_state>\12"
 .LC93:
-	.ascii "<voice_hide>0</voice_hide>\12"
+	.ascii "</type>\12"
 .LC94:
-	.ascii "<voice_mute>0</voice_mute>\12"
+	.ascii "<voice_state>"
 .LC95:
-	.ascii "<voice_mono>0</voice_mono>\12"
+	.ascii "</voice_state>\12"
 .LC96:
-	.ascii "<entrycount>"
+	.ascii "<voice_hide>0</voice_hide>\12"
 .LC97:
-	.ascii "</entrycount>\12"
+	.ascii "<voice_mute>0</voice_mute>\12"
 .LC98:
+	.ascii "<voice_mono>0</voice_mono>\12"
+.LC99:
+	.ascii "<entrycount>"
+.LC100:
+	.ascii "</entrycount>\12"
+.LC101:
 	.ascii "<entries>\12"
-	.align 8
-.LC26:
-	.long	1
-	.long	8
 	.align 8
 .LC27:
 	.long	1
-	.long	15
+	.long	8
 	.align 8
 .LC28:
+	.long	1
+	.long	15
+	.align 8
+.LC29:
 	.long	1
 	.long	10
 	.text
@@ -1623,22 +1672,22 @@ gnaural_xml__format_voice_header:
 	leaq	32(%rsp), %r8
 	leaq	48(%rsp), %rcx
 	movq	%rbx, 48(%rsp)
-	leaq	.LC3(%rip), %rdx
-	leaq	.LC82(%rip), %rax
+	leaq	.LC5(%rip), %rdx
+	leaq	.LC85(%rip), %rax
 	movq	%rdx, 56(%rsp)
 	xorl	%edx, %edx
 	movq	%rax, 32(%rsp)
-	leaq	.LC26(%rip), %rax
+	leaq	.LC27(%rip), %rax
 	movq	%rax, 40(%rsp)
 	call	gnaural_xml__append_str
 	cmpl	$32768, %eax
-	ja	.L200
-	leaq	.LC83(%rip), %rcx
-	leaq	.LC3(%rip), %r9
+	ja	.L212
+	leaq	.LC86(%rip), %rcx
+	leaq	.LC5(%rip), %r9
 	movl	%eax, %edx
 	movq	%rbx, 48(%rsp)
 	movq	%rcx, 32(%rsp)
-	leaq	.LC15(%rip), %rcx
+	leaq	.LC16(%rip), %rcx
 	leaq	32(%rsp), %r8
 	movq	%rcx, 40(%rsp)
 	leaq	48(%rsp), %rcx
@@ -1646,15 +1695,15 @@ gnaural_xml__format_voice_header:
 	call	gnaural_xml__append_str
 	movl	%eax, %edx
 	cmpl	$32768, %eax
-	ja	.L201
+	ja	.L213
 	movl	264(%rsi), %eax
 	testl	%eax, %eax
-	jle	.L174
+	jle	.L186
 	cmpl	$255, %eax
-	jg	.L176
+	jg	.L188
 	leaq	8(%rsi), %rcx
 	movl	%eax, 76(%rsp)
-	leaq	.LC3(%rip), %r9
+	leaq	.LC5(%rip), %r9
 	movq	%rcx, 32(%rsp)
 	leaq	72(%rsp), %rax
 	leaq	32(%rsp), %r8
@@ -1666,115 +1715,115 @@ gnaural_xml__format_voice_header:
 	call	gnaural_xml__append_xml_escaped.constprop.0
 	movl	%eax, %edx
 	cmpl	$32768, %eax
-	ja	.L176
-.L177:
+	ja	.L188
+.L189:
 	leaq	32(%rsp), %r8
 	leaq	48(%rsp), %rcx
 	movq	%rbx, 48(%rsp)
-	leaq	.LC85(%rip), %rax
-	leaq	.LC3(%rip), %r9
+	leaq	.LC88(%rip), %rax
+	leaq	.LC5(%rip), %r9
 	movq	%rax, 32(%rsp)
-	leaq	.LC27(%rip), %rax
+	leaq	.LC28(%rip), %rax
 	movq	%r9, 56(%rsp)
 	movq	%rax, 40(%rsp)
 	call	gnaural_xml__append_str
 	cmpl	$32768, %eax
-	ja	.L202
+	ja	.L214
 	leaq	32(%rsp), %r8
 	leaq	48(%rsp), %rcx
 	movq	%rbx, 48(%rsp)
-	leaq	.LC86(%rip), %rdx
-	leaq	.LC3(%rip), %r9
+	leaq	.LC89(%rip), %rdx
+	leaq	.LC5(%rip), %r9
 	movq	%rdx, 32(%rsp)
-	leaq	.LC23(%rip), %rdx
+	leaq	.LC24(%rip), %rdx
 	movq	%rdx, 40(%rsp)
 	movl	%eax, %edx
 	movq	%r9, 56(%rsp)
 	call	gnaural_xml__append_str
 	cmpl	$32768, %eax
-	ja	.L203
+	ja	.L215
 	movslq	(%rsi), %r8
 	movl	%eax, %edx
 	leaq	48(%rsp), %rcx
 	movq	%rbx, 48(%rsp)
-	leaq	.LC3(%rip), %r9
+	leaq	.LC5(%rip), %r9
 	movq	%r9, 56(%rsp)
 	call	gnaural_xml__append_natural
 	cmpl	$32768, %eax
-	ja	.L204
+	ja	.L216
 	leaq	32(%rsp), %r8
 	leaq	48(%rsp), %rcx
 	movq	%rbx, 48(%rsp)
-	leaq	.LC87(%rip), %rdx
-	leaq	.LC3(%rip), %r9
+	leaq	.LC90(%rip), %rdx
+	leaq	.LC5(%rip), %r9
 	movq	%rdx, 32(%rsp)
-	leaq	.LC24(%rip), %rdx
+	leaq	.LC25(%rip), %rdx
 	movq	%rdx, 40(%rsp)
 	movl	%eax, %edx
 	movq	%r9, 56(%rsp)
 	call	gnaural_xml__append_str
 	cmpl	$32768, %eax
-	ja	.L205
+	ja	.L217
 	leaq	32(%rsp), %r8
 	leaq	48(%rsp), %rcx
 	movq	%rbx, 48(%rsp)
-	leaq	.LC88(%rip), %rdx
-	leaq	.LC3(%rip), %r9
+	leaq	.LC91(%rip), %rdx
+	leaq	.LC5(%rip), %r9
 	movq	%rdx, 32(%rsp)
-	leaq	.LC24(%rip), %rdx
+	leaq	.LC25(%rip), %rdx
 	movq	%rdx, 40(%rsp)
 	movl	%eax, %edx
 	movq	%r9, 56(%rsp)
 	call	gnaural_xml__append_str
 	movl	%eax, %edx
 	cmpl	$32768, %eax
-	ja	.L206
+	ja	.L218
 	movzbl	4(%rsi), %eax
 	cmpb	$2, %al
-	ja	.L207
+	ja	.L219
 	xorl	%r8d, %r8d
 	testb	%al, %al
-	je	.L184
+	je	.L196
 	xorl	%r8d, %r8d
 	cmpb	$1, %al
 	setne	%r8b
 	addq	$1, %r8
-.L184:
-	leaq	.LC3(%rip), %r11
+.L196:
+	leaq	.LC5(%rip), %r11
 	leaq	48(%rsp), %rcx
 	movq	%rbx, 48(%rsp)
 	movq	%r11, 56(%rsp)
 	call	gnaural_xml__append_natural
 	cmpl	$32768, %eax
-	ja	.L208
+	ja	.L220
 	leaq	32(%rsp), %r8
 	leaq	48(%rsp), %rcx
 	movq	%rbx, 48(%rsp)
-	leaq	.LC90(%rip), %rdx
-	leaq	.LC3(%rip), %r9
+	leaq	.LC93(%rip), %rdx
+	leaq	.LC5(%rip), %r9
 	movq	%rdx, 32(%rsp)
-	leaq	.LC26(%rip), %rdx
+	leaq	.LC27(%rip), %rdx
 	movq	%rdx, 40(%rsp)
 	movl	%eax, %edx
 	movq	%r9, 56(%rsp)
 	call	gnaural_xml__append_str
 	cmpl	$32768, %eax
-	ja	.L209
-	leaq	.LC91(%rip), %rdx
+	ja	.L221
+	leaq	.LC94(%rip), %rdx
 	leaq	32(%rsp), %r8
 	movq	%rbx, 48(%rsp)
-	leaq	.LC15(%rip), %rcx
+	leaq	.LC16(%rip), %rcx
 	movq	%rdx, 32(%rsp)
 	movl	%eax, %edx
-	leaq	.LC3(%rip), %r9
+	leaq	.LC5(%rip), %r9
 	movq	%rcx, 40(%rsp)
 	leaq	48(%rsp), %rcx
 	movq	%r9, 56(%rsp)
 	call	gnaural_xml__append_str
 	cmpl	$32768, %eax
-	ja	.L210
+	ja	.L222
 	movl	(%rsi), %edx
-	leaq	.LC3(%rip), %r9
+	leaq	.LC5(%rip), %r9
 	leaq	48(%rsp), %rcx
 	movq	%rbx, 48(%rsp)
 	movq	%r9, 56(%rsp)
@@ -1784,108 +1833,108 @@ gnaural_xml__format_voice_header:
 	movzbl	%r8b, %r8d
 	call	gnaural_xml__append_natural
 	cmpl	$32768, %eax
-	ja	.L211
-	leaq	32(%rsp), %r8
-	leaq	48(%rsp), %rcx
-	movq	%rbx, 48(%rsp)
-	leaq	.LC92(%rip), %rdx
-	leaq	.LC3(%rip), %r9
-	movq	%rdx, 32(%rsp)
-	leaq	.LC27(%rip), %rdx
-	movq	%rdx, 40(%rsp)
-	movl	%eax, %edx
-	movq	%r9, 56(%rsp)
-	call	gnaural_xml__append_str
-	cmpl	$32768, %eax
-	ja	.L212
-	leaq	32(%rsp), %r8
-	leaq	48(%rsp), %rcx
-	movq	%rbx, 48(%rsp)
-	leaq	.LC93(%rip), %rdx
-	leaq	.LC3(%rip), %r9
-	movq	%rdx, 32(%rsp)
-	leaq	.LC20(%rip), %rdx
-	movq	%rdx, 40(%rsp)
-	movl	%eax, %edx
-	movq	%r9, 56(%rsp)
-	call	gnaural_xml__append_str
-	cmpl	$32768, %eax
-	ja	.L213
-	leaq	.LC94(%rip), %rdx
-	leaq	32(%rsp), %r8
-	movq	%rbx, 48(%rsp)
-	leaq	.LC20(%rip), %rcx
-	movq	%rdx, 32(%rsp)
-	movl	%eax, %edx
-	leaq	.LC3(%rip), %r9
-	movq	%rcx, 40(%rsp)
-	leaq	48(%rsp), %rcx
-	movq	%r9, 56(%rsp)
-	call	gnaural_xml__append_str
-	cmpl	$32768, %eax
-	ja	.L214
+	ja	.L223
 	leaq	32(%rsp), %r8
 	leaq	48(%rsp), %rcx
 	movq	%rbx, 48(%rsp)
 	leaq	.LC95(%rip), %rdx
-	leaq	.LC3(%rip), %r9
+	leaq	.LC5(%rip), %r9
 	movq	%rdx, 32(%rsp)
-	leaq	.LC20(%rip), %rdx
+	leaq	.LC28(%rip), %rdx
 	movq	%rdx, 40(%rsp)
 	movl	%eax, %edx
 	movq	%r9, 56(%rsp)
 	call	gnaural_xml__append_str
 	cmpl	$32768, %eax
-	ja	.L215
+	ja	.L224
+	leaq	32(%rsp), %r8
+	leaq	48(%rsp), %rcx
+	movq	%rbx, 48(%rsp)
 	leaq	.LC96(%rip), %rdx
+	leaq	.LC5(%rip), %r9
+	movq	%rdx, 32(%rsp)
+	leaq	.LC21(%rip), %rdx
+	movq	%rdx, 40(%rsp)
+	movl	%eax, %edx
+	movq	%r9, 56(%rsp)
+	call	gnaural_xml__append_str
+	cmpl	$32768, %eax
+	ja	.L225
+	leaq	.LC97(%rip), %rdx
 	leaq	32(%rsp), %r8
 	movq	%rbx, 48(%rsp)
-	leaq	.LC16(%rip), %rcx
+	leaq	.LC21(%rip), %rcx
 	movq	%rdx, 32(%rsp)
 	movl	%eax, %edx
-	leaq	.LC3(%rip), %r9
+	leaq	.LC5(%rip), %r9
 	movq	%rcx, 40(%rsp)
 	leaq	48(%rsp), %rcx
 	movq	%r9, 56(%rsp)
 	call	gnaural_xml__append_str
 	cmpl	$32768, %eax
-	ja	.L216
+	ja	.L226
+	leaq	32(%rsp), %r8
+	leaq	48(%rsp), %rcx
+	movq	%rbx, 48(%rsp)
+	leaq	.LC98(%rip), %rdx
+	leaq	.LC5(%rip), %r9
+	movq	%rdx, 32(%rsp)
+	leaq	.LC21(%rip), %rdx
+	movq	%rdx, 40(%rsp)
+	movl	%eax, %edx
+	movq	%r9, 56(%rsp)
+	call	gnaural_xml__append_str
+	cmpl	$32768, %eax
+	ja	.L227
+	leaq	.LC99(%rip), %rdx
+	leaq	32(%rsp), %r8
+	movq	%rbx, 48(%rsp)
+	leaq	.LC17(%rip), %rcx
+	movq	%rdx, 32(%rsp)
+	movl	%eax, %edx
+	leaq	.LC5(%rip), %r9
+	movq	%rcx, 40(%rsp)
+	leaq	48(%rsp), %rcx
+	movq	%r9, 56(%rsp)
+	call	gnaural_xml__append_str
+	cmpl	$32768, %eax
+	ja	.L228
 	movslq	268(%rsi), %r8
-	leaq	.LC3(%rip), %r9
+	leaq	.LC5(%rip), %r9
 	movl	%eax, %edx
 	leaq	48(%rsp), %rcx
 	movq	%rbx, 48(%rsp)
 	movq	%r9, 56(%rsp)
 	call	gnaural_xml__append_natural
 	cmpl	$32768, %eax
-	ja	.L217
-	leaq	.LC97(%rip), %rsi
-	leaq	.LC3(%rip), %r9
+	ja	.L229
+	leaq	.LC100(%rip), %rsi
+	leaq	.LC5(%rip), %r9
 	movl	%eax, %edx
 	movq	%rbx, 48(%rsp)
 	movq	%rsi, 32(%rsp)
 	leaq	48(%rsp), %rcx
-	leaq	.LC17(%rip), %rsi
+	leaq	.LC18(%rip), %rsi
 	leaq	32(%rsp), %r8
 	movq	%r9, 56(%rsp)
 	movq	%rsi, 40(%rsp)
 	call	gnaural_xml__append_str
 	movl	%eax, %ecx
 	cmpl	$32768, %eax
-	ja	.L218
-	leaq	.LC3(%rip), %rdx
+	ja	.L230
+	leaq	.LC5(%rip), %rdx
 	leaq	32(%rsp), %r8
 	movq	%rbx, 48(%rsp)
-	leaq	.LC98(%rip), %rax
+	leaq	.LC101(%rip), %rax
 	movq	%rdx, 56(%rsp)
 	movl	%ecx, %edx
 	leaq	48(%rsp), %rcx
 	movq	%rax, 32(%rsp)
-	leaq	.LC28(%rip), %rax
+	leaq	.LC29(%rip), %rax
 	movq	%rax, 40(%rsp)
 	call	gnaural_xml__append_str
 	cmpl	$32768, %eax
-	ja	.L219
+	ja	.L231
 	nop
 	addq	$88, %rsp
 	popq	%rbx
@@ -1893,126 +1942,130 @@ gnaural_xml__format_voice_header:
 	ret
 	.p2align 4,,10
 	.p2align 3
-.L174:
+.L186:
 	leaq	32(%rsp), %r8
 	leaq	48(%rsp), %rcx
 	movq	%rbx, 48(%rsp)
-	leaq	.LC84(%rip), %rax
-	leaq	.LC3(%rip), %r9
+	leaq	.LC87(%rip), %rax
+	leaq	.LC5(%rip), %r9
 	movq	%rax, 32(%rsp)
-	leaq	.LC22(%rip), %rax
+	leaq	.LC23(%rip), %rax
 	movq	%r9, 56(%rsp)
 	movq	%rax, 40(%rsp)
 	call	gnaural_xml__append_str
 	movl	%eax, %edx
 	cmpl	$32768, %eax
-	jbe	.L177
-	movl	$232, %edx
-	leaq	.LC31(%rip), %rcx
+	jbe	.L189
+	movl	$256, %edx
+	leaq	.LC33(%rip), %rcx
 	call	__gnat_rcheck_CE_Range_Check
-.L176:
-	movl	$230, %edx
-	leaq	.LC31(%rip), %rcx
-	call	__gnat_rcheck_CE_Range_Check
-.L208:
-	movl	$241, %edx
-	leaq	.LC31(%rip), %rcx
-	call	__gnat_rcheck_CE_Range_Check
-.L207:
-	movl	$186, %edx
-	leaq	.LC89(%rip), %rcx
-	call	__gnat_rcheck_CE_Invalid_Data
-.L206:
-	movl	$240, %edx
-	leaq	.LC31(%rip), %rcx
-	call	__gnat_rcheck_CE_Range_Check
-.L205:
-	movl	$238, %edx
-	leaq	.LC31(%rip), %rcx
-	call	__gnat_rcheck_CE_Range_Check
-.L203:
-	movl	$236, %edx
-	leaq	.LC31(%rip), %rcx
-	call	__gnat_rcheck_CE_Range_Check
-.L210:
-	movl	$244, %edx
-	leaq	.LC31(%rip), %rcx
-	call	__gnat_rcheck_CE_Range_Check
-.L212:
-	movl	$246, %edx
-	leaq	.LC31(%rip), %rcx
-	call	__gnat_rcheck_CE_Range_Check
-.L211:
-	movl	$245, %edx
-	leaq	.LC31(%rip), %rcx
-	call	__gnat_rcheck_CE_Range_Check
-.L218:
+.L188:
 	movl	$254, %edx
-	leaq	.LC31(%rip), %rcx
+	leaq	.LC33(%rip), %rcx
 	call	__gnat_rcheck_CE_Range_Check
-.L200:
-	movl	$227, %edx
-	leaq	.LC31(%rip), %rcx
-	call	__gnat_rcheck_CE_Range_Check
-.L209:
-	movl	$242, %edx
-	leaq	.LC31(%rip), %rcx
-	call	__gnat_rcheck_CE_Range_Check
-.L213:
-	movl	$248, %edx
-	leaq	.LC31(%rip), %rcx
-	call	__gnat_rcheck_CE_Range_Check
-.L216:
-	movl	$252, %edx
-	leaq	.LC31(%rip), %rcx
-	call	__gnat_rcheck_CE_Range_Check
-.L215:
-	movl	$250, %edx
-	leaq	.LC31(%rip), %rcx
-	call	__gnat_rcheck_CE_Range_Check
-.L214:
-	movl	$249, %edx
-	leaq	.LC31(%rip), %rcx
-	call	__gnat_rcheck_CE_Range_Check
-.L217:
-	movl	$253, %edx
-	leaq	.LC31(%rip), %rcx
-	call	__gnat_rcheck_CE_Range_Check
-.L201:
-	movl	$228, %edx
-	leaq	.LC31(%rip), %rcx
-	call	__gnat_rcheck_CE_Range_Check
-.L202:
-	movl	$234, %edx
-	leaq	.LC31(%rip), %rcx
-	call	__gnat_rcheck_CE_Range_Check
-.L204:
-	movl	$237, %edx
-	leaq	.LC31(%rip), %rcx
+.L220:
+	movl	$265, %edx
+	leaq	.LC33(%rip), %rcx
 	call	__gnat_rcheck_CE_Range_Check
 .L219:
-	movl	$256, %edx
-	leaq	.LC31(%rip), %rcx
+	movl	$191, %edx
+	leaq	.LC92(%rip), %rcx
+	call	__gnat_rcheck_CE_Invalid_Data
+.L218:
+	movl	$264, %edx
+	leaq	.LC33(%rip), %rcx
+	call	__gnat_rcheck_CE_Range_Check
+.L217:
+	movl	$262, %edx
+	leaq	.LC33(%rip), %rcx
+	call	__gnat_rcheck_CE_Range_Check
+.L215:
+	movl	$260, %edx
+	leaq	.LC33(%rip), %rcx
+	call	__gnat_rcheck_CE_Range_Check
+.L222:
+	movl	$268, %edx
+	leaq	.LC33(%rip), %rcx
+	call	__gnat_rcheck_CE_Range_Check
+.L224:
+	movl	$270, %edx
+	leaq	.LC33(%rip), %rcx
+	call	__gnat_rcheck_CE_Range_Check
+.L223:
+	movl	$269, %edx
+	leaq	.LC33(%rip), %rcx
+	call	__gnat_rcheck_CE_Range_Check
+.L230:
+	movl	$278, %edx
+	leaq	.LC33(%rip), %rcx
+	call	__gnat_rcheck_CE_Range_Check
+.L212:
+	movl	$251, %edx
+	leaq	.LC33(%rip), %rcx
+	call	__gnat_rcheck_CE_Range_Check
+.L221:
+	movl	$266, %edx
+	leaq	.LC33(%rip), %rcx
+	call	__gnat_rcheck_CE_Range_Check
+.L225:
+	movl	$272, %edx
+	leaq	.LC33(%rip), %rcx
+	call	__gnat_rcheck_CE_Range_Check
+.L228:
+	movl	$276, %edx
+	leaq	.LC33(%rip), %rcx
+	call	__gnat_rcheck_CE_Range_Check
+.L227:
+	movl	$274, %edx
+	leaq	.LC33(%rip), %rcx
+	call	__gnat_rcheck_CE_Range_Check
+.L226:
+	movl	$273, %edx
+	leaq	.LC33(%rip), %rcx
+	call	__gnat_rcheck_CE_Range_Check
+.L229:
+	movl	$277, %edx
+	leaq	.LC33(%rip), %rcx
+	call	__gnat_rcheck_CE_Range_Check
+.L213:
+	movl	$252, %edx
+	leaq	.LC33(%rip), %rcx
+	call	__gnat_rcheck_CE_Range_Check
+.L214:
+	movl	$258, %edx
+	leaq	.LC33(%rip), %rcx
+	call	__gnat_rcheck_CE_Range_Check
+.L216:
+	movl	$261, %edx
+	leaq	.LC33(%rip), %rcx
+	call	__gnat_rcheck_CE_Range_Check
+.L231:
+	movl	$280, %edx
+	leaq	.LC33(%rip), %rcx
 	call	__gnat_rcheck_CE_Range_Check
 	nop
 	.seh_endproc
 	.section .rdata,"dr"
-.LC99:
-	.ascii "<entry parent=\""
-.LC100:
-	.ascii "\" duration=\""
-.LC101:
-	.ascii "\" volume_left=\""
-.LC102:
-	.ascii "\" volume_right=\""
 .LC103:
-	.ascii "\" beatfreq=\""
+	.ascii "<entry parent=\""
 .LC104:
-	.ascii "\" basefreq=\""
+	.ascii "\" duration=\""
 .LC105:
+	.ascii "\" volume_left=\""
+.LC106:
+	.ascii "\" volume_right=\""
+.LC107:
+	.ascii "\" beatfreq=\""
+.LC108:
+	.ascii "\" basefreq=\""
+.LC109:
 	.ascii "\" state=\"0\"/>\12"
 	.align 8
-.LC29:
+.LC30:
+	.long	1
+	.long	256
+	.align 8
+.LC31:
 	.long	1
 	.long	16
 	.text
@@ -2036,230 +2089,260 @@ gnaural_xml__format_entry:
 	subq	$64, %rsp
 	.seh_stackalloc	64
 	.seh_endprologue
-	movq	%r8, %rbx
-	movl	%ecx, %edi
-	movl	$32768, %r8d
+	movl	$538976288, %eax
+	movd	%eax, %xmm0
+	leaq	.LC103(%rip), %rax
+	pshufd	$0, %xmm0, %xmm0
 	movq	%rdx, %rsi
-	movq	%rbx, %rcx
-	movl	$32, %edx
-	call	memset
-	leaq	32(%rsp), %r8
+	leaq	.LC30(%rip), %rdx
+	movups	%xmm0, (%r8)
+	movl	%ecx, %edi
+	movups	%xmm0, 16(%r8)
+	movq	%r8, %rbx
 	leaq	48(%rsp), %rcx
-	movq	%rbx, 48(%rsp)
-	leaq	.LC3(%rip), %rdx
-	leaq	.LC99(%rip), %rax
+	movups	%xmm0, 32(%r8)
+	movups	%xmm0, 48(%r8)
+	movups	%xmm0, 64(%r8)
+	movups	%xmm0, 80(%r8)
+	movups	%xmm0, 96(%r8)
+	movups	%xmm0, 112(%r8)
+	movups	%xmm0, 128(%r8)
+	movups	%xmm0, 144(%r8)
+	movups	%xmm0, 160(%r8)
+	movups	%xmm0, 176(%r8)
+	movups	%xmm0, 192(%r8)
+	movups	%xmm0, 208(%r8)
+	movups	%xmm0, 224(%r8)
+	movups	%xmm0, 240(%r8)
+	movq	%r8, 48(%rsp)
+	leaq	32(%rsp), %r8
 	movq	%rdx, 56(%rsp)
 	xorl	%edx, %edx
 	movq	%rax, 32(%rsp)
-	leaq	.LC27(%rip), %rax
+	leaq	.LC28(%rip), %rax
 	movq	%rax, 40(%rsp)
 	call	gnaural_xml__append_str
-	cmpl	$32768, %eax
-	ja	.L234
+	cmpl	$256, %eax
+	ja	.L246
 	movslq	%edi, %r8
 	movl	%eax, %edx
 	leaq	48(%rsp), %rcx
 	movq	%rbx, 48(%rsp)
-	leaq	.LC3(%rip), %r9
+	leaq	.LC30(%rip), %r9
 	movq	%r9, 56(%rsp)
 	call	gnaural_xml__append_natural
-	cmpl	$32768, %eax
-	ja	.L235
-	leaq	.LC100(%rip), %rdi
-	leaq	.LC3(%rip), %r9
+	cmpl	$256, %eax
+	ja	.L247
+	leaq	.LC104(%rip), %rdi
+	leaq	.LC30(%rip), %r9
 	movl	%eax, %edx
 	movq	%rbx, 48(%rsp)
 	movq	%rdi, 32(%rsp)
 	leaq	32(%rsp), %r8
-	leaq	.LC16(%rip), %rdi
+	leaq	.LC17(%rip), %rdi
 	leaq	48(%rsp), %rcx
 	movq	%r9, 56(%rsp)
 	movq	%rdi, 40(%rsp)
 	call	gnaural_xml__append_str
 	movl	%eax, %r9d
-	cmpl	$32768, %eax
-	ja	.L236
-	leaq	.LC3(%rip), %rdx
+	cmpl	$256, %eax
+	ja	.L248
+	leaq	.LC30(%rip), %rdx
 	movq	(%rsi), %rcx
 	leaq	48(%rsp), %r8
 	movq	%rbx, 48(%rsp)
 	movq	%rdx, 56(%rsp)
 	movl	$1000, %edx
 	call	gnaural_xml__format_scaled
-	cmpl	$32768, %eax
-	ja	.L237
-	leaq	.LC101(%rip), %rdi
-	leaq	.LC3(%rip), %r9
+	cmpl	$256, %eax
+	ja	.L249
+	leaq	.LC105(%rip), %rdi
+	leaq	.LC30(%rip), %r9
 	movl	%eax, %edx
 	movq	%rbx, 48(%rsp)
 	movq	%rdi, 32(%rsp)
 	leaq	32(%rsp), %r8
-	leaq	.LC27(%rip), %rdi
+	leaq	.LC28(%rip), %rdi
 	leaq	48(%rsp), %rcx
 	movq	%r9, 56(%rsp)
 	movq	%rdi, 40(%rsp)
 	call	gnaural_xml__append_str
 	movl	%eax, %r9d
-	cmpl	$32768, %eax
-	ja	.L238
-	leaq	.LC3(%rip), %rdx
+	cmpl	$256, %eax
+	ja	.L250
+	leaq	.LC30(%rip), %rdx
 	movslq	8(%rsi), %rcx
 	leaq	48(%rsp), %r8
 	movq	%rbx, 48(%rsp)
 	movq	%rdx, 56(%rsp)
 	movl	$10000, %edx
 	call	gnaural_xml__format_scaled
-	cmpl	$32768, %eax
-	ja	.L239
-	leaq	.LC102(%rip), %rdi
-	leaq	.LC3(%rip), %r9
+	cmpl	$256, %eax
+	ja	.L251
+	leaq	.LC106(%rip), %rdi
+	leaq	.LC30(%rip), %r9
 	movl	%eax, %edx
 	movq	%rbx, 48(%rsp)
 	movq	%rdi, 32(%rsp)
 	leaq	32(%rsp), %r8
-	leaq	.LC29(%rip), %rdi
+	leaq	.LC31(%rip), %rdi
 	leaq	48(%rsp), %rcx
 	movq	%r9, 56(%rsp)
 	movq	%rdi, 40(%rsp)
 	call	gnaural_xml__append_str
 	movl	%eax, %r9d
-	cmpl	$32768, %eax
-	ja	.L240
-	leaq	.LC3(%rip), %rdx
+	cmpl	$256, %eax
+	ja	.L252
+	leaq	.LC30(%rip), %rdx
 	movslq	12(%rsi), %rcx
 	leaq	48(%rsp), %r8
 	movq	%rbx, 48(%rsp)
 	movq	%rdx, 56(%rsp)
 	movl	$10000, %edx
 	call	gnaural_xml__format_scaled
-	cmpl	$32768, %eax
-	ja	.L241
-	leaq	.LC103(%rip), %rdi
-	leaq	.LC3(%rip), %r9
+	cmpl	$256, %eax
+	ja	.L253
+	leaq	.LC107(%rip), %rdi
+	leaq	.LC30(%rip), %r9
 	movl	%eax, %edx
 	movq	%rbx, 48(%rsp)
 	movq	%rdi, 32(%rsp)
 	leaq	32(%rsp), %r8
-	leaq	.LC16(%rip), %rdi
+	leaq	.LC17(%rip), %rdi
 	leaq	48(%rsp), %rcx
 	movq	%r9, 56(%rsp)
 	movq	%rdi, 40(%rsp)
 	call	gnaural_xml__append_str
 	movl	%eax, %r9d
-	cmpl	$32768, %eax
-	ja	.L242
-	leaq	.LC3(%rip), %rdx
+	cmpl	$256, %eax
+	ja	.L254
+	leaq	.LC30(%rip), %rdx
 	movq	16(%rsi), %rcx
 	leaq	48(%rsp), %r8
 	movq	%rbx, 48(%rsp)
 	movq	%rdx, 56(%rsp)
 	movl	$1000, %edx
 	call	gnaural_xml__format_scaled
-	cmpl	$32768, %eax
-	ja	.L243
+	cmpl	$256, %eax
+	ja	.L255
 	leaq	32(%rsp), %r8
 	leaq	48(%rsp), %rcx
 	movq	%rbx, 48(%rsp)
-	leaq	.LC104(%rip), %rdx
-	leaq	.LC3(%rip), %r9
+	leaq	.LC108(%rip), %rdx
+	leaq	.LC30(%rip), %r9
 	movq	%rdx, 32(%rsp)
-	leaq	.LC16(%rip), %rdi
+	leaq	.LC17(%rip), %rdi
 	movl	%eax, %edx
 	movq	%r9, 56(%rsp)
 	movq	%rdi, 40(%rsp)
 	call	gnaural_xml__append_str
 	movl	%eax, %r9d
-	cmpl	$32768, %eax
-	ja	.L244
-	leaq	.LC3(%rip), %rdx
+	cmpl	$256, %eax
+	ja	.L256
+	leaq	.LC30(%rip), %rdx
 	movq	24(%rsi), %rcx
 	leaq	48(%rsp), %r8
 	movq	%rbx, 48(%rsp)
 	movq	%rdx, 56(%rsp)
 	movl	$1000, %edx
 	call	gnaural_xml__format_scaled
-	cmpl	$32768, %eax
-	ja	.L245
-	leaq	.LC105(%rip), %rsi
-	leaq	.LC3(%rip), %r9
+	cmpl	$256, %eax
+	ja	.L257
+	leaq	.LC109(%rip), %rsi
+	leaq	.LC30(%rip), %r9
 	movl	%eax, %edx
 	movq	%rbx, 48(%rsp)
 	movq	%rsi, 32(%rsp)
 	leaq	32(%rsp), %r8
-	leaq	.LC17(%rip), %rsi
+	leaq	.LC18(%rip), %rsi
 	leaq	48(%rsp), %rcx
 	movq	%r9, 56(%rsp)
 	movq	%rsi, 40(%rsp)
 	call	gnaural_xml__append_str
-	cmpl	$32768, %eax
-	ja	.L246
+	cmpl	$256, %eax
+	ja	.L258
 	nop
 	addq	$64, %rsp
 	popq	%rbx
 	popq	%rsi
 	popq	%rdi
 	ret
-.L234:
-	movl	$269, %edx
-	leaq	.LC31(%rip), %rcx
-	call	__gnat_rcheck_CE_Range_Check
 .L246:
-	movl	$281, %edx
-	leaq	.LC31(%rip), %rcx
+	movl	$293, %edx
+	leaq	.LC33(%rip), %rcx
 	call	__gnat_rcheck_CE_Range_Check
-.L245:
-	movl	$280, %edx
-	leaq	.LC31(%rip), %rcx
+.L258:
+	movl	$305, %edx
+	leaq	.LC33(%rip), %rcx
 	call	__gnat_rcheck_CE_Range_Check
-.L244:
-	movl	$279, %edx
-	leaq	.LC31(%rip), %rcx
+.L257:
+	movl	$304, %edx
+	leaq	.LC33(%rip), %rcx
 	call	__gnat_rcheck_CE_Range_Check
-.L243:
-	movl	$278, %edx
-	leaq	.LC31(%rip), %rcx
+.L256:
+	movl	$303, %edx
+	leaq	.LC33(%rip), %rcx
 	call	__gnat_rcheck_CE_Range_Check
-.L242:
-	movl	$277, %edx
-	leaq	.LC31(%rip), %rcx
+.L255:
+	movl	$302, %edx
+	leaq	.LC33(%rip), %rcx
 	call	__gnat_rcheck_CE_Range_Check
-.L241:
-	movl	$276, %edx
-	leaq	.LC31(%rip), %rcx
+.L254:
+	movl	$301, %edx
+	leaq	.LC33(%rip), %rcx
 	call	__gnat_rcheck_CE_Range_Check
-.L240:
-	movl	$275, %edx
-	leaq	.LC31(%rip), %rcx
+.L253:
+	movl	$300, %edx
+	leaq	.LC33(%rip), %rcx
 	call	__gnat_rcheck_CE_Range_Check
-.L239:
-	movl	$274, %edx
-	leaq	.LC31(%rip), %rcx
+.L252:
+	movl	$299, %edx
+	leaq	.LC33(%rip), %rcx
 	call	__gnat_rcheck_CE_Range_Check
-.L238:
-	movl	$273, %edx
-	leaq	.LC31(%rip), %rcx
+.L251:
+	movl	$298, %edx
+	leaq	.LC33(%rip), %rcx
 	call	__gnat_rcheck_CE_Range_Check
-.L237:
-	movl	$272, %edx
-	leaq	.LC31(%rip), %rcx
+.L250:
+	movl	$297, %edx
+	leaq	.LC33(%rip), %rcx
 	call	__gnat_rcheck_CE_Range_Check
-.L236:
-	movl	$271, %edx
-	leaq	.LC31(%rip), %rcx
+.L249:
+	movl	$296, %edx
+	leaq	.LC33(%rip), %rcx
 	call	__gnat_rcheck_CE_Range_Check
-.L235:
-	movl	$270, %edx
-	leaq	.LC31(%rip), %rcx
+.L248:
+	movl	$295, %edx
+	leaq	.LC33(%rip), %rcx
+	call	__gnat_rcheck_CE_Range_Check
+.L247:
+	movl	$294, %edx
+	leaq	.LC33(%rip), %rcx
 	call	__gnat_rcheck_CE_Range_Check
 	nop
 	.seh_endproc
+	.section .rdata,"dr"
+	.align 8
+.LC111:
+	.ascii "Loop_Invariant failed at gnaural_xml.adb:378"
+	.align 8
+.LC112:
+	.ascii "Loop_Variant failed at gnaural_xml.adb:379"
+	.align 8
+.LC113:
+	.ascii "failed postcondition from gnaural_xml.ads:61"
+	.align 8
+.LC2:
+	.long	1
+	.long	42
+	.text
 	.align 2
 	.p2align 4
 	.globl	gnaural_xml__sanitize_filename
 	.def	gnaural_xml__sanitize_filename;	.scl	2;	.type	32;	.endef
 	.seh_proc	gnaural_xml__sanitize_filename
 gnaural_xml__sanitize_filename:
-.LFB15:
+.LFB16:
 	pushq	%rsi
 	.seh_pushreg	%rsi
 	pushq	%rbx
@@ -2267,9 +2350,9 @@ gnaural_xml__sanitize_filename:
 	orb	$0, -4096(%rsp)
 	orb	$0, -8192(%rsp)
 	orb	$0, -12288(%rsp)
-	orb	$0, -12328(%rsp)
-	subq	$40, %rsp
-	.seh_stackalloc	40
+	orb	$0, -12344(%rsp)
+	subq	$56, %rsp
+	.seh_stackalloc	56
 	.seh_endprologue
 	movl	$538976288, %esi
 	movd	%esi, %xmm0
@@ -2295,160 +2378,350 @@ gnaural_xml__sanitize_filename:
 	movups	%xmm0, 239(%rdx)
 	movl	256(%rcx), %r10d
 	cmpl	$255, %r10d
-	ja	.L292
+	ja	.L341
 	testl	%r10d, %r10d
-	je	.L249
+	je	.L261
 	addq	%rcx, %r10
-	xorl	%r11d, %r11d
+	xorl	%ebx, %ebx
 	xorl	%ecx, %ecx
-	movl	$1, %ebx
+	movl	$1, %r11d
 	movabsq	$1196268649979897, %rsi
-	jmp	.L262
+	jmp	.L274
 	.p2align 4,,10
 	.p2align 3
-.L296:
+.L345:
 	cmpb	$44, %dl
-	jle	.L251
+	jle	.L263
 	leal	-45(%rdx), %r9d
 	btq	%r9, %rsi
-	jnc	.L251
-.L252:
-	cmpl	$255, %ecx
-	je	.L257
+	jnc	.L263
+.L264:
+	cmpl	$100, %ecx
+	je	.L266
 	leal	1(%rcx), %r9d
 	cmpl	$255, %r9d
-	ja	.L293
+	ja	.L342
 	cmpl	$254, %ecx
-	ja	.L294
+	ja	.L343
 	movl	%r9d, %ecx
 	cmpb	$95, %dl
-	movl	$1, %r11d
+	movl	$1, %ebx
 	movb	%dl, -1(%r8,%rcx)
-	sete	%bl
+	sete	%r11b
 	movl	%r9d, %ecx
-.L257:
+.L266:
 	addq	$1, %rax
-	cmpq	%r10, %rax
-	je	.L295
-.L262:
+	cmpq	%rax, %r10
+	je	.L344
+.L274:
 	movzbl	(%rax), %edx
 	cmpb	$95, %dl
-	jle	.L296
+	jle	.L345
 	leal	-97(%rdx), %r9d
 	cmpb	$25, %r9b
-	jbe	.L252
-.L251:
-	testb	%bl, %bl
-	jne	.L257
-	cmpl	$255, %ecx
-	je	.L257
+	jbe	.L264
+.L263:
+	testb	%r11b, %r11b
+	jne	.L266
+	cmpl	$100, %ecx
+	je	.L266
 	leal	1(%rcx), %edx
 	cmpl	$255, %edx
-	ja	.L297
+	ja	.L346
 	cmpl	$254, %ecx
-	ja	.L298
+	ja	.L347
 	movl	%edx, %ecx
 	addq	$1, %rax
-	movl	$1, %r11d
 	movl	$1, %ebx
+	movl	$1, %r11d
 	movb	$95, -1(%r8,%rcx)
 	movl	%edx, %ecx
-	cmpq	%r10, %rax
-	jne	.L262
+	cmpq	%rax, %r10
+	jne	.L274
 	.p2align 4
 	.p2align 3
-.L295:
-	testb	%r11b, %r11b
-	je	.L249
+.L344:
+	testb	%bl, %bl
+	je	.L261
 	movl	%ecx, 256(%r8)
 	testl	%ecx, %ecx
-	jle	.L263
+	jle	.L275
 	leal	-1(%rcx), %edx
-	movl	%ecx, %eax
-	xorl	%r9d, %r9d
-	jmp	.L268
-	.p2align 4,,10
-	.p2align 3
-.L266:
-	subq	$1, %rax
-	movl	%edx, %ecx
-	leal	-1(%rdx), %edx
-	testl	%eax, %eax
-	jle	.L299
-	movl	%r11d, %r9d
-.L268:
 	cmpl	$254, %edx
-	ja	.L300
+	ja	.L301
+	movl	%ecx, %eax
 	cmpb	$95, -1(%r8,%rax)
-	je	.L266
-	testb	%r9b, %r9b
-	je	.L247
-	movl	%ecx, 256(%r8)
-	nop
-	addq	$40, %rsp
-	popq	%rbx
-	popq	%rsi
-	ret
-	.p2align 4,,10
-	.p2align 3
-.L299:
-	movl	%ecx, 256(%r8)
-.L263:
-	testl	%ecx, %ecx
-	jne	.L247
-	.p2align 4
-	.p2align 3
-.L249:
+	jne	.L303
+	cmpl	$100, %ecx
+	jg	.L302
+	subq	$1, %rax
+	movl	%edx, %r10d
+	testl	%eax, %eax
+	jle	.L279
+.L350:
+	subl	$1, %edx
+	cmpl	$254, %edx
+	ja	.L280
+	movl	%eax, %r9d
+	cmpb	$95, -1(%r8,%rax)
+	jne	.L281
+	cmpl	$100, %eax
+	jg	.L348
+	cmpl	%eax, %ecx
+	jle	.L349
+	movl	%eax, %ecx
+	subq	$1, %rax
+	movl	%edx, %r10d
+	testl	%eax, %eax
+	jg	.L350
+.L279:
+	movl	%edx, 256(%r8)
+	testl	%edx, %edx
+	jne	.L305
+.L261:
 	movl	$29797, %eax
 	movl	$1936028272, (%r8)
 	movw	%ax, 4(%r8)
 	movl	$6, 256(%r8)
-.L247:
+.L259:
 	nop
-	addq	$40, %rsp
+	addq	$56, %rsp
 	popq	%rbx
 	popq	%rsi
 	ret
-.L300:
-	testb	%r9b, %r9b
-	je	.L265
-	movl	%ecx, 256(%r8)
-.L265:
-	movl	$318, %edx
-	leaq	.LC31(%rip), %rcx
-	call	__gnat_rcheck_CE_Index_Check
-.L293:
-	testb	%r11b, %r11b
-	je	.L255
-	movl	%ecx, 256(%r8)
-.L255:
-	movl	$304, %edx
-	leaq	.LC31(%rip), %rcx
-	call	__gnat_rcheck_CE_Range_Check
+	.p2align 4,,10
+	.p2align 3
+.L281:
+	movl	%r10d, 256(%r8)
+.L277:
+	leal	-3(%r9), %eax
+	cmpl	$1, %eax
+	jbe	.L286
 .L294:
+	movl	256(%r8), %eax
+	subl	$1, %eax
+	cmpl	$99, %eax
+	jbe	.L259
+.L284:
+	leaq	.LC113(%rip), %rax
+	jmp	.L340
+	.p2align 4,,10
+	.p2align 3
+.L286:
+	cmpl	$3, %r9d
+	je	.L351
+	movzbl	(%r8), %ecx
+	movzbl	3(%r8), %ebx
+	leal	-97(%rcx), %edx
+	leal	-32(%rcx), %eax
+	cmpb	$26, %dl
+	movzbl	1(%r8), %edx
+	cmovb	%eax, %ecx
+	leal	-97(%rdx), %r10d
+	leal	-32(%rdx), %eax
+	cmpb	$26, %r10b
+	cmovb	%eax, %edx
+	movzbl	2(%r8), %eax
+	leal	-97(%rax), %r11d
+	leal	-32(%rax), %r10d
+	cmpb	$26, %r11b
+	cmovb	%r10d, %eax
+	leal	-49(%rbx), %r10d
+	cmpb	$8, %r10b
+	ja	.L294
+	cmpb	$67, %cl
+	sete	%r11b
+	cmpb	$79, %dl
+	sete	%r10b
+	testb	%r10b, %r11b
+	je	.L299
+	cmpb	$77, %al
+	jne	.L294
+.L293:
+	movl	%r9d, %eax
+	leal	6(%r9), %edx
+	leaq	6(%r8,%rax), %rax
+	.p2align 5
+	.p2align 4
+	.p2align 3
+.L300:
+	movzbl	-7(%rax), %ecx
+	subl	$1, %edx
+	subq	$1, %rax
+	movb	%cl, 1(%rax)
+	cmpl	$6, %edx
+	jne	.L300
+	addl	$7, %r9d
+	movl	$1936028272, (%r8)
+	movl	%r9d, 256(%r8)
+	movl	$1601463667, 3(%r8)
+	jmp	.L259
+.L351:
+	movzbl	(%r8), %eax
+	leal	-97(%rax), %ecx
+	leal	-32(%rax), %edx
+	cmpb	$26, %cl
+	movzbl	1(%r8), %ecx
+	cmovb	%edx, %eax
+	leal	-97(%rcx), %r10d
+	leal	-32(%rcx), %edx
+	cmpb	$26, %r10b
+	cmovb	%edx, %ecx
+	movzbl	2(%r8), %edx
+	leal	-97(%rdx), %r11d
+	leal	-32(%rdx), %r10d
+	cmpb	$26, %r11b
+	cmovb	%r10d, %edx
+	cmpb	$67, %al
+	sete	%r11b
+	cmpb	$79, %cl
+	sete	%r10b
+	testb	%r10b, %r11b
+	jne	.L291
+	cmpb	$80, %al
+	sete	%r11b
+	cmpb	$82, %cl
+	sete	%r10b
+	testb	%r10b, %r11b
+	jne	.L291
+	cmpb	$85, %cl
+	sete	%cl
+	cmpb	$65, %al
+	sete	%r10b
+	testb	%cl, %r10b
+	jne	.L352
+	cmpb	$78, %al
+	sete	%al
+	andl	%ecx, %eax
+	cmpb	$76, %dl
+	sete	%dl
+	testb	%dl, %al
+	je	.L294
+	jmp	.L293
+	.p2align 4,,10
+	.p2align 3
+.L291:
+	cmpb	$78, %dl
+	jne	.L294
+	jmp	.L293
+.L303:
+	movl	%ecx, %r9d
+	jmp	.L277
+.L352:
+	cmpb	$88, %dl
+	jne	.L294
+	jmp	.L293
+.L299:
+	cmpb	$76, %cl
+	sete	%cl
+	cmpb	$80, %dl
+	sete	%dl
+	andl	%ecx, %edx
+	cmpb	$84, %al
+	sete	%al
+	testb	%al, %dl
+	je	.L294
+	jmp	.L293
+.L348:
+	movl	%r10d, 256(%r8)
+.L302:
+	leaq	.LC111(%rip), %rax
+.L340:
+	movq	%rax, 32(%rsp)
+	leaq	32(%rsp), %rcx
+	leaq	.LC1(%rip), %rax
+	movq	%rax, 40(%rsp)
+	call	system__assertions__raise_assert_failure
+.L280:
 	movl	$0, 256(%r8)
-	movl	$305, %edx
-	leaq	.LC31(%rip), %rcx
+.L301:
+	movl	$377, %edx
+	leaq	.LC33(%rip), %rcx
 	call	__gnat_rcheck_CE_Index_Check
-.L297:
-	testb	%r11b, %r11b
-	je	.L260
+.L349:
+	movl	%r10d, 256(%r8)
+	leaq	.LC112(%rip), %rax
+	leaq	32(%rsp), %rcx
+	movq	%rax, 32(%rsp)
+	leaq	.LC2(%rip), %rax
+	movq	%rax, 40(%rsp)
+	call	system__assertions__raise_assert_failure
+.L346:
+	testb	%bl, %bl
+	je	.L272
 	movl	%ecx, 256(%r8)
-.L260:
-	movl	$310, %edx
-	leaq	.LC31(%rip), %rcx
+.L272:
+	movl	$369, %edx
+	leaq	.LC33(%rip), %rcx
 	call	__gnat_rcheck_CE_Range_Check
-.L298:
+.L347:
 	movl	$0, 256(%r8)
-	movl	$311, %edx
-	leaq	.LC31(%rip), %rcx
+	movl	$370, %edx
+	leaq	.LC33(%rip), %rcx
 	call	__gnat_rcheck_CE_Index_Check
-.L292:
-	movl	$292, %edx
-	leaq	.LC31(%rip), %rcx
+.L342:
+	testb	%bl, %bl
+	je	.L268
+	movl	%ecx, 256(%r8)
+.L268:
+	movl	$363, %edx
+	leaq	.LC33(%rip), %rcx
+	call	__gnat_rcheck_CE_Range_Check
+.L343:
+	movl	$0, 256(%r8)
+	movl	$364, %edx
+	leaq	.LC33(%rip), %rcx
+	call	__gnat_rcheck_CE_Index_Check
+.L341:
+	movl	$351, %edx
+	leaq	.LC33(%rip), %rcx
 	call	__gnat_rcheck_CE_Invalid_Data
-	nop
+.L305:
+	movl	%edx, %r9d
+	jmp	.L277
+.L275:
+	je	.L261
+	jmp	.L284
 	.seh_endproc
+	.globl	gnaural_xml__cp1252_unicode
+	.section .rdata,"dr"
+	.align 32
+gnaural_xml__cp1252_unicode:
+	.long	8364
+	.long	0
+	.long	8218
+	.long	402
+	.long	8222
+	.long	8230
+	.long	8224
+	.long	8225
+	.long	710
+	.long	8240
+	.long	352
+	.long	8249
+	.long	338
+	.long	0
+	.long	381
+	.long	0
+	.long	0
+	.long	8216
+	.long	8217
+	.long	8220
+	.long	8221
+	.long	8226
+	.long	8211
+	.long	8212
+	.long	732
+	.long	8482
+	.long	353
+	.long	8250
+	.long	339
+	.long	0
+	.long	382
+	.long	376
+	.globl	gnaural_xml__lf
+gnaural_xml__lf:
+	.byte	10
 	.globl	gnaural_xml_E
 	.data
 	.align 2
@@ -2456,7 +2729,7 @@ gnaural_xml_E:
 	.space 2
 	.section .rdata,"dr"
 	.align 16
-.LC40:
+.LC43:
 	.quad	3472328296227680304
 	.quad	3472328296227680304
 	.ident	"GCC: (GNAT-FSF-builds) 16.1.0"
