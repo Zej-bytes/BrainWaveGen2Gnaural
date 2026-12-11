@@ -1,0 +1,14 @@
+20261125175206
+-c
+-x
+ada
+-gnatA
+-gnat2022
+-O2
+-gnata
+-gnatwa
+-gnatw.X
+-gnatwC
+-fstack-check
+-gnatc
+-gnates=D:\Projects\Bia2Gna\obj\gnatprove\4b76c61f.tmp

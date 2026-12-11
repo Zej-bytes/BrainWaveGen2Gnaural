@@ -1,0 +1,251 @@
+[
+{
+  "name": "Bwg_Wav_Synth.Max_Frames_T",
+  "location": "bwg_wav_synth.ads:18:12",
+  "Object_Size": 64,
+  "Value_Size": 29,
+  "Alignment": 8
+}
+,
+{
+  "name": "Bwg_Wav_Synth.Single_Pass_T",
+  "location": "bwg_wav_synth.ads:19:12",
+  "Object_Size": 64,
+  "Value_Size": 35,
+  "Alignment": 8
+}
+,
+{
+  "name": "Bwg_Wav_Synth.Norm_Denom_T",
+  "location": "bwg_wav_synth.ads:20:12",
+  "Object_Size": 64,
+  "Value_Size": 17,
+  "Alignment": 8
+}
+,
+{
+  "name": "Bwg_Wav_Synth.Wav_Status",
+  "location": "bwg_wav_synth.ads:22:9",
+  "Object_Size": 8,
+  "Value_Size": 2,
+  "Alignment": 1
+}
+,
+{
+  "name": "Bwg_Wav_Synth.Stage_Span",
+  "location": "bwg_wav_synth.ads:27:9",
+  "Size": 256,
+  "Alignment": 8,
+  "record": [
+    {
+      "name": "Stage_Idx",
+      "Position":  0,
+      "First_Bit": 0,
+      "Size": 32
+    },
+    {
+      "name": "Start_Frame",
+      "Position":  8,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Single_Pass_Frames",
+      "Position": 16,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "End_Frame",
+      "Position": 24,
+      "First_Bit": 0,
+      "Size": 64
+    }
+  ]
+}
+,
+{
+  "name": "Bwg_Wav_Synth.Stage_Span_Array",
+  "location": "bwg_wav_synth.ads:34:9",
+  "Size": 6400,
+  "Alignment": 8,
+  "Component_Size": 256
+}
+,
+{
+  "name": "Bwg_Wav_Synth.Wav_Render_Plan",
+  "location": "bwg_wav_synth.ads:36:9",
+  "Size": 6656,
+  "Alignment": 8,
+  "record": [
+    {
+      "name": "Status",
+      "Position":  0,
+      "First_Bit": 0,
+      "Size": 8
+    },
+    {
+      "name": "Num_Stages",
+      "Position":  4,
+      "First_Bit": 0,
+      "Size": 32
+    },
+    {
+      "name": "Total_Frames",
+      "Position":  8,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Norm_Denom_Bps",
+      "Position": 16,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Was_Capped",
+      "Position": 24,
+      "First_Bit": 0,
+      "Size": 8
+    },
+    {
+      "name": "Natural_Seconds",
+      "Position": 28,
+      "First_Bit": 0,
+      "Size": 32
+    },
+    {
+      "name": "Spans",
+      "Position": 32,
+      "First_Bit": 0,
+      "Size": 6400
+    }
+  ]
+}
+,
+{
+  "name": "Bwg_Wav_Synth.Voice_Phase_Array",
+  "location": "bwg_wav_synth.ads:46:9",
+  "Size": 320,
+  "Alignment": 4,
+  "Component_Size": 32
+}
+,
+{
+  "name": "Bwg_Wav_Synth.Synth_State",
+  "location": "bwg_wav_synth.ads:48:9",
+  "Object_Size": 1792,
+  "Value_Size": 1760,
+  "Alignment": 8,
+  "record": [
+    {
+      "name": "Frame_Pos",
+      "Position":   0,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Cur_Stage",
+      "Position":   8,
+      "First_Bit": 0,
+      "Size": 32
+    },
+    {
+      "name": "Tone_Phase_L",
+      "Position":  12,
+      "First_Bit": 0,
+      "Size": 320
+    },
+    {
+      "name": "Tone_Phase_R",
+      "Position":  52,
+      "First_Bit": 0,
+      "Size": 320
+    },
+    {
+      "name": "Tone_Am_L",
+      "Position":  92,
+      "First_Bit": 0,
+      "Size": 320
+    },
+    {
+      "name": "Tone_Am_R",
+      "Position": 132,
+      "First_Bit": 0,
+      "Size": 320
+    },
+    {
+      "name": "Noise_Am_L",
+      "Position": 172,
+      "First_Bit": 0,
+      "Size": 32
+    },
+    {
+      "name": "Noise_Am_R",
+      "Position": 176,
+      "First_Bit": 0,
+      "Size": 32
+    },
+    {
+      "name": "Rng_L",
+      "Position": 180,
+      "First_Bit": 0,
+      "Size": 32
+    },
+    {
+      "name": "Rng_R",
+      "Position": 184,
+      "First_Bit": 0,
+      "Size": 32
+    },
+    {
+      "name": "Pink_L0",
+      "Position": 188,
+      "First_Bit": 0,
+      "Size": 32
+    },
+    {
+      "name": "Pink_L1",
+      "Position": 192,
+      "First_Bit": 0,
+      "Size": 32
+    },
+    {
+      "name": "Pink_L2",
+      "Position": 196,
+      "First_Bit": 0,
+      "Size": 32
+    },
+    {
+      "name": "Pink_R0",
+      "Position": 200,
+      "First_Bit": 0,
+      "Size": 32
+    },
+    {
+      "name": "Pink_R1",
+      "Position": 204,
+      "First_Bit": 0,
+      "Size": 32
+    },
+    {
+      "name": "Pink_R2",
+      "Position": 208,
+      "First_Bit": 0,
+      "Size": 32
+    },
+    {
+      "name": "Brown_L",
+      "Position": 212,
+      "First_Bit": 0,
+      "Size": 32
+    },
+    {
+      "name": "Brown_R",
+      "Position": 216,
+      "First_Bit": 0,
+      "Size": 32
+    }
+  ]
+}
+]

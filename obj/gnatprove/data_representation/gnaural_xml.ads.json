@@ -1,0 +1,17 @@
+[
+{
+  "name": "Gnaural_Xml.Xml_Buffer",
+  "location": "gnaural_xml.ads:9:12",
+  "Size": 262144,
+  "Alignment": 1,
+  "Component_Size": 8
+}
+,
+{
+  "name": "Gnaural_Xml.Xml_Length",
+  "location": "gnaural_xml.ads:10:12",
+  "Object_Size": 32,
+  "Value_Size": 16,
+  "Alignment": 4
+}
+]

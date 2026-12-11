@@ -1,0 +1,7 @@
+unsat
+(:max-memory   17.68
+ :memory       17.68
+ :num-allocs   87593
+ :rlimit-count 28855
+ :time         0.00
+ :total-time   0.01)

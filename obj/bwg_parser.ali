@@ -1,0 +1,397 @@
+V "GNAT Lib v16"
+A -O2
+A -gnatA
+A -gnat2022
+A -gnata
+A -gnatwa
+A -gnatw.X
+A -gnatwC
+A -fstack-check=specific
+A -mtune=generic
+A -march=x86-64
+P ZX
+
+RN
+RV NO_IMPLICIT_CONDITIONALS
+RV NO_DEFAULT_INITIALIZATION
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_PRAGMAS
+RV NO_IMPLICIT_LOOPS
+
+U bwg_parser%b		bwg_parser.adb		b9484896 NE OO PK
+W interfaces%s		interfac.ads		interfac.ali
+Z system.assertions%s	s-assert.adb		s-assert.ali
+
+U bwg_parser%s		bwg_parser.ads		a549ffeb EE NE OO PK
+W bwg_types%s		bwg_types.ads		bwg_types.ali
+
+D ada.ads		20260430083320 76789da1 ada%s
+D a-assert.ads		20260430083320 ba465f5c ada.assertions%s
+D a-unccon.ads		20260430083320 0e9b276f ada.unchecked_conversion%s
+D bwg_parser.ads	20261124000632 41bcf006 bwg_parser%s
+D bwg_parser.adb	20261125173616 69e54151 bwg_parser%b
+D bwg_types.ads		20261125173606 e4f50fed bwg_types%s
+D interfac.ads		20260430083320 9111f9c1 interfaces%s
+D system.ads		20260430083320 898beeee system%s
+D s-assert.ads		20260430083320 9c4520c7 system.assertions%s
+D s-exctab.ads		20260430083320 91bef6ef system.exception_table%s
+D s-stalib.ads		20260430083320 1c9580f6 system.standard_library%s
+G a e
+G c Z s b [parse_header bwg_parser 9 14 none]
+G c Z s b [scan_presets bwg_parser 17 14 none]
+G c Z s b [parse_preset bwg_parser 28 14 none]
+G c Z b b [read_u16_le bwg_parser 9 13 none]
+G c Z b b [read_i16_le bwg_parser 20 13 none]
+G c Z b b [read_u32_le bwg_parser 34 13 none]
+G c Z b b [u32_to_i32 bwg_parser 50 13 none]
+G c Z b b [read_i32_le bwg_parser 60 13 none]
+G c Z b b [read_cstring_name bwg_parser 69 14 none]
+G c Z b b [read_cstring_desc bwg_parser 107 14 none]
+G c Z b b [clamp_curve_x bwg_parser 154 13 none]
+G c Z b b [read_v3_curve bwg_parser 237 14 none]
+G c Z b b [read_v2_curve bwg_parser 309 14 none]
+G c Z b b [parse_v3_preset bwg_parser 404 14 none]
+G c Z b b [parse_v2_preset bwg_parser 597 14 none]
+G r s preset_catalog_item [scan_presets bwg_parser 17 14 none] [preset_catalog_itemIP bwg_types 122 9 none]
+G r s bounded_name [scan_presets bwg_parser 17 14 none] [bounded_nameIP bwg_types 21 9 none]
+G r s bwg_preset [scan_presets bwg_parser 17 14 none] [bwg_presetIP bwg_types 102 9 none]
+G r s bwg_curve [scan_presets bwg_parser 17 14 none] [bwg_curveIP bwg_types 59 9 none]
+G r s bounded_desc [scan_presets bwg_parser 17 14 none] [bounded_descIP bwg_types 29 9 none]
+G r s Tbwg_stage_arrayB [scan_presets bwg_parser 17 14 none] [Tbwg_stage_arrayBIP bwg_types 97 4 none]
+G r s bwg_curve [parse_preset bwg_parser 28 14 none] [bwg_curveIP bwg_types 59 9 none]
+G r s bounded_name [parse_preset bwg_parser 28 14 none] [bounded_nameIP bwg_types 21 9 none]
+G r s bounded_desc [parse_preset bwg_parser 28 14 none] [bounded_descIP bwg_types 29 9 none]
+G r s Tbwg_stage_arrayB [parse_preset bwg_parser 28 14 none] [Tbwg_stage_arrayBIP bwg_types 97 4 none]
+G r s bwg_curve [parse_v3_preset bwg_parser 404 14 none] [bwg_curveIP bwg_types 59 9 none]
+G r s bounded_name [parse_v3_preset bwg_parser 404 14 none] [bounded_nameIP bwg_types 21 9 none]
+G r s bounded_desc [parse_v3_preset bwg_parser 404 14 none] [bounded_descIP bwg_types 29 9 none]
+G r s Tbwg_stage_arrayB [parse_v3_preset bwg_parser 404 14 none] [Tbwg_stage_arrayBIP bwg_types 97 4 none]
+G r s bwg_curve [parse_v2_preset bwg_parser 597 14 none] [bwg_curveIP bwg_types 59 9 none]
+G r s bounded_name [parse_v2_preset bwg_parser 597 14 none] [bounded_nameIP bwg_types 21 9 none]
+G r s bounded_desc [parse_v2_preset bwg_parser 597 14 none] [bounded_descIP bwg_types 29 9 none]
+G r s Tbwg_stage_arrayB [parse_v2_preset bwg_parser 597 14 none] [Tbwg_stage_arrayBIP bwg_types 97 4 none]
+X 4 bwg_parser.ads
+5K9*Bwg_Parser 39l5 39e15 5|5b14 893l5 893t15
+9U14*Parse_Header 10>7 11<7 12<7 5|165b14 235l8 235t20
+10a7 Data{6|8A9} 13r16 14r25 5|166b7 178r10 189r16 197r10 198r34 201r54 208r54
+. 217r31 220r51 227r51
+11r7 Header{6|115R9} 5|167b7 173m7 200m13 207m13 219m10 226m10
+12e7 Status{6|221E9} 5|168b7 179m10 190m16 204m13 211m13 223m10 230m10 234m7
+17U14*Scan_Presets 18>7 19>7 20<7 21<7 5|794b14 891l8 891t20
+18a7 Data{6|8A9} 22r16 23r25 5|795b7 810r10 815r19 815r40 817r39 820r34 821r21
+. 829r16 836r52 843r35 862r33 870r34 878r31
+19r7 Header{6|115R9} 24r25 5|796b7 800r29 804r13 806r13 810r25 816r40 856r16
+. 862r39
+20r7 Catalog{6|132R9} 5|797b7 808m7 818r33 845r19 846m19 846r36 847m19 847r34
+. 886r10
+21e7 Status{6|221E9} 5|798b7 811m10 824m13 830m16 839m19 864m22 871m19 879m16
+. 887m10 889m10
+28U14*Parse_Preset 29>7 30>7 31>7 32<7 33<7 34<7 5|777b14 792l8 792t20 862s19
+29a7 Data{6|8A9} 35r16 36r25 5|778b7 788r30 790r30
+30r7 Header{6|115R9} 37r25 5|779b7 786r12 788r36
+31i7 Offset{natural} 5|780b7 788r44 790r36
+32r7 Preset{6|102R9} 5|781b7 788m52 790m44
+33i7 Next_Offset{natural} 5|782b7 788m60 790m52
+34e7 Status{6|221E9} 5|783b7 788m73 790m65
+X 5 bwg_parser.adb
+7a4 Magic_Prefix{string} 184r16 185r38 187r43 189r45
+9V13 Read_U16_LE{7|84M9} 9b13 9>26 9>45 18l8 18t19 25s35
+9a26 Data{6|8A9} 10r16 11r25 12r32 14r49 15r49
+9i45 Pos{natural} 12r25 14r55 15r55
+14m7 B0{7|84M9} 17r14
+15m7 B1{7|84M9} 17r32
+20V13 Read_I16_LE{integer} 20b13 20>26 20>45 32l8 32t19 297s43
+20a26 Data{6|8A9} 21r16 22r25 23r32 25r48
+20i45 Pos{natural} 23r25 25r54
+25m7 U{7|84M9} 27r10 28r26 30r26
+34V13 Read_U32_LE{6|11M12} 34b13 34>26 34>45 48l8 48t19 66s26 198s21 201s41
+. 208s41 217s18 220s38 227s38 430s18 447s23 463s52 464s52 624s18 657s43 669s47
+. 820s21
+34a26 Data{6|8A9} 35r16 36r25 37r32 39r33 40r33 41r33 42r33
+34i45 Pos{natural} 37r25 39r39 40r39 41r39 42r39
+39m7 B0{6|11M12} 44r14
+40m7 B1{6|11M12} 45r29
+41m7 B2{6|11M12} 46r29
+42m7 B3{6|11M12} 47r29
+50V13 U32_To_I32{6|10I12} 50b13 50>25 58l8 58t18 66s14
+50m25 U{6|11M12} 52r10 53r22 56r27
+60V13 Read_I32_LE{6|10I12} 60b13 60>26 60>45 67l8 67t19 296s28 360s50 361s45
+60a26 Data{6|8A9} 61r16 62r25 63r32 66r39
+60i45 Pos{natural} 63r25 66r45
+69U14 Read_CString_Name 69b14 70>7 71>7 72>7 73<7 105l8 105t25 438s7 448s7
+. 632s7 645s10 843s16
+70a7 Data{6|8A9} 74r16 74r40 81r10 81r40 86r10 87r19 93r46 97r34
+71i7 Pos{natural} 81r34 86r22 87r31 93r33 97r40
+72i7 Max_Raw{natural} 85r29
+73r7 Result{6|21R9} 79m7 94r33 100m13 100r27 101m13 101r26
+76i7 Idx{natural} 90r13 91r33 93r39 94r46 97r46 102m13 102r20
+77i7 Limit{natural} 85m7 86r32 87m10 90r19 91r40 92r33
+97m13 B{6|7M12} 99r23 101r56
+107U14 Read_CString_Desc 107b14 108>7 109>7 110<7 111<7 112<7 152l8 152t25
+. 472s7 676s7
+108a7 Data{6|8A9} 113r16 113r40 121r10 121r40 125r20 127r40 131r34 148r29
+. 473r10 677r10
+109i7 Pos{natural} 115r24 118r20 121r34 126r40 474r10 678r10
+110i7 End_Pos{natural} 118m7 136m19 138m19 475r10 679r10
+111r7 Result{6|29R9} 117m7 128r33 143r16 144m16 144r30 145m16 145r29 476r10
+. 680r10
+112b7 Found_Nul{boolean} 119m7 134m16 477r10 681r10
+115i7 Cur{natural} 125r13 126r33 127r33 131r40 135r19 136r30 138r30 148r23
+. 149m13 149r20
+131m13 B{6|7M12} 133r16 145r59
+154V13 Clamp_Curve_X{6|48I12} 154b13 154>28 163l8 163t21 297s28
+154i28 V{integer} 156r10 158r13 161r26
+170m7 Ver_Std{6|11M12} 198m10 199r13 206r16
+171m7 Ver_Alt{6|11M12} 217m7 218r10 225r13
+184i11 I{integer} 185r33 187r39 189r59
+187i13 Idx{natural} 189r22
+237U14 Read_V3_Curve 237b14 238>7 239>7 240>7 241<7 242<7 243<7 307l8 307t21
+. 515s22 517s22
+238a7 Data{6|8A9} 244r16 244r40 257r10 257r41 262r25 268r20 272r10 284r40
+. 287r54 296r41 297r56
+239i7 Pos{natural} 254r19 257r35 262r31 268r26 270r20 283r39
+240b7 Store{boolean} 277r10 294r16
+241r7 Curve{6|59R9} 251m7 278m10 279m10 295m16
+242i7 Next_Pos{natural} 254m7 305m7
+243e7 Status{6|221E9} 258m10 264m10 273m10 290m16 306m7
+246i7 N_Pts{natural} 262m7 263r10 263r28 269r20 278r28 282r21
+247m7 Split_Val{6|7M12} 268m7 279r28
+248i7 Cur{natural} 270m7 272r22 283r33 284r33 287r60 296r47 297r62 302m10
+. 302r17 305r19
+249i7 Pts_Bytes{natural} 269m7 272r32
+282i11 K{integer} 283r51 295r30
+287i13 Raw_Shape{natural} 289r16 298r41
+309U14 Read_V2_Curve 309b14 310>7 311>7 312>7 313>7 314<7 315<7 316<7 402l8
+. 402t21 723s22 725s22
+310a7 Data{6|8A9} 317r16 318r25 331r10 331r42 336r25 345r10 357r40 360r63
+. 361r58 362r54
+311i7 Pos{natural} 328r19 331r36 336r31 343r20 356r39
+312i7 Scale_Mult{6|10I12} 319r25 373r41
+313b7 Store{boolean} 350r10 372r16
+314r7 Curve{6|59R9} 325m7 351m10 352m10 390m16
+315i7 Next_Pos{natural} 328m7 400m7
+316e7 Status{6|221E9} 332m10 338m10 346m10 368m16 401m7
+321i7 N_Pts{natural} 336m7 337r10 337r28 342r20 351r28 355r21
+322i7 Cur{natural} 343m7 345r22 356r33 357r33 360r69 361r64 362r60 397m10
+. 397r17 400r19
+323i7 Pts_Bytes{natural} 342m7 345r32
+355i11 K{integer} 356r52 390r30
+360i13 Raw_Val{6|12I12} 373r26
+361i13 Raw_X{6|10I12} 382r19 384r22 387r37
+362i13 Raw_Shape{natural} 367r16 393r41
+363i13 Scaled{6|12I12} 373m16 374r19 376r22 379r37
+364i13 Clamped_V{6|10I12} 375m19 377m19 379m19 391r28
+365i13 X_Int{integer} 383m19 385m19 387m19 392r37
+404U14 Parse_V3_Preset 404b14 405>7 406>7 407>7 408<7 409<7 410<7 595l8 595t23
+. 788s13
+405a7 Data{6|8A9} 411r16 411r40 425r10 425r53 430r31 431r18 438r26 440r27
+. 447r36 448r26 449r36 456r47 463r65 464r65 473r23 515r37 517r37 586r39 587r34
+406r7 Header{6|115R9} 585r14
+407i7 Offset{natural} 423r22 425r44 430r37 431r24 438r32 440r33 447r42 448r32
+. 449r42 455r38 474r23 586r23 587r54 589r25
+408r7 Preset{6|102R9} 422m7 438m49 438r49 445m7 447m7 448m55 448r55 449m7
+. 462m13 463m13 464m13 465r16 466m16 476m23 476r23 488r49 529m25 531m25 533m25
+. 535m25 537m25 539m25 541m25 543m25 545m25 547m25 555m34 557m34 559m34 561m34
+. 563m34 565m34 567m34 569m34 571m34
+409i7 Next_Offset{natural} 423m7 589m10 591m10
+410e7 Status{6|221E9} 426m10 434m10 442m10 459m16 480m10 521m22 594m7
+413i7 Struct_Size{natural} 425r24 425r66 433r43 474r32
+414m7 Rec_Len{6|11M12} 430m7 433r28 433r64 587r18 589r43
+415m7 Flag{6|7M12} 431m7 433r10
+416i7 Num_Stg{natural} 440m7 441r10 441r30 445r28 452r21 453r38 453r55 485r21
+. 486r38 486r55
+417i7 Cur{natural} 475m23 515r43 517r43 525m19 591r25
+418b7 Found_Nul{boolean} 477m23 479r14
+419r7 Dummy_Curve{6|59R9} 517m55
+420r7 Tmp_Curve{6|59R9} 515m54 529r58 531r59 533r61 535r62 537r68 539r69
+. 541r67 543r68 545r68 547r69 555r80 557r81 559r82 561r79 563r80 565r85 567r86
+. 569r86 571r87
+452i11 S{integer} 453r33 455r58 462r28 463r28 464r28 465r31 466r31
+455i13 SO{natural} 456r53 463r71 464r71
+456i13 NV{natural} 458r16 462r52
+485i11 S{integer} 486r33 488r64 529r40 531r40 533r40 535r40 537r40 539r40
+. 541r40 543r40 545r40 547r40 555r49 557r49 559r49 561r49 563r49 565r49 567r49
+. 569r49 571r49
+488i13 NV{6|43I12} 489r54 494r55
+489i13 N_Curves{natural} 493r27 494r39
+490e13 Curve_St{6|221E9} 515m75 517m78 520r22 521r32
+491i13 Next_Cur{natural} 515m65 517m68 525r26
+493i17 C{integer} 498r22 498r36 498r50 498r64 499r29 499r43 500r29 500r44
+. 501r29 501r44 504r25 506r52 528r25 530r28 532r28 534r28 536r28 538r28 540r28
+. 542r28 544r28 546r28 548r28 550r62 551r61
+496b19 Keep{boolean} 503m22 509m28 514r22 527r22
+506i25 Rel{natural} 508r28 508r46 508r64
+550i28 V_Idx{6|44I12} 555r60 557r60 559r60 561r60 563r60 565r60 567r60 569r60
+. 571r60
+551i28 Rel{natural} 553r33
+597U14 Parse_V2_Preset 597b14 598>7 599>7 600<7 601<7 602<7 775l8 775t23
+. 790s13
+598a7 Data{6|8A9} 603r16 603r40 619r10 619r53 624r31 625r18 632r26 634r27
+. 641r22 645r29 656r52 657r56 669r60 677r23 723r37 725r37 766r31 767r34
+599i7 Offset{natural} 617r22 619r44 624r37 625r24 632r32 634r33 641r28 645r35
+. 655r43 678r23 766r15 767r54 769r25
+600r7 Preset{6|102R9} 616m7 632m49 632r49 639m7 644m10 645m58 645r58 647m10
+. 663m13 665m16 667m16 669m13 670r16 671m16 680m23 680r23 694r48 738m28 739m28
+. 741m28 742m28 750m31 752m31 753m31 755m31 756m31
+601i7 Next_Offset{natural} 617m7 769m10 771m10
+602e7 Status{6|221E9} 620m10 628m10 636m10 660m16 684m10 729m22 774m7
+605i7 Struct_Size{natural} 619r24 619r66 627r43 678r32
+606m7 Rec_Len{6|11M12} 624m7 627r28 627r64 767r18 769r43
+607m7 Flag{6|7M12} 625m7 627r10
+608i7 Num_Stg{natural} 634m7 635r10 635r30 639r28 652r21 653r38 653r55 691r21
+. 692r38 692r55
+609i7 Cur{natural} 679m23 723r43 725r43 733m19 771r25
+610b7 Found_Nul{boolean} 681m23 683r14
+611m7 Bg_Byte{6|7M12} 641m7 642r22 642r47 643r10
+612b7 Is_Noise_Bg{boolean} 642m7 737r28
+613r7 Dummy_Curve{6|59R9} 725m58
+614r7 Tmp_Curve{6|59R9} 723m61 738r65 739r65 741r62 742r62 750r77 752r77
+. 753r77 755r79 756r79
+652i11 S{integer} 653r33 655r63 663r28 665r31 667r31 669r28 670r31 671r31
+655i13 SO{natural} 656r58 657r62 669r66
+656i13 NV{natural} 659r16 663r45
+657m13 Raw_Min{6|11M12} 664r16 665r55
+691i11 S{integer} 692r33 694r63 738r43 739r43 741r43 742r43 750r46 752r46
+. 753r46 755r46 756r46
+694i13 NV{6|43I12} 695r52 700r54
+695i13 N_Curves{natural} 699r27 700r39
+696e13 Curve_St{6|221E9} 723m82 725m81 728r22 729r32
+697i13 Next_Cur{natural} 723m72 725m71 733r26
+699i17 C{integer} 705r22 708r25 710r52 736r25 744r28 746r62 747r61
+702b19 Keep{boolean} 706m22 713m28 716m28 722r22 735r22
+703i19 Scale{6|10I12} 707m22 714m28 717m28 723r48
+710i25 Rel{natural} 712r28 715r31 715r47
+746i28 V_Idx{6|44I12} 750r57 752r57 753r57 755r57 756r57
+747i28 Rel{natural} 749r31 751r34 754r34
+800i7 Pos{natural} 815r13 815r54 816r33 817r33 820r40 821r27 829r30 836r58
+. 843r41 848r36 862r47 863r64 867m19 870r48 874m16 874r23 878r45 882m13 882r20
+801m7 Rec_Len{6|11M12} 820m10 823r13 823r33 870r19 874r38 878r16 882r35
+802m7 Flag{6|7M12} 821m10 828r13
+803i7 Stage_Off{natural} 836r64
+805i7 Min_Rec{natural} 829r36
+835r16 Name{6|21R9} 843m55 849r36
+836i16 NS{natural} 838r19 838r34 850r36
+858r19 Tmp_Preset{6|102R9} 862m52
+859i19 Next_Off{natural} 862m64 863r52 867r26
+860e19 P_Status{6|221E9} 862m74 863r22
+X 6 bwg_types.ads
+5K9*Bwg_Types 4|3w6 3r21 6|238e14
+7M12*Byte{7|81M9} 5|97r26 131r26 247r19 415r21 607r21 611r21 802r18
+8A9*Byte_Array(7M12)<integer> 4|10r16 18r17 29r21 5|9r33 20r33 34r33 60r33
+. 70r17 108r18 166r16 238r20 310r20 405r21 598r21 778r21 795r17
+10I12*I32{7|65I9} 5|50r41 52r20 53r17 56r18 60r67 312r20 361r34 364r25 374r33
+. 375r32 376r36 377r32 379r32 703r27
+11M12*U32{7|92M9} 5|34r67 39r21 39r28 40r21 40r28 41r21 41r28 42r21 42r28
+. 50r29 52r15 170r17 171r17 414r21 433r38 586r18 586r34 587r29 587r49 606r21
+. 627r38 657r32 664r27 766r10 766r26 767r29 767r49 801r18 870r29 878r26
+12I12*I64{7|68I9} 5|360r34 360r45 363r25 373r36 374r28 376r31
+15N4*Max_Name_Len 5|85r38 92r42
+16N4*Max_Desc_Len 5|128r47 143r29
+18I12*Name_Length{natural}
+19A12*Name_Buffer{string}<integer>
+21R9*Bounded_Name 5|73r21 835r23 6|24e14
+22a7*Data{19A12} 5|79m18 101m20
+23i7*Len{18I12} 5|79m43 94r40 100m20 100r34 101r33
+26I12*Desc_Length{natural}
+27A12*Desc_Buffer{string}<integer>
+29R9*Bounded_Desc 5|111r22 6|32e14
+30a7*Data{27A12} 5|117m21 145m23
+31i7*Len{26I12} 5|117m46 128r40 143r23 144m23 144r37 145r36
+35N4*Max_Bwg_File_Size 4|14r40 23r40 36r40 5|74r55 113r55 244r55 318r40 411r55
+. 603r55
+36N4*Max_Stages 5|441r40 453r66 486r66 838r39
+37N4*Max_Voices_Per_Stage 5|458r21 659r21
+38N4*Max_Curve_Points 5|263r36
+39N4*Max_Catalog_Presets 5|818r50 845r35
+41I12*Stage_Count{natural}
+43I12*Voice_Count{natural} 5|488r34 694r33
+44I12*Voice_Index{positive} 5|550r45 746r45
+46I12*Curve_Point_Count{natural}
+48I12*Curve_X{integer} 5|154r48 161r17 392r28
+49I12*Curve_Shape{integer} 5|298r28 393r28
+52i7*Value{10I12} 5|296m19 391m19
+53i7*X{48I12} 5|297m19 392m19
+54i7*Shape{49I12} 5|298m19 393m19
+57A9*Bwg_Point_Array(51R9)<integer>
+59R9*Bwg_Curve 5|241r24 314r24 419r21 420r21 613r21 614r21 6|63e14
+60i7*Count{46I12} 5|251m20 278m16 325m20 351m16
+61b7*Split_LR{boolean} 5|252m20 279m16 326m20 352m16
+62a7*Points{57A9} 5|253m20 295m22 327m20 390m22
+67r7*Beat_Freq{59R9} 5|555m67 750m64
+68r7*Pitch_Left{59R9} 5|557m67 755m64
+69r7*Pitch_Right{59R9} 5|559m67 756m64
+70r7*Vol_Left{59R9} 5|561m67 752m64
+71r7*Vol_Right{59R9} 5|563m67 753m64
+72r7*Mod_Depth_Left{59R9} 5|565m67
+73r7*Mod_Depth_Right{59R9} 5|567m67
+74r7*Mod_Period_Left{59R9} 5|569m67
+75r7*Mod_Period_Right{59R9} 5|571m67
+78A9*Bwg_Voice_Array(66R9)<integer>
+81i7*Num_Voices{43I12} 5|462m31 488r67 663m31 694r66
+82m7*Duration_Centimin{11M12} 5|463m31 665m34 667m34
+83m7*Repeat_Count{11M12} 5|464m31 465r34 466m34 669m31 670r34 671m34
+84r7*Bg_Vol_Left{59R9} 5|529m43 741m46
+85r7*Bg_Vol_Right{59R9} 5|531m43 742m46
+86r7*Noise_Vol_Left{59R9} 5|533m43 738m46
+87r7*Noise_Vol_Right{59R9} 5|535m43 739m46
+88r7*Noise_Smoothness_Left{59R9} 5|537m43
+89r7*Noise_Smoothness_Right{59R9} 5|539m43
+90r7*Noise_Mod_Depth_Left{59R9} 5|541m43
+91r7*Noise_Mod_Depth_Right{59R9} 5|543m43
+92r7*Noise_Mod_Period_Left{59R9} 5|545m43
+93r7*Noise_Mod_Period_Right{59R9} 5|547m43
+94a7*Voices{78A9} 5|555m52 557m52 559m52 561m52 563m52 565m52 567m52 569m52
+. 571m52 750m49 752m49 753m49 755m49 756m49
+97A9*Bwg_Stage_Array(80R9)<integer>
+99m4*Bg_Id_None{11M12} 5|647r26
+100m4*Bg_Id_Wav{11M12} 5|644r26
+102R9*Bwg_Preset 4|32r25 5|408r25 600r25 781r25 858r32 6|110e14
+103r7*Name{21R9} 5|438m56 632m56
+104r7*Description{29R9} 5|476m30 680m30
+105i7*Num_Stages{41I12} 5|445m14 639m14
+106b7*Continue_After_End{boolean} 5|449m14
+107m7*Bg_Id{11M12} 5|447m14 644m17 647m17
+108r7*Bg_Name{21R9} 5|448m62 645m65
+109a7*Stages{97A9} 5|462m20 463m20 464m20 465r23 466m23 488r56 529m32 531m32
+. 533m32 535m32 537m32 539m32 541m32 543m32 545m32 547m32 555m41 557m41 559m41
+. 561m41 563m41 565m41 567m41 569m41 571m41 663m20 665m23 667m23 669m20 670r23
+. 671m23 694r55 738m35 739m35 741m35 742m35 750m38 752m38 753m38 755m38 756m38
+113n25*Version_2{113E9} 5|207r41 226r38 789r15
+113n36*Version_3{113E9} 5|173r35 200r41 219r38 787r15 804r30 806r30
+115R9*Bwg_Header 4|11r20 19r17 30r21 5|167r20 406r21 779r21 796r17 6|120e14
+116e7*Version{113E9} 5|173m18 200m24 207m24 219m21 226m21 786r19 804r20 806r20
+117m7*App_Version{11M12} 5|174m18 201m24 208m24 220m21 227m21
+118i7*Header_Size{natural} 4|24r32 37r32 5|175m18 202m24 209m24 221m21 228m21
+. 800r36 810r32 816r47
+119b7*Crlf_Stripped{boolean} 5|176m18 203m24 210m24 222m21 229m21 585r21
+. 856r23
+123i7*Offset{natural} 5|848m22
+124r7*Name{21R9} 5|849m22
+125i7*Num_Stages{41I12} 5|850m22
+128I12*Catalog_Count{natural}
+130A9*Catalog_Array(122R9)<integer>
+132R9*Preset_Catalog 4|20r21 5|797r21 6|135e14
+133i7*Count{128I12} 5|808m19 818r41 845r27 846m27 846r44 847r42 886r18
+134a7*Items{130A9} 5|808m31 847m27
+221E9*Parse_Status 4|12r20 21r21 34r25 5|168r20 243r24 316r24 410r25 490r25
+. 602r25 696r24 783r25 798r21 860r32 6|229e25
+222n7*Status_Ok{221E9} 5|204r23 211r23 223r20 230r20 306r19 401r19 520r34
+. 594r17 728r34 774r17 863r34 889r20
+223n7*Status_Too_Short{221E9} 5|179r20
+224n7*Status_Invalid_Header{221E9} 5|190r26
+225n7*Status_Unsupported_Version{221E9} 5|234r17
+226n7*Status_Corrupt_Record{221E9} 5|426r20 434r20 442r20 459r26 480r20 620r20
+. 628r20 636r20 660r26 684r20 824r23 830r26 839r29 864r32 871r29 879r26
+227n7*Status_Corrupt_Curve{221E9} 5|258r20 264r20 273r20 290r26 332r20 338r20
+. 346r20 368r26
+229n7*Status_Empty_File{221E9} 5|811r20 887r20
+X 7 interfac.ads
+47K9*Interfaces 5|3w6 3r22 7|247e15
+65I9*Integer_32<integer>
+68I9*Integer_64<long_long_integer>
+81M9*Unsigned_8
+84M9*Unsigned_16 5|9r67 14r21 14r36 15r21 15r36 25r20
+92M9*Unsigned_32
+129V13*Shift_Left{84M9} 5|17s20
+154V13*Shift_Left{92M9} 5|45s17 46s17 47s17
+

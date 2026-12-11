@@ -1,0 +1,3922 @@
+[
+{
+  "name": "Gui_Main.Wparam",
+  "location": "gui_main.adb:37:12",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Lparam",
+  "location": "gui_main.adb:38:12",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Lresult",
+  "location": "gui_main.adb:39:12",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Uint",
+  "location": "gui_main.adb:40:12",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Dword",
+  "location": "gui_main.adb:41:12",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Bool",
+  "location": "gui_main.adb:42:12",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Null_Handle",
+  "location": "gui_main.adb:44:4",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Wm_Create",
+  "location": "gui_main.adb:47:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Wm_Destroy",
+  "location": "gui_main.adb:48:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Wm_Setfont",
+  "location": "gui_main.adb:49:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Wm_Command",
+  "location": "gui_main.adb:50:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Wm_Dropfiles",
+  "location": "gui_main.adb:51:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Ws_Overlapped",
+  "location": "gui_main.adb:53:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Ws_Caption",
+  "location": "gui_main.adb:54:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Ws_Sysmenu",
+  "location": "gui_main.adb:55:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Ws_Minimizebox",
+  "location": "gui_main.adb:56:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Ws_Child",
+  "location": "gui_main.adb:57:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Ws_Visible",
+  "location": "gui_main.adb:58:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Ws_Tabstop",
+  "location": "gui_main.adb:59:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Ws_Vscroll",
+  "location": "gui_main.adb:60:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Ws_Border",
+  "location": "gui_main.adb:61:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Ws_Ex_Clientedge",
+  "location": "gui_main.adb:63:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Ws_Ex_Acceptfiles",
+  "location": "gui_main.adb:64:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Bs_Pushbutton",
+  "location": "gui_main.adb:66:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Bs_Defpushbutton",
+  "location": "gui_main.adb:67:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Bs_Autocheckbox",
+  "location": "gui_main.adb:68:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Bm_Getcheck",
+  "location": "gui_main.adb:69:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Bm_Setcheck",
+  "location": "gui_main.adb:70:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Bst_Checked",
+  "location": "gui_main.adb:71:4",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Es_Multiline",
+  "location": "gui_main.adb:73:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Es_Autohscroll",
+  "location": "gui_main.adb:74:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Es_Readonly",
+  "location": "gui_main.adb:75:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Es_Number",
+  "location": "gui_main.adb:76:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Lbs_Notify",
+  "location": "gui_main.adb:78:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Lb_Addstring",
+  "location": "gui_main.adb:79:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Lb_Resetcontent",
+  "location": "gui_main.adb:80:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Lb_Setcursel",
+  "location": "gui_main.adb:81:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Lb_Getcursel",
+  "location": "gui_main.adb:82:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Lbn_Selchange",
+  "location": "gui_main.adb:83:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Lbn_Dblclk",
+  "location": "gui_main.adb:84:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Sw_Show",
+  "location": "gui_main.adb:86:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Cw_Usedefault",
+  "location": "gui_main.adb:87:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Color_Btnface",
+  "location": "gui_main.adb:88:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Idc_Arrow",
+  "location": "gui_main.adb:89:4",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Idi_Application",
+  "location": "gui_main.adb:90:4",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Mb_Ok",
+  "location": "gui_main.adb:92:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Mb_Iconerror",
+  "location": "gui_main.adb:93:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Mb_Iconinfo",
+  "location": "gui_main.adb:94:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Ofn_Overwriteprompt",
+  "location": "gui_main.adb:96:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Ofn_Nochangedir",
+  "location": "gui_main.adb:97:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Ofn_Allowmultiselect",
+  "location": "gui_main.adb:98:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Ofn_Pathmustexist",
+  "location": "gui_main.adb:99:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Ofn_Filemustexist",
+  "location": "gui_main.adb:100:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Ofn_Explorer",
+  "location": "gui_main.adb:101:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Bif_Returnonlyfsdirs",
+  "location": "gui_main.adb:103:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Bif_Newdialogstyle",
+  "location": "gui_main.adb:104:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Wndproc",
+  "location": "gui_main.adb:123:9",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Wndclassexa",
+  "location": "gui_main.adb:127:9",
+  "Size": 640,
+  "Alignment": 8,
+  "record": [
+    {
+      "name": "Cbsize",
+      "Position":  0,
+      "First_Bit": 0,
+      "Size": 32
+    },
+    {
+      "name": "Style",
+      "Position":  4,
+      "First_Bit": 0,
+      "Size": 32
+    },
+    {
+      "name": "Lpfnwndproc",
+      "Position":  8,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Cbclsextra",
+      "Position": 16,
+      "First_Bit": 0,
+      "Size": 32
+    },
+    {
+      "name": "Cbwndextra",
+      "Position": 20,
+      "First_Bit": 0,
+      "Size": 32
+    },
+    {
+      "name": "Hinstance_Val",
+      "Position": 24,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Hicon_Val",
+      "Position": 32,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Hcursor_Val",
+      "Position": 40,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Hbrbackground",
+      "Position": 48,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Lpszmenuname",
+      "Position": 56,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Lpszclassname",
+      "Position": 64,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Hiconsm",
+      "Position": 72,
+      "First_Bit": 0,
+      "Size": 64
+    }
+  ]
+}
+,
+{
+  "name": "Gui_Main.Point",
+  "location": "gui_main.adb:143:9",
+  "Size": 64,
+  "Alignment": 4,
+  "record": [
+    {
+      "name": "X",
+      "Position": 0,
+      "First_Bit": 0,
+      "Size": 32
+    },
+    {
+      "name": "Y",
+      "Position": 4,
+      "First_Bit": 0,
+      "Size": 32
+    }
+  ]
+}
+,
+{
+  "name": "Gui_Main.Msg_Struct",
+  "location": "gui_main.adb:149:9",
+  "Object_Size": 384,
+  "Value_Size": 352,
+  "Alignment": 8,
+  "record": [
+    {
+      "name": "Hwnd",
+      "Position":  0,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Message",
+      "Position":  8,
+      "First_Bit": 0,
+      "Size": 32
+    },
+    {
+      "name": "Wparam_V",
+      "Position": 16,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Lparam_V",
+      "Position": 24,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Time",
+      "Position": 32,
+      "First_Bit": 0,
+      "Size": 32
+    },
+    {
+      "name": "Pt",
+      "Position": 36,
+      "First_Bit": 0,
+      "Size": 64
+    }
+  ]
+}
+,
+{
+  "name": "Gui_Main.Openfilenamea",
+  "location": "gui_main.adb:159:9",
+  "Size": 1216,
+  "Alignment": 8,
+  "record": [
+    {
+      "name": "Lstructsize",
+      "Position":   0,
+      "First_Bit": 0,
+      "Size": 32
+    },
+    {
+      "name": "Hwndowner",
+      "Position":   8,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Hinstance_V",
+      "Position":  16,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Lpstrfilter",
+      "Position":  24,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Lpstrcustomfilter",
+      "Position":  32,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Nmaxcustfilter",
+      "Position":  40,
+      "First_Bit": 0,
+      "Size": 32
+    },
+    {
+      "name": "Nfilterindex",
+      "Position":  44,
+      "First_Bit": 0,
+      "Size": 32
+    },
+    {
+      "name": "Lpstrfile",
+      "Position":  48,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Nmaxfile",
+      "Position":  56,
+      "First_Bit": 0,
+      "Size": 32
+    },
+    {
+      "name": "Lpstrfiletitle",
+      "Position":  64,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Nmaxfiletitle",
+      "Position":  72,
+      "First_Bit": 0,
+      "Size": 32
+    },
+    {
+      "name": "Lpstrinitialdir",
+      "Position":  80,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Lpstrtitle",
+      "Position":  88,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Flags",
+      "Position":  96,
+      "First_Bit": 0,
+      "Size": 32
+    },
+    {
+      "name": "Nfileoffset",
+      "Position": 100,
+      "First_Bit": 0,
+      "Size": 16
+    },
+    {
+      "name": "Nfileextension",
+      "Position": 102,
+      "First_Bit": 0,
+      "Size": 16
+    },
+    {
+      "name": "Lpstrdefext",
+      "Position": 104,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Lcustdata",
+      "Position": 112,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Lpfnhook",
+      "Position": 120,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Lptemplatename",
+      "Position": 128,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Pvreserved",
+      "Position": 136,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Dwreserved",
+      "Position": 144,
+      "First_Bit": 0,
+      "Size": 32
+    },
+    {
+      "name": "Flagsex",
+      "Position": 148,
+      "First_Bit": 0,
+      "Size": 32
+    }
+  ]
+}
+,
+{
+  "name": "Gui_Main.Browseinfoa",
+  "location": "gui_main.adb:186:9",
+  "Object_Size": 512,
+  "Value_Size": 480,
+  "Alignment": 8,
+  "record": [
+    {
+      "name": "Hwndowner",
+      "Position":  0,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Pidlroot",
+      "Position":  8,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Pszdisplayname",
+      "Position": 16,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Lpsztitle",
+      "Position": 24,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Ulflags",
+      "Position": 32,
+      "First_Bit": 0,
+      "Size": 32
+    },
+    {
+      "name": "Lpfn",
+      "Position": 40,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Lparam_V",
+      "Position": 48,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Iimage",
+      "Position": 56,
+      "First_Bit": 0,
+      "Size": 32
+    }
+  ]
+}
+,
+{
+  "name": "Gui_Main.Preset_Access",
+  "location": "gui_main.adb:320:9",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Schedule_Access",
+  "location": "gui_main.adb:321:9",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Loaded_File",
+  "location": "gui_main.adb:325:9",
+  "Size": 549312,
+  "Alignment": 8,
+  "record": [
+    {
+      "name": "Path",
+      "Position":  0,
+      "First_Bit": 0,
+      "Size": 128
+    },
+    {
+      "name": "Bytes",
+      "Position": 16,
+      "First_Bit": 0,
+      "Size": 128
+    },
+    {
+      "name": "Header",
+      "Position": 32,
+      "First_Bit": 0,
+      "Size": 128
+    },
+    {
+      "name": "Catalog",
+      "Position": 48,
+      "First_Bit": 0,
+      "Size": 548896
+    }
+  ]
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Index_Type",
+  "location": "a-convec.ads:62:9 [gui_main.adb:332:4]",
+  "Object_Size": 32,
+  "Value_Size": 31,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Element_Type",
+  "location": "a-convec.ads:63:9 [gui_main.adb:332:4]",
+  "Size": 549312,
+  "Alignment": 8,
+  "record": [
+    {
+      "name": "Path",
+      "Position":  0,
+      "First_Bit": 0,
+      "Size": 128
+    },
+    {
+      "name": "Bytes",
+      "Position": 16,
+      "First_Bit": 0,
+      "Size": 128
+    },
+    {
+      "name": "Header",
+      "Position": 32,
+      "First_Bit": 0,
+      "Size": 128
+    },
+    {
+      "name": "Catalog",
+      "Position": 48,
+      "First_Bit": 0,
+      "Size": 548896
+    }
+  ]
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Extended_Index",
+  "location": "a-convec.ads:81:12 [gui_main.adb:332:4]",
+  "Object_Size": 32,
+  "Value_Size": 31,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.No_Index",
+  "location": "a-convec.ads:88:4 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Vector_Iterator_Interfaces.Forward_Iterator",
+  "location": "a-iteint.ads:24:9 [a-convec.ads:119:4 [gui_main.adb:332:4]]",
+  "Size": 64,
+  "Alignment": 8,
+  "record": [
+    {
+      "name": "_Tag",
+      "Position": 0,
+      "First_Bit": 0,
+      "Size": 64
+    }
+  ]
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Vector_Iterator_Interfaces.Reversible_Iterator",
+  "location": "a-iteint.ads:32:9 [a-convec.ads:119:4 [gui_main.adb:332:4]]",
+  "Size": 64,
+  "Alignment": 8,
+  "record": [
+    {
+      "name": "_Tag",
+      "Position": 0,
+      "First_Bit": 0,
+      "Size": 64
+    }
+  ]
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Vector_Iterator_Interfaces.Cursor",
+  "location": "a-iteint.ads:17:9 [a-convec.ads:119:4 [gui_main.adb:332:4]]",
+  "Object_Size": 128,
+  "Value_Size": 96,
+  "Alignment": 8,
+  "record": [
+    {
+      "name": "Container",
+      "Position": 0,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Index",
+      "Position": 8,
+      "First_Bit": 0,
+      "Size": 32
+    }
+  ]
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Implementation.Checks",
+  "location": "a-conhel.ads:77:7 [a-convec.ads:726:4 [gui_main.adb:332:4]]",
+  "Size": 8,
+  "Alignment": 1
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Implementation.T_Check",
+  "location": "a-conhel.ads:78:7 [a-convec.ads:726:4 [gui_main.adb:332:4]]",
+  "Size": 8,
+  "Alignment": 1
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Implementation.Reference_Control_Type",
+  "location": "a-conhel.ads:84:12 [a-convec.ads:726:4 [gui_main.adb:332:4]]",
+  "Size": 128,
+  "Alignment": 8,
+  "record": [
+    {
+      "name": "_Tag",
+      "Position": 0,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "T_Counts",
+      "Position": 8,
+      "First_Bit": 0,
+      "Size": 64
+    }
+  ]
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Implementation.With_Busy",
+  "location": "a-conhel.ads:158:12 [a-convec.ads:726:4 [gui_main.adb:332:4]]",
+  "Size": 128,
+  "Alignment": 8,
+  "record": [
+    {
+      "name": "T_Counts",
+      "discriminant": 1,
+      "Position": 8,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "_Tag",
+      "Position": 0,
+      "First_Bit": 0,
+      "Size": 64
+    }
+  ]
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Implementation.With_Lock",
+  "location": "a-conhel.ads:164:12 [a-convec.ads:726:4 [gui_main.adb:332:4]]",
+  "Size": 128,
+  "Alignment": 8,
+  "record": [
+    {
+      "name": "T_Counts",
+      "discriminant": 1,
+      "Position": 8,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "_Tag",
+      "Position": 0,
+      "First_Bit": 0,
+      "Size": 64
+    }
+  ]
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Elements_Array",
+  "location": "a-convec.ads:729:9 [gui_main.adb:332:4]",
+  "Alignment": 8,
+  "Component_Size": 549312
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Elements_Type",
+  "location": "a-convec.ads:732:9 [gui_main.adb:332:4]",
+  "Size": "??",
+  "Alignment": 8,
+  "record": [
+    {
+      "name": "Last",
+      "discriminant": 1,
+      "Position": 0,
+      "First_Bit": 0,
+      "Size": 32
+    },
+    {
+      "name": "Ea",
+      "Position": 8,
+      "First_Bit": 0,
+      "Size": "??"
+    }
+  ]
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Elements_Access",
+  "location": "a-convec.ads:736:9 [gui_main.adb:332:4]",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Vector",
+  "location": "a-convec.ads:741:9 [gui_main.adb:332:4]",
+  "Size": 256,
+  "Alignment": 8,
+  "record": [
+    {
+      "name": "_Tag",
+      "Position":  0,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Elements",
+      "Position":  8,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Last",
+      "Position": 16,
+      "First_Bit": 0,
+      "Size": 32
+    },
+    {
+      "name": "Tc",
+      "Position": 20,
+      "First_Bit": 0,
+      "Size": 64
+    }
+  ]
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Vector_Access",
+  "location": "a-convec.ads:765:9 [gui_main.adb:332:4]",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Cursor",
+  "location": "a-convec.ads:768:9 [gui_main.adb:332:4]",
+  "Object_Size": 128,
+  "Value_Size": 96,
+  "Alignment": 8,
+  "record": [
+    {
+      "name": "Container",
+      "Position": 0,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Index",
+      "Position": 8,
+      "First_Bit": 0,
+      "Size": 32
+    }
+  ]
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Reference_Control_Type",
+  "location": "a-convec.ads:785:12 [gui_main.adb:332:4]",
+  "Size": 128,
+  "Alignment": 8,
+  "record": [
+    {
+      "name": "_Tag",
+      "Position": 0,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "T_Counts",
+      "Position": 8,
+      "First_Bit": 0,
+      "Size": 64
+    }
+  ]
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Constant_Reference_Type",
+  "location": "a-convec.ads:788:9 [gui_main.adb:332:4]",
+  "Size": 192,
+  "Alignment": 8,
+  "record": [
+    {
+      "name": "Element",
+      "discriminant": 1,
+      "Position": 0,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Control",
+      "Position": 8,
+      "First_Bit": 0,
+      "Size": 128
+    }
+  ]
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Reference_Type",
+  "location": "a-convec.ads:810:9 [gui_main.adb:332:4]",
+  "Size": 192,
+  "Alignment": 8,
+  "record": [
+    {
+      "name": "Element",
+      "discriminant": 1,
+      "Position": 0,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Control",
+      "Position": 8,
+      "First_Bit": 0,
+      "Size": 128
+    }
+  ]
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Element_Access",
+  "location": "a-convec.ads:847:9 [gui_main.adb:332:4]",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.No_Element",
+  "location": "a-convec.ads:853:4 [gui_main.adb:332:4]",
+  "Size": 128,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Empty_Vector",
+  "location": "a-convec.ads:855:4 [gui_main.adb:332:4]",
+  "Size": 256,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Iterator",
+  "location": "a-convec.ads:857:9 [gui_main.adb:332:4]",
+  "Size": 256,
+  "Alignment": 8,
+  "record": [
+    {
+      "name": "_Tag",
+      "Position":  0,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "V521b",
+      "Position":  8,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Container",
+      "Position": 16,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Index",
+      "Position": 24,
+      "First_Bit": 0,
+      "Size": 32
+    }
+  ]
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref",
+  "location": "gui_main.adb:335:9",
+  "Size": 64,
+  "Alignment": 4,
+  "record": [
+    {
+      "name": "File_Idx",
+      "Position": 0,
+      "First_Bit": 0,
+      "Size": 32
+    },
+    {
+      "name": "Preset_Idx",
+      "Position": 4,
+      "First_Bit": 0,
+      "Size": 32
+    }
+  ]
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Index_Type",
+  "location": "a-convec.ads:62:9 [gui_main.adb:340:4]",
+  "Object_Size": 32,
+  "Value_Size": 31,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Element_Type",
+  "location": "a-convec.ads:63:9 [gui_main.adb:340:4]",
+  "Size": 64,
+  "Alignment": 4,
+  "record": [
+    {
+      "name": "File_Idx",
+      "Position": 0,
+      "First_Bit": 0,
+      "Size": 32
+    },
+    {
+      "name": "Preset_Idx",
+      "Position": 4,
+      "First_Bit": 0,
+      "Size": 32
+    }
+  ]
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Extended_Index",
+  "location": "a-convec.ads:81:12 [gui_main.adb:340:4]",
+  "Object_Size": 32,
+  "Value_Size": 31,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.No_Index",
+  "location": "a-convec.ads:88:4 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Vector_Iterator_Interfaces.Forward_Iterator",
+  "location": "a-iteint.ads:24:9 [a-convec.ads:119:4 [gui_main.adb:340:4]]",
+  "Size": 64,
+  "Alignment": 8,
+  "record": [
+    {
+      "name": "_Tag",
+      "Position": 0,
+      "First_Bit": 0,
+      "Size": 64
+    }
+  ]
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Vector_Iterator_Interfaces.Reversible_Iterator",
+  "location": "a-iteint.ads:32:9 [a-convec.ads:119:4 [gui_main.adb:340:4]]",
+  "Size": 64,
+  "Alignment": 8,
+  "record": [
+    {
+      "name": "_Tag",
+      "Position": 0,
+      "First_Bit": 0,
+      "Size": 64
+    }
+  ]
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Vector_Iterator_Interfaces.Cursor",
+  "location": "a-iteint.ads:17:9 [a-convec.ads:119:4 [gui_main.adb:340:4]]",
+  "Object_Size": 128,
+  "Value_Size": 96,
+  "Alignment": 8,
+  "record": [
+    {
+      "name": "Container",
+      "Position": 0,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Index",
+      "Position": 8,
+      "First_Bit": 0,
+      "Size": 32
+    }
+  ]
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Implementation.Checks",
+  "location": "a-conhel.ads:77:7 [a-convec.ads:726:4 [gui_main.adb:340:4]]",
+  "Size": 8,
+  "Alignment": 1
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Implementation.T_Check",
+  "location": "a-conhel.ads:78:7 [a-convec.ads:726:4 [gui_main.adb:340:4]]",
+  "Size": 8,
+  "Alignment": 1
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Implementation.Reference_Control_Type",
+  "location": "a-conhel.ads:84:12 [a-convec.ads:726:4 [gui_main.adb:340:4]]",
+  "Size": 128,
+  "Alignment": 8,
+  "record": [
+    {
+      "name": "_Tag",
+      "Position": 0,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "T_Counts",
+      "Position": 8,
+      "First_Bit": 0,
+      "Size": 64
+    }
+  ]
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Implementation.With_Busy",
+  "location": "a-conhel.ads:158:12 [a-convec.ads:726:4 [gui_main.adb:340:4]]",
+  "Size": 128,
+  "Alignment": 8,
+  "record": [
+    {
+      "name": "T_Counts",
+      "discriminant": 1,
+      "Position": 8,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "_Tag",
+      "Position": 0,
+      "First_Bit": 0,
+      "Size": 64
+    }
+  ]
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Implementation.With_Lock",
+  "location": "a-conhel.ads:164:12 [a-convec.ads:726:4 [gui_main.adb:340:4]]",
+  "Size": 128,
+  "Alignment": 8,
+  "record": [
+    {
+      "name": "T_Counts",
+      "discriminant": 1,
+      "Position": 8,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "_Tag",
+      "Position": 0,
+      "First_Bit": 0,
+      "Size": 64
+    }
+  ]
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Elements_Array",
+  "location": "a-convec.ads:729:9 [gui_main.adb:340:4]",
+  "Alignment": 4,
+  "Component_Size": 64
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Elements_Type",
+  "location": "a-convec.ads:732:9 [gui_main.adb:340:4]",
+  "Size": "??",
+  "Alignment": 4,
+  "record": [
+    {
+      "name": "Last",
+      "discriminant": 1,
+      "Position": 0,
+      "First_Bit": 0,
+      "Size": 32
+    },
+    {
+      "name": "Ea",
+      "Position": 4,
+      "First_Bit": 0,
+      "Size": "??"
+    }
+  ]
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Elements_Access",
+  "location": "a-convec.ads:736:9 [gui_main.adb:340:4]",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Vector",
+  "location": "a-convec.ads:741:9 [gui_main.adb:340:4]",
+  "Size": 256,
+  "Alignment": 8,
+  "record": [
+    {
+      "name": "_Tag",
+      "Position":  0,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Elements",
+      "Position":  8,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Last",
+      "Position": 16,
+      "First_Bit": 0,
+      "Size": 32
+    },
+    {
+      "name": "Tc",
+      "Position": 20,
+      "First_Bit": 0,
+      "Size": 64
+    }
+  ]
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Vector_Access",
+  "location": "a-convec.ads:765:9 [gui_main.adb:340:4]",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Cursor",
+  "location": "a-convec.ads:768:9 [gui_main.adb:340:4]",
+  "Object_Size": 128,
+  "Value_Size": 96,
+  "Alignment": 8,
+  "record": [
+    {
+      "name": "Container",
+      "Position": 0,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Index",
+      "Position": 8,
+      "First_Bit": 0,
+      "Size": 32
+    }
+  ]
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Reference_Control_Type",
+  "location": "a-convec.ads:785:12 [gui_main.adb:340:4]",
+  "Size": 128,
+  "Alignment": 8,
+  "record": [
+    {
+      "name": "_Tag",
+      "Position": 0,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "T_Counts",
+      "Position": 8,
+      "First_Bit": 0,
+      "Size": 64
+    }
+  ]
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Constant_Reference_Type",
+  "location": "a-convec.ads:788:9 [gui_main.adb:340:4]",
+  "Size": 192,
+  "Alignment": 8,
+  "record": [
+    {
+      "name": "Element",
+      "discriminant": 1,
+      "Position": 0,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Control",
+      "Position": 8,
+      "First_Bit": 0,
+      "Size": 128
+    }
+  ]
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Reference_Type",
+  "location": "a-convec.ads:810:9 [gui_main.adb:340:4]",
+  "Size": 192,
+  "Alignment": 8,
+  "record": [
+    {
+      "name": "Element",
+      "discriminant": 1,
+      "Position": 0,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Control",
+      "Position": 8,
+      "First_Bit": 0,
+      "Size": 128
+    }
+  ]
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Element_Access",
+  "location": "a-convec.ads:847:9 [gui_main.adb:340:4]",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.No_Element",
+  "location": "a-convec.ads:853:4 [gui_main.adb:340:4]",
+  "Size": 128,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Empty_Vector",
+  "location": "a-convec.ads:855:4 [gui_main.adb:340:4]",
+  "Size": 256,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Iterator",
+  "location": "a-convec.ads:857:9 [gui_main.adb:340:4]",
+  "Size": 256,
+  "Alignment": 8,
+  "record": [
+    {
+      "name": "_Tag",
+      "Position":  0,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "V1371b",
+      "Position":  8,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Container",
+      "Position": 16,
+      "First_Bit": 0,
+      "Size": 64
+    },
+    {
+      "name": "Index",
+      "Position": 24,
+      "First_Bit": 0,
+      "Size": 32
+    }
+  ]
+}
+,
+{
+  "name": "Gui_Main.G_Inst",
+  "location": "gui_main.adb:343:4",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.G_Font",
+  "location": "gui_main.adb:344:4",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.G_Main_Hwnd",
+  "location": "gui_main.adb:345:4",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.G_Edit_Input",
+  "location": "gui_main.adb:346:4",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.G_Btn_Clear",
+  "location": "gui_main.adb:347:4",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.G_List_Presets",
+  "location": "gui_main.adb:348:4",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.G_Edit_Desc",
+  "location": "gui_main.adb:349:4",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.G_Chk_Norm",
+  "location": "gui_main.adb:350:4",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.G_Edit_Wav_Min",
+  "location": "gui_main.adb:351:4",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.G_Btn_Conv_One",
+  "location": "gui_main.adb:352:4",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.G_Btn_Conv_Here",
+  "location": "gui_main.adb:353:4",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.G_Btn_Conv_All",
+  "location": "gui_main.adb:354:4",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.G_Btn_Wav_One",
+  "location": "gui_main.adb:355:4",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.G_Btn_Wav_Here",
+  "location": "gui_main.adb:356:4",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.G_Btn_Wav_All",
+  "location": "gui_main.adb:357:4",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.G_Btn_Open_Gna",
+  "location": "gui_main.adb:358:4",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.G_Lbl_Status",
+  "location": "gui_main.adb:359:4",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Export_Format",
+  "location": "gui_main.adb:361:9",
+  "Object_Size": 8,
+  "Value_Size": 1,
+  "Alignment": 1
+}
+,
+{
+  "name": "Gui_Main.G_Files",
+  "location": "gui_main.adb:363:4",
+  "Size": 256,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.G_Presets",
+  "location": "gui_main.adb:364:4",
+  "Size": 256,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.G_Preset_Ptr",
+  "location": "gui_main.adb:365:4",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.G_Schedule_Ptr",
+  "location": "gui_main.adb:366:4",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.G_Last_Output",
+  "location": "gui_main.adb:368:4",
+  "Size": 128,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Format_Duration.Total_Sec",
+  "location": "gui_main.adb:380:7",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Format_Duration.Mins",
+  "location": "gui_main.adb:381:7",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Format_Duration.Secs",
+  "location": "gui_main.adb:382:7",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Extract_C_String.Len",
+  "location": "gui_main.adb:393:7",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Extract_C_String.B_2.Res",
+  "location": "gui_main.adb:400:10",
+  "Size": "??",
+  "Alignment": 1
+}
+,
+{
+  "name": "Gui_Main.Set_Status.Dummy",
+  "location": "gui_main.adb:410:7",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.To_Crlf.Max_Out",
+  "location": "gui_main.adb:416:7",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.To_Crlf.Out_Buf",
+  "location": "gui_main.adb:417:7",
+  "Size": "??",
+  "Alignment": 1
+}
+,
+{
+  "name": "Gui_Main.To_Crlf.Pos",
+  "location": "gui_main.adb:418:7",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Refresh_Controls_State.Has_Presets",
+  "location": "gui_main.adb:449:7",
+  "Size": 8,
+  "Alignment": 1
+}
+,
+{
+  "name": "Gui_Main.Refresh_Controls_State.Num_Files",
+  "location": "gui_main.adb:450:7",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Refresh_Controls_State.Num_Presets",
+  "location": "gui_main.adb:451:7",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Refresh_Controls_State.Dummy_B",
+  "location": "gui_main.adb:452:7",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Update_Selected_Preset_Details.Sel",
+  "location": "gui_main.adb:475:7",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Update_Selected_Preset_Details.Ref",
+  "location": "gui_main.adb:476:7",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Update_Selected_Preset_Details.Next_Off",
+  "location": "gui_main.adb:477:7",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Update_Selected_Preset_Details.P_Status",
+  "location": "gui_main.adb:478:7",
+  "Size": 8,
+  "Alignment": 1
+}
+,
+{
+  "name": "Gui_Main.Update_Selected_Preset_Details.Dummy",
+  "location": "gui_main.adb:479:7",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Update_Selected_Preset_Details.Crlf",
+  "location": "gui_main.adb:480:7",
+  "Size": 16,
+  "Alignment": 2
+}
+,
+{
+  "name": "Gui_Main.Update_Selected_Preset_Details.B_6.B_7.Max_V",
+  "location": "gui_main.adb:514:13",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Update_Selected_Preset_Details.B_6.B_7.Desc",
+  "location": "gui_main.adb:515:13",
+  "Size": "??",
+  "Alignment": 1
+}
+,
+{
+  "name": "Gui_Main.Clear_All_Files.Dummy_L",
+  "location": "gui_main.adb:541:7",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Clear_All_Files.Dummy_B",
+  "location": "gui_main.adb:542:7",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Clear_All_Files.B_11.Ptr",
+  "location": "gui_main.adb:546:13",
+  "Size": 128,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Add_Single_Bwg_File.Raw_Bytes",
+  "location": "gui_main.adb:566:7",
+  "Size": 128,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Add_Single_Bwg_File.Read_Ok",
+  "location": "gui_main.adb:567:7",
+  "Size": 8,
+  "Alignment": 1
+}
+,
+{
+  "name": "Gui_Main.Add_Single_Bwg_File.Hdr",
+  "location": "gui_main.adb:568:7",
+  "Size": 128,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Add_Single_Bwg_File.Cat",
+  "location": "gui_main.adb:569:7",
+  "Size": 548896,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Add_Single_Bwg_File.P_Status",
+  "location": "gui_main.adb:570:7",
+  "Size": 8,
+  "Alignment": 1
+}
+,
+{
+  "name": "Gui_Main.Add_Single_Bwg_File.Next_Off",
+  "location": "gui_main.adb:571:7",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Add_Single_Bwg_File.File_Idx",
+  "location": "gui_main.adb:572:7",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Add_Single_Bwg_File.Dummy_L",
+  "location": "gui_main.adb:574:7",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Add_Single_Bwg_File.B_13.Global_Num",
+  "location": "gui_main.adb:619:13",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Add_Path_Or_Directory.B_14.Search",
+  "location": "gui_main.adb:654:13",
+  "Size": 128,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Add_Path_Or_Directory.B_14.Item",
+  "location": "gui_main.adb:655:13",
+  "Size": 512,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Add_Path_Or_Directory.B_14.B_16.F_Ignored",
+  "location": "gui_main.adb:662:19",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Finalize_Add_Batch.Sel",
+  "location": "gui_main.adb:686:7",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Finalize_Add_Batch.Dummy_L",
+  "location": "gui_main.adb:687:7",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Finalize_Add_Batch.Dummy_B",
+  "location": "gui_main.adb:688:7",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Is_Normalize_Checked.Res",
+  "location": "gui_main.adb:727:7",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Get_Wav_Max_Seconds.Buf",
+  "location": "gui_main.adb:733:7",
+  "Size": 256,
+  "Alignment": 1
+}
+,
+{
+  "name": "Gui_Main.Get_Wav_Max_Seconds.Len",
+  "location": "gui_main.adb:734:7",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Get_Wav_Max_Seconds.Mins",
+  "location": "gui_main.adb:735:7",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Convert_One_Preset_To_File.C_Status",
+  "location": "gui_main.adb:774:7",
+  "Size": 8,
+  "Alignment": 1
+}
+,
+{
+  "name": "Gui_Main.Convert_One_Preset_To_File.W_Plan",
+  "location": "gui_main.adb:775:7",
+  "Size": 6656,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Convert_One_Preset_To_File.Write_Ok",
+  "location": "gui_main.adb:776:7",
+  "Size": 8,
+  "Alignment": 1
+}
+,
+{
+  "name": "Gui_Main.Convert_One_Preset_To_File.B_18.Sec",
+  "location": "gui_main.adb:808:13",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Remember_Output.Dummy_B",
+  "location": "gui_main.adb:818:7",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Do_Browse_Open.Big_Char_Array_Access",
+  "location": "gui_main.adb:826:12",
+  "Size": 128,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Do_Browse_Open.Buf_Len",
+  "location": "gui_main.adb:829:7",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Do_Browse_Open.File_Buf",
+  "location": "gui_main.adb:830:7",
+  "Size": 128,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Do_Browse_Open.Ofn",
+  "location": "gui_main.adb:838:7",
+  "Size": 1216,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Do_Browse_Open.Added_Files",
+  "location": "gui_main.adb:840:7",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Do_Browse_Open.Added_Presets",
+  "location": "gui_main.adb:841:7",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Do_Browse_Open.Failed_Files",
+  "location": "gui_main.adb:842:7",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Do_Browse_Open.Skipped_Dups",
+  "location": "gui_main.adb:843:7",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Do_Browse_Open.B_19.Next_Pos",
+  "location": "gui_main.adb:862:13",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Do_Convert_Selected.Sel",
+  "location": "gui_main.adb:891:7",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Do_Convert_Selected.Ref",
+  "location": "gui_main.adb:892:7",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Do_Convert_Selected.Next_Off",
+  "location": "gui_main.adb:893:7",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Do_Convert_Selected.P_Status",
+  "location": "gui_main.adb:894:7",
+  "Size": 8,
+  "Alignment": 1
+}
+,
+{
+  "name": "Gui_Main.Do_Convert_Selected.Safe",
+  "location": "gui_main.adb:895:7",
+  "Size": 2080,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Do_Convert_Selected.File_Buf",
+  "location": "gui_main.adb:896:7",
+  "Size": 8192,
+  "Alignment": 1
+}
+,
+{
+  "name": "Gui_Main.Do_Convert_Selected.Ofn",
+  "location": "gui_main.adb:911:7",
+  "Size": 1216,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Do_Convert_Selected.Detail",
+  "location": "gui_main.adb:912:7",
+  "Size": 128,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Do_Convert_Selected.Err_Msg",
+  "location": "gui_main.adb:913:7",
+  "Size": 128,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Do_Convert_Selected.Ok",
+  "location": "gui_main.adb:914:7",
+  "Size": 8,
+  "Alignment": 1
+}
+,
+{
+  "name": "Gui_Main.Do_Convert_Selected.Dummy_B",
+  "location": "gui_main.adb:915:7",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Do_Convert_Selected.B_25.Use_Fmt",
+  "location": "gui_main.adb:968:10",
+  "Size": 8,
+  "Alignment": 1
+}
+,
+{
+  "name": "Gui_Main.Strip_Extension.Dot",
+  "location": "gui_main.adb:997:7",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Do_Convert_All_In_Place.Converted",
+  "location": "gui_main.adb:1013:7",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Do_Convert_All_In_Place.Total_P",
+  "location": "gui_main.adb:1014:7",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Do_Convert_All_In_Place.Next_Off",
+  "location": "gui_main.adb:1015:7",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Do_Convert_All_In_Place.P_Status",
+  "location": "gui_main.adb:1016:7",
+  "Size": 8,
+  "Alignment": 1
+}
+,
+{
+  "name": "Gui_Main.Do_Convert_All_In_Place.Safe",
+  "location": "gui_main.adb:1017:7",
+  "Size": 2080,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Do_Convert_All_In_Place.Dummy_B",
+  "location": "gui_main.adb:1018:7",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Do_Convert_All_In_Place.Norm",
+  "location": "gui_main.adb:1019:7",
+  "Size": 8,
+  "Alignment": 1
+}
+,
+{
+  "name": "Gui_Main.Do_Convert_All_In_Place.Max_Sec",
+  "location": "gui_main.adb:1020:7",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Do_Convert_All_In_Place.First_Out",
+  "location": "gui_main.adb:1023:7",
+  "Size": 128,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Do_Convert_All_In_Place.Detail",
+  "location": "gui_main.adb:1024:7",
+  "Size": 128,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Do_Convert_All_In_Place.Err_Msg",
+  "location": "gui_main.adb:1025:7",
+  "Size": 128,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Do_Convert_All_In_Place.Ok",
+  "location": "gui_main.adb:1026:7",
+  "Size": 8,
+  "Alignment": 1
+}
+,
+{
+  "name": "Gui_Main.Do_Convert_All_In_Place.B_28.Multi",
+  "location": "gui_main.adb:1039:13",
+  "Size": 8,
+  "Alignment": 1
+}
+,
+{
+  "name": "Gui_Main.Do_Convert_All.Disp_Buf",
+  "location": "gui_main.adb:1106:7",
+  "Size": 8192,
+  "Alignment": 1
+}
+,
+{
+  "name": "Gui_Main.Do_Convert_All.Path_Buf",
+  "location": "gui_main.adb:1107:7",
+  "Size": 8192,
+  "Alignment": 1
+}
+,
+{
+  "name": "Gui_Main.Do_Convert_All.Bi",
+  "location": "gui_main.adb:1111:7",
+  "Size": 512,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Do_Convert_All.Pidl",
+  "location": "gui_main.adb:1112:7",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Do_Convert_All.Converted",
+  "location": "gui_main.adb:1113:7",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Do_Convert_All.Total_P",
+  "location": "gui_main.adb:1114:7",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Do_Convert_All.Next_Off",
+  "location": "gui_main.adb:1115:7",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Do_Convert_All.P_Status",
+  "location": "gui_main.adb:1116:7",
+  "Size": 8,
+  "Alignment": 1
+}
+,
+{
+  "name": "Gui_Main.Do_Convert_All.Safe",
+  "location": "gui_main.adb:1117:7",
+  "Size": 2080,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Do_Convert_All.Dummy_B",
+  "location": "gui_main.adb:1118:7",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Do_Convert_All.B_31.Norm",
+  "location": "gui_main.adb:1144:10",
+  "Size": 8,
+  "Alignment": 1
+}
+,
+{
+  "name": "Gui_Main.Do_Convert_All.B_31.Max_Sec",
+  "location": "gui_main.adb:1145:10",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Do_Convert_All.B_31.First_Out",
+  "location": "gui_main.adb:1146:10",
+  "Size": 128,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Do_Convert_All.B_31.Detail",
+  "location": "gui_main.adb:1147:10",
+  "Size": 128,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Do_Convert_All.B_31.Err_Msg",
+  "location": "gui_main.adb:1148:10",
+  "Size": 128,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Do_Convert_All.B_31.Ok",
+  "location": "gui_main.adb:1149:10",
+  "Size": 8,
+  "Alignment": 1
+}
+,
+{
+  "name": "Gui_Main.Do_Convert_All.B_31.B_33.Ref",
+  "location": "gui_main.adb:1153:16",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Do_Open_In_Gnaural.Gnaural_Exe",
+  "location": "gui_main.adb:1207:7",
+  "Size": 336,
+  "Alignment": 1
+}
+,
+{
+  "name": "Gui_Main.Do_Open_In_Gnaural.Dummy_H",
+  "location": "gui_main.adb:1208:7",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Apply_Font.Dummy",
+  "location": "gui_main.adb:1232:7",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Make_Child.Ctrl",
+  "location": "gui_main.adb:1248:7",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Window_Proc.Dummy_H",
+  "location": "gui_main.adb:1265:7",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Window_Proc.Dummy_L",
+  "location": "gui_main.adb:1266:7",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Window_Proc.Dummy_B",
+  "location": "gui_main.adb:1267:7",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Window_Proc.B_36.Ctrl_Id",
+  "location": "gui_main.adb:1382:16",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Window_Proc.B_36.Code",
+  "location": "gui_main.adb:1383:16",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Window_Proc.B_37.Drop",
+  "location": "gui_main.adb:1418:16",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Window_Proc.B_37.Count",
+  "location": "gui_main.adb:1419:16",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Window_Proc.B_37.Added_Files",
+  "location": "gui_main.adb:1421:16",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Window_Proc.B_37.Added_Presets",
+  "location": "gui_main.adb:1422:16",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Window_Proc.B_37.Failed_Files",
+  "location": "gui_main.adb:1423:16",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Window_Proc.B_37.Skipped_Dups",
+  "location": "gui_main.adb:1424:16",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Window_Proc.B_37.B_39.Buf",
+  "location": "gui_main.adb:1429:25",
+  "Size": 8192,
+  "Alignment": 1
+}
+,
+{
+  "name": "Gui_Main.Window_Proc.B_37.B_39.Got",
+  "location": "gui_main.adb:1430:25",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Class_Name",
+  "location": "gui_main.adb:1458:4",
+  "Size": 152,
+  "Alignment": 1
+}
+,
+{
+  "name": "Gui_Main.Wc",
+  "location": "gui_main.adb:1460:4",
+  "Size": 640,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Atom",
+  "location": "gui_main.adb:1461:4",
+  "Size": 16,
+  "Alignment": 2
+}
+,
+{
+  "name": "Gui_Main.Hwnd",
+  "location": "gui_main.adb:1462:4",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Msg_Item",
+  "location": "gui_main.adb:1463:4",
+  "Size": 384,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Dummy_B",
+  "location": "gui_main.adb:1464:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Dummy_L",
+  "location": "gui_main.adb:1465:4",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.B_42.Ptr",
+  "location": "gui_main.adb:1513:10",
+  "Size": 128,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.\"=\".B_1.Lock_Left",
+  "location": "a-convec.adb:117:10 [gui_main.adb:332:4]",
+  "Size": 128,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.\"=\".B_1.Lock_Right",
+  "location": "a-convec.adb:118:10 [gui_main.adb:332:4]",
+  "Size": 128,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Adjust.B_3.L",
+  "location": "a-convec.adb:148:10 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Append.B_4.New_Last",
+  "location": "a-convec.adb:223:13 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Constant_Reference.B_5.Tc",
+  "location": "a-convec.adb:313:10 [gui_main.adb:332:4]",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Constant_Reference.B_6.Tc",
+  "location": "a-convec.adb:335:10 [gui_main.adb:332:4]",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Copy.C",
+  "location": "a-convec.adb:367:7 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Delete.Old_Last",
+  "location": "a-convec.adb:397:7 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Delete.New_Last",
+  "location": "a-convec.adb:398:7 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Delete.Count2",
+  "location": "a-convec.adb:399:7 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Delete.J",
+  "location": "a-convec.adb:400:7 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Finalize.X",
+  "location": "a-convec.adb:642:7 [gui_main.adb:332:4]",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Find.B_8.Lock",
+  "location": "a-convec.adb:682:10 [gui_main.adb:332:4]",
+  "Size": 128,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Find_Index.Lock",
+  "location": "a-convec.adb:706:7 [gui_main.adb:332:4]",
+  "Size": 128,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Insert.Old_Length",
+  "location": "a-convec.adb:966:7 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Insert.Max_Length",
+  "location": "a-convec.adb:968:7 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Insert.New_Length",
+  "location": "a-convec.adb:969:7 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Insert.New_Last",
+  "location": "a-convec.adb:970:7 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Insert.Index",
+  "location": "a-convec.adb:972:7 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Insert.J",
+  "location": "a-convec.adb:973:7 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Insert.New_Capacity",
+  "location": "a-convec.adb:975:7 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Insert.Dst_Last",
+  "location": "a-convec.adb:976:7 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Insert.Dst",
+  "location": "a-convec.adb:977:7 [gui_main.adb:332:4]",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Insert.B_19.X",
+  "location": "a-convec.adb:1305:10 [gui_main.adb:332:4]",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Insert_Vector.N",
+  "location": "a-convec.adb:1328:7 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Insert_Vector.J",
+  "location": "a-convec.adb:1329:7 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Insert_Vector.B_20.L",
+  "location": "a-convec.adb:1374:10 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Insert_Vector.B_20.Src_Index_Subtype",
+  "location": "a-convec.adb:1376:18 [gui_main.adb:332:4]",
+  "Object_Size": 32,
+  "Value_Size": 31,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Insert_Vector.B_20.K",
+  "location": "a-convec.adb:1382:10 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Insert_Vector.B_21.F",
+  "location": "a-convec.adb:1418:10 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Insert_Vector.B_21.Src_Index_Subtype",
+  "location": "a-convec.adb:1420:18 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Insert_Vector.B_21.K",
+  "location": "a-convec.adb:1426:10 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Insert_Vector.Index",
+  "location": "a-convec.adb:1449:7 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Insert_Vector.Index",
+  "location": "a-convec.adb:1483:7 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Insert.Index",
+  "location": "a-convec.adb:1525:7 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Insert.Index",
+  "location": "a-convec.adb:1560:7 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Insert.New_Item",
+  "location": "a-convec.adb:1601:7 [gui_main.adb:332:4]",
+  "Size": 549312,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Insert.New_Item",
+  "location": "a-convec.adb:1614:7 [gui_main.adb:332:4]",
+  "Size": 549312,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Insert_Space.Old_Length",
+  "location": "a-convec.adb:1629:7 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Insert_Space.Max_Length",
+  "location": "a-convec.adb:1631:7 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Insert_Space.New_Length",
+  "location": "a-convec.adb:1632:7 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Insert_Space.New_Last",
+  "location": "a-convec.adb:1633:7 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Insert_Space.Index",
+  "location": "a-convec.adb:1635:7 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Insert_Space.J",
+  "location": "a-convec.adb:1636:7 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Insert_Space.New_Capacity",
+  "location": "a-convec.adb:1638:7 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Insert_Space.Dst_Last",
+  "location": "a-convec.adb:1639:7 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Insert_Space.Dst",
+  "location": "a-convec.adb:1640:7 [gui_main.adb:332:4]",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Insert_Space.B_25.X",
+  "location": "a-convec.adb:1958:10 [gui_main.adb:332:4]",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Insert_Space.Index",
+  "location": "a-convec.adb:1982:7 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Iterate.Busy",
+  "location": "a-convec.adb:2035:7 [gui_main.adb:332:4]",
+  "Size": 128,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Iterate.V",
+  "location": "a-convec.adb:2046:7 [gui_main.adb:332:4]",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Iterate.V",
+  "location": "a-convec.adb:2072:7 [gui_main.adb:332:4]",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Length.L",
+  "location": "a-convec.adb:2182:7 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Length.F",
+  "location": "a-convec.adb:2183:7 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Move.B_27.Target_Elements",
+  "location": "a-convec.adb:2228:10 [gui_main.adb:332:4]",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Pseudo_Reference.Tc",
+  "location": "a-convec.adb:2343:7 [gui_main.adb:332:4]",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Put_Image.First_Time",
+  "location": "a-convec.adb:2357:7 [gui_main.adb:332:4]",
+  "Size": 8,
+  "Alignment": 1
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Query_Element.Lock",
+  "location": "a-convec.adb:2384:7 [gui_main.adb:332:4]",
+  "Size": 128,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Read.Length",
+  "location": "a-convec.adb:2413:7 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Read.Last",
+  "location": "a-convec.adb:2414:7 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Reference.B_30.Tc",
+  "location": "a-convec.adb:2480:10 [gui_main.adb:332:4]",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Reference.B_31.Tc",
+  "location": "a-convec.adb:2502:10 [gui_main.adb:332:4]",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Reserve_Capacity.N",
+  "location": "a-convec.adb:2564:7 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Reserve_Capacity.Index",
+  "location": "a-convec.adb:2566:7 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Reserve_Capacity.Last",
+  "location": "a-convec.adb:2567:7 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Reserve_Capacity.B_32.X",
+  "location": "a-convec.adb:2591:16 [gui_main.adb:332:4]",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Reserve_Capacity.B_33.Src_Index_Subtype",
+  "location": "a-convec.adb:2618:24 [gui_main.adb:332:4]",
+  "Object_Size": 32,
+  "Value_Size": 31,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Reserve_Capacity.B_33.X",
+  "location": "a-convec.adb:2624:16 [gui_main.adb:332:4]",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Reserve_Capacity.B_34.Src_Index_Subtype",
+  "location": "a-convec.adb:2757:24 [gui_main.adb:332:4]",
+  "Object_Size": 32,
+  "Value_Size": 31,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Reserve_Capacity.B_34.X",
+  "location": "a-convec.adb:2763:16 [gui_main.adb:332:4]",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Reserve_Capacity.B_35.E",
+  "location": "a-convec.adb:2817:10 [gui_main.adb:332:4]",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Reserve_Capacity.B_35.B_36.Index_Subtype",
+  "location": "a-convec.adb:2825:21 [gui_main.adb:332:4]",
+  "Object_Size": 32,
+  "Value_Size": 31,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Reserve_Capacity.B_35.B_37.X",
+  "location": "a-convec.adb:2846:13 [gui_main.adb:332:4]",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Reverse_Elements.B_38.K",
+  "location": "a-convec.adb:2886:10 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Reverse_Elements.B_38.J",
+  "location": "a-convec.adb:2887:10 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Reverse_Elements.B_38.B_40.Ek",
+  "location": "a-convec.adb:2895:16 [gui_main.adb:332:4]",
+  "Size": 549312,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Reverse_Find.Last",
+  "location": "a-convec.adb:2916:7 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Reverse_Find.B_41.Lock",
+  "location": "a-convec.adb:2934:10 [gui_main.adb:332:4]",
+  "Size": 128,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Reverse_Find_Index.Lock",
+  "location": "a-convec.adb:2958:7 [gui_main.adb:332:4]",
+  "Size": 128,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Reverse_Find_Index.Last",
+  "location": "a-convec.adb:2960:7 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Reverse_Iterate.Busy",
+  "location": "a-convec.adb:2981:7 [gui_main.adb:332:4]",
+  "Size": 128,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Set_Length.Count",
+  "location": "a-convec.adb:2993:7 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Swap.B_45.Ei_Copy",
+  "location": "a-convec.adb:3037:10 [gui_main.adb:332:4]",
+  "Size": 549312,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.To_Vector.Index",
+  "location": "a-convec.adb:3100:7 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.To_Vector.Last",
+  "location": "a-convec.adb:3101:7 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.To_Vector.Elements",
+  "location": "a-convec.adb:3102:7 [gui_main.adb:332:4]",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.To_Vector.Index",
+  "location": "a-convec.adb:3192:7 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.To_Vector.Last",
+  "location": "a-convec.adb:3193:7 [gui_main.adb:332:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.To_Vector.Elements",
+  "location": "a-convec.adb:3194:7 [gui_main.adb:332:4]",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.File_Vectors.Update_Element.Lock",
+  "location": "a-convec.adb:3289:7 [gui_main.adb:332:4]",
+  "Size": 128,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.\"=\".B_1.Lock_Left",
+  "location": "a-convec.adb:117:10 [gui_main.adb:340:4]",
+  "Size": 128,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.\"=\".B_1.Lock_Right",
+  "location": "a-convec.adb:118:10 [gui_main.adb:340:4]",
+  "Size": 128,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Adjust.B_3.L",
+  "location": "a-convec.adb:148:10 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Append.B_4.New_Last",
+  "location": "a-convec.adb:223:13 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Constant_Reference.B_5.Tc",
+  "location": "a-convec.adb:313:10 [gui_main.adb:340:4]",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Constant_Reference.B_6.Tc",
+  "location": "a-convec.adb:335:10 [gui_main.adb:340:4]",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Copy.C",
+  "location": "a-convec.adb:367:7 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Delete.Old_Last",
+  "location": "a-convec.adb:397:7 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Delete.New_Last",
+  "location": "a-convec.adb:398:7 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Delete.Count2",
+  "location": "a-convec.adb:399:7 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Delete.J",
+  "location": "a-convec.adb:400:7 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Finalize.X",
+  "location": "a-convec.adb:642:7 [gui_main.adb:340:4]",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Find.B_8.Lock",
+  "location": "a-convec.adb:682:10 [gui_main.adb:340:4]",
+  "Size": 128,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Find_Index.Lock",
+  "location": "a-convec.adb:706:7 [gui_main.adb:340:4]",
+  "Size": 128,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Insert.Old_Length",
+  "location": "a-convec.adb:966:7 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Insert.Max_Length",
+  "location": "a-convec.adb:968:7 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Insert.New_Length",
+  "location": "a-convec.adb:969:7 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Insert.New_Last",
+  "location": "a-convec.adb:970:7 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Insert.Index",
+  "location": "a-convec.adb:972:7 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Insert.J",
+  "location": "a-convec.adb:973:7 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Insert.New_Capacity",
+  "location": "a-convec.adb:975:7 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Insert.Dst_Last",
+  "location": "a-convec.adb:976:7 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Insert.Dst",
+  "location": "a-convec.adb:977:7 [gui_main.adb:340:4]",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Insert.B_19.X",
+  "location": "a-convec.adb:1305:10 [gui_main.adb:340:4]",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Insert_Vector.N",
+  "location": "a-convec.adb:1328:7 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Insert_Vector.J",
+  "location": "a-convec.adb:1329:7 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Insert_Vector.B_20.L",
+  "location": "a-convec.adb:1374:10 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Insert_Vector.B_20.Src_Index_Subtype",
+  "location": "a-convec.adb:1376:18 [gui_main.adb:340:4]",
+  "Object_Size": 32,
+  "Value_Size": 31,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Insert_Vector.B_20.K",
+  "location": "a-convec.adb:1382:10 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Insert_Vector.B_21.F",
+  "location": "a-convec.adb:1418:10 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Insert_Vector.B_21.Src_Index_Subtype",
+  "location": "a-convec.adb:1420:18 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Insert_Vector.B_21.K",
+  "location": "a-convec.adb:1426:10 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Insert_Vector.Index",
+  "location": "a-convec.adb:1449:7 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Insert_Vector.Index",
+  "location": "a-convec.adb:1483:7 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Insert.Index",
+  "location": "a-convec.adb:1525:7 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Insert.Index",
+  "location": "a-convec.adb:1560:7 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Insert.New_Item",
+  "location": "a-convec.adb:1601:7 [gui_main.adb:340:4]",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Insert.New_Item",
+  "location": "a-convec.adb:1614:7 [gui_main.adb:340:4]",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Insert_Space.Old_Length",
+  "location": "a-convec.adb:1629:7 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Insert_Space.Max_Length",
+  "location": "a-convec.adb:1631:7 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Insert_Space.New_Length",
+  "location": "a-convec.adb:1632:7 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Insert_Space.New_Last",
+  "location": "a-convec.adb:1633:7 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Insert_Space.Index",
+  "location": "a-convec.adb:1635:7 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Insert_Space.J",
+  "location": "a-convec.adb:1636:7 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Insert_Space.New_Capacity",
+  "location": "a-convec.adb:1638:7 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Insert_Space.Dst_Last",
+  "location": "a-convec.adb:1639:7 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Insert_Space.Dst",
+  "location": "a-convec.adb:1640:7 [gui_main.adb:340:4]",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Insert_Space.B_25.X",
+  "location": "a-convec.adb:1958:10 [gui_main.adb:340:4]",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Insert_Space.Index",
+  "location": "a-convec.adb:1982:7 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Iterate.Busy",
+  "location": "a-convec.adb:2035:7 [gui_main.adb:340:4]",
+  "Size": 128,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Iterate.V",
+  "location": "a-convec.adb:2046:7 [gui_main.adb:340:4]",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Iterate.V",
+  "location": "a-convec.adb:2072:7 [gui_main.adb:340:4]",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Length.L",
+  "location": "a-convec.adb:2182:7 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Length.F",
+  "location": "a-convec.adb:2183:7 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Move.B_27.Target_Elements",
+  "location": "a-convec.adb:2228:10 [gui_main.adb:340:4]",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Pseudo_Reference.Tc",
+  "location": "a-convec.adb:2343:7 [gui_main.adb:340:4]",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Put_Image.First_Time",
+  "location": "a-convec.adb:2357:7 [gui_main.adb:340:4]",
+  "Size": 8,
+  "Alignment": 1
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Query_Element.Lock",
+  "location": "a-convec.adb:2384:7 [gui_main.adb:340:4]",
+  "Size": 128,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Read.Length",
+  "location": "a-convec.adb:2413:7 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Read.Last",
+  "location": "a-convec.adb:2414:7 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Reference.B_30.Tc",
+  "location": "a-convec.adb:2480:10 [gui_main.adb:340:4]",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Reference.B_31.Tc",
+  "location": "a-convec.adb:2502:10 [gui_main.adb:340:4]",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Reserve_Capacity.N",
+  "location": "a-convec.adb:2564:7 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Reserve_Capacity.Index",
+  "location": "a-convec.adb:2566:7 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Reserve_Capacity.Last",
+  "location": "a-convec.adb:2567:7 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Reserve_Capacity.B_32.X",
+  "location": "a-convec.adb:2591:16 [gui_main.adb:340:4]",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Reserve_Capacity.B_33.Src_Index_Subtype",
+  "location": "a-convec.adb:2618:24 [gui_main.adb:340:4]",
+  "Object_Size": 32,
+  "Value_Size": 31,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Reserve_Capacity.B_33.X",
+  "location": "a-convec.adb:2624:16 [gui_main.adb:340:4]",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Reserve_Capacity.B_34.Src_Index_Subtype",
+  "location": "a-convec.adb:2757:24 [gui_main.adb:340:4]",
+  "Object_Size": 32,
+  "Value_Size": 31,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Reserve_Capacity.B_34.X",
+  "location": "a-convec.adb:2763:16 [gui_main.adb:340:4]",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Reserve_Capacity.B_35.E",
+  "location": "a-convec.adb:2817:10 [gui_main.adb:340:4]",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Reserve_Capacity.B_35.B_36.Index_Subtype",
+  "location": "a-convec.adb:2825:21 [gui_main.adb:340:4]",
+  "Object_Size": 32,
+  "Value_Size": 31,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Reserve_Capacity.B_35.B_37.X",
+  "location": "a-convec.adb:2846:13 [gui_main.adb:340:4]",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Reverse_Elements.B_38.K",
+  "location": "a-convec.adb:2886:10 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Reverse_Elements.B_38.J",
+  "location": "a-convec.adb:2887:10 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Reverse_Elements.B_38.B_40.Ek",
+  "location": "a-convec.adb:2895:16 [gui_main.adb:340:4]",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Reverse_Find.Last",
+  "location": "a-convec.adb:2916:7 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Reverse_Find.B_41.Lock",
+  "location": "a-convec.adb:2934:10 [gui_main.adb:340:4]",
+  "Size": 128,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Reverse_Find_Index.Lock",
+  "location": "a-convec.adb:2958:7 [gui_main.adb:340:4]",
+  "Size": 128,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Reverse_Find_Index.Last",
+  "location": "a-convec.adb:2960:7 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Reverse_Iterate.Busy",
+  "location": "a-convec.adb:2981:7 [gui_main.adb:340:4]",
+  "Size": 128,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Set_Length.Count",
+  "location": "a-convec.adb:2993:7 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Swap.B_45.Ei_Copy",
+  "location": "a-convec.adb:3037:10 [gui_main.adb:340:4]",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.To_Vector.Index",
+  "location": "a-convec.adb:3100:7 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.To_Vector.Last",
+  "location": "a-convec.adb:3101:7 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.To_Vector.Elements",
+  "location": "a-convec.adb:3102:7 [gui_main.adb:340:4]",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.To_Vector.Index",
+  "location": "a-convec.adb:3192:7 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.To_Vector.Last",
+  "location": "a-convec.adb:3193:7 [gui_main.adb:340:4]",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.To_Vector.Elements",
+  "location": "a-convec.adb:3194:7 [gui_main.adb:340:4]",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gui_Main.Preset_Ref_Vectors.Update_Element.Lock",
+  "location": "a-convec.adb:3289:7 [gui_main.adb:340:4]",
+  "Size": 128,
+  "Alignment": 8
+}
+]

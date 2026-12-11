@@ -1,0 +1,22 @@
+[
+{
+  "name": "Gnaural_Xml.Lf",
+  "location": "gnaural_xml.adb:5:4",
+  "Size": 8,
+  "Alignment": 1
+}
+,
+{
+  "name": "Gnaural_Xml.Sanitize_Filename.Last_Was_Underscore",
+  "location": "gnaural_xml.adb:288:7",
+  "Size": 8,
+  "Alignment": 1
+}
+,
+{
+  "name": "Gnaural_Xml.Sanitize_Filename.B_12.Ch",
+  "location": "gnaural_xml.adb:295:13",
+  "Size": 8,
+  "Alignment": 1
+}
+]

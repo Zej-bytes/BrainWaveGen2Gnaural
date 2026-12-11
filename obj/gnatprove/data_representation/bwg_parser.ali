@@ -1,0 +1,77 @@
+V "GNAT Lib v16"
+A -O2
+A -gnatA
+A -gnat2022
+A -gnata
+A -gnatwa
+A -gnatw.X
+A -gnatwC
+A -fstack-check=specific
+A -gnatR2js
+A -gnatws
+A -gnatx
+A -gnatis
+A -mtune=generic
+A -march=x86-64
+P ZX
+
+RN
+RV NO_IMPLICIT_CONDITIONALS
+RV NO_DEFAULT_INITIALIZATION
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_PRAGMAS
+RV NO_IMPLICIT_LOOPS
+
+U bwg_parser%b		bwg_parser.adb		b9484896 NE OO PK
+W interfaces%s		interfac.ads		interfac.ali
+Z system.assertions%s	s-assert.adb		s-assert.ali
+
+U bwg_parser%s		bwg_parser.ads		a549ffeb EE NE OO PK
+W bwg_types%s		bwg_types.ads		bwg_types.ali
+
+D ada.ads		20260430083320 76789da1 ada%s
+D a-assert.ads		20260430083320 ba465f5c ada.assertions%s
+D a-unccon.ads		20260430083320 0e9b276f ada.unchecked_conversion%s
+D bwg_parser.ads	20261124000632 41bcf006 bwg_parser%s
+D bwg_parser.adb	20261125173616 69e54151 bwg_parser%b
+D bwg_types.ads		20261125173606 e4f50fed bwg_types%s
+D interfac.ads		20260430083320 9111f9c1 interfaces%s
+D system.ads		20260430083320 898beeee system%s
+D s-assert.ads		20260430083320 9c4520c7 system.assertions%s
+D s-exctab.ads		20260430083320 91bef6ef system.exception_table%s
+D s-stalib.ads		20260430083320 1c9580f6 system.standard_library%s
+G a e
+G c Z s b [parse_header bwg_parser 9 14 none]
+G c Z s b [scan_presets bwg_parser 17 14 none]
+G c Z s b [parse_preset bwg_parser 28 14 none]
+G c Z b b [read_u16_le bwg_parser 9 13 none]
+G c Z b b [read_i16_le bwg_parser 20 13 none]
+G c Z b b [read_u32_le bwg_parser 34 13 none]
+G c Z b b [u32_to_i32 bwg_parser 50 13 none]
+G c Z b b [read_i32_le bwg_parser 60 13 none]
+G c Z b b [read_cstring_name bwg_parser 69 14 none]
+G c Z b b [read_cstring_desc bwg_parser 107 14 none]
+G c Z b b [clamp_curve_x bwg_parser 154 13 none]
+G c Z b b [read_v3_curve bwg_parser 237 14 none]
+G c Z b b [read_v2_curve bwg_parser 309 14 none]
+G c Z b b [parse_v3_preset bwg_parser 404 14 none]
+G c Z b b [parse_v2_preset bwg_parser 597 14 none]
+G r s preset_catalog_item [scan_presets bwg_parser 17 14 none] [preset_catalog_itemIP bwg_types 122 9 none]
+G r s bounded_name [scan_presets bwg_parser 17 14 none] [bounded_nameIP bwg_types 21 9 none]
+G r s bwg_preset [scan_presets bwg_parser 17 14 none] [bwg_presetIP bwg_types 102 9 none]
+G r s bwg_curve [scan_presets bwg_parser 17 14 none] [bwg_curveIP bwg_types 59 9 none]
+G r s bounded_desc [scan_presets bwg_parser 17 14 none] [bounded_descIP bwg_types 29 9 none]
+G r s Tbwg_stage_arrayB [scan_presets bwg_parser 17 14 none] [Tbwg_stage_arrayBIP bwg_types 97 4 none]
+G r s bwg_curve [parse_preset bwg_parser 28 14 none] [bwg_curveIP bwg_types 59 9 none]
+G r s bounded_name [parse_preset bwg_parser 28 14 none] [bounded_nameIP bwg_types 21 9 none]
+G r s bounded_desc [parse_preset bwg_parser 28 14 none] [bounded_descIP bwg_types 29 9 none]
+G r s Tbwg_stage_arrayB [parse_preset bwg_parser 28 14 none] [Tbwg_stage_arrayBIP bwg_types 97 4 none]
+G r s bwg_curve [parse_v3_preset bwg_parser 404 14 none] [bwg_curveIP bwg_types 59 9 none]
+G r s bounded_name [parse_v3_preset bwg_parser 404 14 none] [bounded_nameIP bwg_types 21 9 none]
+G r s bounded_desc [parse_v3_preset bwg_parser 404 14 none] [bounded_descIP bwg_types 29 9 none]
+G r s Tbwg_stage_arrayB [parse_v3_preset bwg_parser 404 14 none] [Tbwg_stage_arrayBIP bwg_types 97 4 none]
+G r s bwg_curve [parse_v2_preset bwg_parser 597 14 none] [bwg_curveIP bwg_types 59 9 none]
+G r s bounded_name [parse_v2_preset bwg_parser 597 14 none] [bounded_nameIP bwg_types 21 9 none]
+G r s bounded_desc [parse_v2_preset bwg_parser 597 14 none] [bounded_descIP bwg_types 29 9 none]
+G r s Tbwg_stage_arrayB [parse_v2_preset bwg_parser 597 14 none] [Tbwg_stage_arrayBIP bwg_types 97 4 none]
+

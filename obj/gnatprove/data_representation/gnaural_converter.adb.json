@@ -1,0 +1,482 @@
+[
+{
+  "name": "Gnaural_Converter.Stage_X_Count",
+  "location": "gnaural_converter.adb:9:12",
+  "Object_Size": 32,
+  "Value_Size": 10,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gnaural_Converter.Stage_X_Index",
+  "location": "gnaural_converter.adb:10:12",
+  "Object_Size": 32,
+  "Value_Size": 10,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gnaural_Converter.Stage_X_Array",
+  "location": "gnaural_converter.adb:11:9",
+  "Size": 16384,
+  "Alignment": 4,
+  "Component_Size": 32
+}
+,
+{
+  "name": "Gnaural_Converter.Voice_Spec_Kind",
+  "location": "gnaural_converter.adb:13:9",
+  "Object_Size": 8,
+  "Value_Size": 2,
+  "Alignment": 1
+}
+,
+{
+  "name": "Gnaural_Converter.Voice_Spec",
+  "location": "gnaural_converter.adb:15:9",
+  "Size": 64,
+  "Alignment": 4,
+  "record": [
+    {
+      "name": "Kind",
+      "Position": 0,
+      "First_Bit": 0,
+      "Size": 8
+    },
+    {
+      "name": "Bwg_Voice",
+      "Position": 4,
+      "First_Bit": 0,
+      "Size": 32
+    }
+  ]
+}
+,
+{
+  "name": "Gnaural_Converter.Voice_Spec_Array",
+  "location": "gnaural_converter.adb:20:9",
+  "Size": 768,
+  "Alignment": 4,
+  "Component_Size": 64
+}
+,
+{
+  "name": "Gnaural_Converter.Make_Voice_Label.Digit1",
+  "location": "gnaural_converter.adb:34:7",
+  "Size": 8,
+  "Alignment": 1
+}
+,
+{
+  "name": "Gnaural_Converter.Stage_Duration_Ms.Raw",
+  "location": "gnaural_converter.adb:46:7",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gnaural_Converter.Stage_Duration_Ms.Capped",
+  "location": "gnaural_converter.adb:47:7",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gnaural_Converter.Preset_Duration_Ms.Total",
+  "location": "gnaural_converter.adb:54:7",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gnaural_Converter.Preset_Duration_Ms.B_3.Sd",
+  "location": "gnaural_converter.adb:59:13",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gnaural_Converter.Preset_Duration_Ms.B_3.Rep",
+  "location": "gnaural_converter.adb:60:13",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gnaural_Converter.Preset_Duration_Ms.B_3.Add",
+  "location": "gnaural_converter.adb:64:13",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gnaural_Converter.Insert_Sorted_Unique.Pos",
+  "location": "gnaural_converter.adb:83:7",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gnaural_Converter.Collect_Curve_Breakpoints.B_8.P0",
+  "location": "gnaural_converter.adb:130:16",
+  "Size": 96,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gnaural_Converter.Collect_Curve_Breakpoints.B_8.P1",
+  "location": "gnaural_converter.adb:131:16",
+  "Size": 96,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gnaural_Converter.Collect_Curve_Breakpoints.B_8.B_10.Span",
+  "location": "gnaural_converter.adb:140:25",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gnaural_Converter.Collect_Curve_Breakpoints.B_8.B_10.Mid",
+  "location": "gnaural_converter.adb:141:25",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gnaural_Converter.Sample_Voice_At.Div",
+  "location": "gnaural_converter.adb:203:7",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gnaural_Converter.Sample_Voice_At.B_12.Vl",
+  "location": "gnaural_converter.adb:210:19",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gnaural_Converter.Sample_Voice_At.B_12.Vr",
+  "location": "gnaural_converter.adb:211:19",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gnaural_Converter.Sample_Voice_At.B_12.B_13.L_Mhz",
+  "location": "gnaural_converter.adb:218:25",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gnaural_Converter.Sample_Voice_At.B_12.B_13.R_Mhz",
+  "location": "gnaural_converter.adb:219:25",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gnaural_Converter.Sample_Voice_At.B_12.B_14.P_Mhz",
+  "location": "gnaural_converter.adb:226:25",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gnaural_Converter.Sample_Voice_At.B_12.B_14.B_Mhz",
+  "location": "gnaural_converter.adb:227:25",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gnaural_Converter.Sample_Voice_At.B_15.Vl",
+  "location": "gnaural_converter.adb:244:16",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gnaural_Converter.Sample_Voice_At.B_15.Vr",
+  "location": "gnaural_converter.adb:245:16",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gnaural_Converter.Sample_Voice_At.B_16.Vl",
+  "location": "gnaural_converter.adb:255:16",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gnaural_Converter.Sample_Voice_At.B_16.Vr",
+  "location": "gnaural_converter.adb:256:16",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gnaural_Converter.Convert_Preset.Specs",
+  "location": "gnaural_converter.adb:272:7",
+  "Size": 768,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gnaural_Converter.Convert_Preset.Num_Specs",
+  "location": "gnaural_converter.adb:273:7",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gnaural_Converter.Convert_Preset.Voice_Used",
+  "location": "gnaural_converter.adb:274:7",
+  "Size": 80,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gnaural_Converter.Convert_Preset.Any_Binaural",
+  "location": "gnaural_converter.adb:275:7",
+  "Size": 8,
+  "Alignment": 1
+}
+,
+{
+  "name": "Gnaural_Converter.Convert_Preset.Has_Noise",
+  "location": "gnaural_converter.adb:276:7",
+  "Size": 8,
+  "Alignment": 1
+}
+,
+{
+  "name": "Gnaural_Converter.Convert_Preset.Has_Bg_Wav",
+  "location": "gnaural_converter.adb:277:7",
+  "Size": 8,
+  "Alignment": 1
+}
+,
+{
+  "name": "Gnaural_Converter.Convert_Preset.Max_Voices",
+  "location": "gnaural_converter.adb:278:7",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gnaural_Converter.Convert_Preset.Vol_Div",
+  "location": "gnaural_converter.adb:279:7",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gnaural_Converter.Convert_Preset.Single_Stg",
+  "location": "gnaural_converter.adb:280:7",
+  "Size": 8,
+  "Alignment": 1
+}
+,
+{
+  "name": "Gnaural_Converter.Convert_Preset.Total_Ms",
+  "location": "gnaural_converter.adb:281:7",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gnaural_Converter.Convert_Preset.B_21.Rep",
+  "location": "gnaural_converter.adb:368:13",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gnaural_Converter.Convert_Preset.B_23.Sd",
+  "location": "gnaural_converter.adb:384:16",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gnaural_Converter.Convert_Preset.B_23.Rep",
+  "location": "gnaural_converter.adb:385:16",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gnaural_Converter.Convert_Preset.B_23.Add",
+  "location": "gnaural_converter.adb:389:16",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gnaural_Converter.Convert_Preset.B_25.Spec",
+  "location": "gnaural_converter.adb:417:13",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gnaural_Converter.Convert_Preset.B_25.E_Count",
+  "location": "gnaural_converter.adb:418:13",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gnaural_Converter.Convert_Preset.B_25.Last_Stg",
+  "location": "gnaural_converter.adb:419:13",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gnaural_Converter.Convert_Preset.B_25.B_27.Sd_Ms",
+  "location": "gnaural_converter.adb:440:19",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gnaural_Converter.Convert_Preset.B_25.B_27.Unroll",
+  "location": "gnaural_converter.adb:441:19",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gnaural_Converter.Convert_Preset.B_25.B_27.Xs",
+  "location": "gnaural_converter.adb:446:19",
+  "Size": 16384,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gnaural_Converter.Convert_Preset.B_25.B_27.X_Count",
+  "location": "gnaural_converter.adb:447:19",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gnaural_Converter.Convert_Preset.B_25.B_27.B_29.Cur_T_Ms",
+  "location": "gnaural_converter.adb:455:28",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gnaural_Converter.Convert_Preset.B_25.B_27.B_29.B_31.X_Start",
+  "location": "gnaural_converter.adb:463:37",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gnaural_Converter.Convert_Preset.B_25.B_27.B_29.B_31.X_End",
+  "location": "gnaural_converter.adb:464:37",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gnaural_Converter.Convert_Preset.B_25.B_27.B_29.B_31.Next_T_Ms",
+  "location": "gnaural_converter.adb:465:37",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gnaural_Converter.Convert_Preset.B_25.B_27.B_29.B_31.Seg_Ms",
+  "location": "gnaural_converter.adb:468:37",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gnaural_Converter.Convert_Preset.B_25.B_27.B_29.B_31.Vl",
+  "location": "gnaural_converter.adb:470:37",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gnaural_Converter.Convert_Preset.B_25.B_27.B_29.B_31.Vr",
+  "location": "gnaural_converter.adb:471:37",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gnaural_Converter.Convert_Preset.B_25.B_27.B_29.B_31.Beat",
+  "location": "gnaural_converter.adb:472:37",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gnaural_Converter.Convert_Preset.B_25.B_27.B_29.B_31.Base",
+  "location": "gnaural_converter.adb:473:37",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gnaural_Converter.Convert_Preset.B_25.B_32.End_Vl",
+  "location": "gnaural_converter.adb:513:19",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gnaural_Converter.Convert_Preset.B_25.B_32.End_Vr",
+  "location": "gnaural_converter.adb:514:19",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Gnaural_Converter.Convert_Preset.B_25.B_32.End_Beat",
+  "location": "gnaural_converter.adb:515:19",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gnaural_Converter.Convert_Preset.B_25.B_32.End_Base",
+  "location": "gnaural_converter.adb:516:19",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gnaural_Converter.Convert_Preset.B_25.B_32.First_E",
+  "location": "gnaural_converter.adb:517:19",
+  "Size": 256,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gnaural_Converter.Convert_Preset.B_25.B_32.Last_E",
+  "location": "gnaural_converter.adb:518:19",
+  "Size": 256,
+  "Alignment": 8
+}
+,
+{
+  "name": "Gnaural_Converter.Convert_Preset.B_25.B_32.Differs",
+  "location": "gnaural_converter.adb:519:19",
+  "Size": 8,
+  "Alignment": 1
+}
+]

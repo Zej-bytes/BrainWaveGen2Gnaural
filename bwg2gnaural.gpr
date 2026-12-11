@@ -1,0 +1,40 @@
+project Bwg2Gnaural is
+
+   for Source_Dirs use ("src");
+   for Object_Dir  use "obj";
+   for Exec_Dir    use "bin";
+   for Main        use ("main.adb", "gui_main.adb");
+
+   package Builder is
+      for Executable ("main.adb")     use "bwg2gnaural";
+      for Executable ("gui_main.adb") use "bwg2gnaural_gui";
+   end Builder;
+
+   package Linker is
+      for Switches ("gui_main.adb") use
+        ("-mwindows", "-lcomdlg32", "-lshell32", "-lole32", "-lgdi32", "-luser32");
+   end Linker;
+
+   package Compiler is
+      for Default_Switches ("Ada") use
+        ("-gnat2022",
+         "-O2",
+         "-gnata",
+         "-gnatwa",
+         "-gnatw.X",
+         "-gnatwC",
+         "-fstack-check");
+   end Compiler;
+
+   package Binder is
+      for Default_Switches ("Ada") use ("-Es");
+   end Binder;
+
+   package Prove is
+      for Proof_Switches ("Ada") use
+        ("--level=2",
+         "--timeout=30",
+         "--checks-as-errors=off");
+   end Prove;
+
+end Bwg2Gnaural;

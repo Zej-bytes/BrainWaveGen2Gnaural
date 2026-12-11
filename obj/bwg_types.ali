@@ -1,0 +1,208 @@
+V "GNAT Lib v16"
+A -O2
+A -gnatA
+A -gnat2022
+A -gnata
+A -gnatwa
+A -gnatw.X
+A -gnatwC
+A -fstack-check=specific
+A -mtune=generic
+A -march=x86-64
+P ZX
+
+RN
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_PRAGMAS
+RV NO_IMPLICIT_LOOPS
+
+U bwg_types%s		bwg_types.ads		75e4f62c NE OO PK
+W interfaces%s		interfac.ads		interfac.ali
+
+D bwg_types.ads		20261125173606 e4f50fed bwg_types%s
+D interfac.ads		20260430083320 9111f9c1 interfaces%s
+D system.ads		20260430083320 898beeee system%s
+G a e
+G c Z s s [Tshape_table_typeBIP bwg_types 140 4 none]
+G c Z s s [voice_kind_code bwg_types 185 13 none]
+G c Z s s [byte_arrayIP bwg_types 8 9 none]
+G c Z s s [bounded_nameIP bwg_types 21 9 none]
+G c Z s s [bounded_descIP bwg_types 29 9 none]
+G c Z s s [bwg_pointIP bwg_types 51 9 none]
+G c Z s s [Tbwg_point_arrayBIP bwg_types 57 4 none]
+G c Z s s [bwg_curveIP bwg_types 59 9 none]
+G c Z s s [bwg_voice_curvesIP bwg_types 66 9 none]
+G c Z s s [Tbwg_voice_arrayBIP bwg_types 78 4 none]
+G c Z s s [bwg_stageIP bwg_types 80 9 none]
+G c Z s s [Tbwg_stage_arrayBIP bwg_types 97 4 none]
+G c Z s s [bwg_presetIP bwg_types 102 9 none]
+G c Z s s [bwg_headerIP bwg_types 115 9 none]
+G c Z s s [preset_catalog_itemIP bwg_types 122 9 none]
+G c Z s s [Tcatalog_arrayBIP bwg_types 130 4 none]
+G c Z s s [preset_catalogIP bwg_types 132 9 none]
+G c Z s s [gnaural_entryIP bwg_types 191 9 none]
+G c Z s s [Tgnaural_entry_arrayBIP bwg_types 199 4 none]
+G c Z s s [gnaural_voiceIP bwg_types 201 9 none]
+G c Z s s [Tgnaural_voice_arrayBIP bwg_types 209 4 none]
+G c Z s s [gnaural_scheduleIP bwg_types 211 9 none]
+X 1 bwg_types.ads
+5K9*Bwg_Types 238l5 238e14
+7M12*Byte{2|81M9} 8r51
+8A9*Byte_Array(7M12)<integer>
+10I12*I32{2|65I9} 52r15
+11M12*U32{2|92M9} 82r32 83r32 99r26 100r26 107r28 117r23
+12I12*I64{2|68I9} 175r31 176r31 177r31
+15N4*Max_Name_Len 18r46 19r40
+16N4*Max_Desc_Len 26r46 27r40
+18I12*Name_Length{natural} 23r14
+19A12*Name_Buffer{string}<integer> 22r14
+21R9*Bounded_Name 24e14 103r28 108r28 124r20 204r21 212r27
+22a7*Data{19A12}
+23i7*Len{18I12}
+26I12*Desc_Length{natural} 31r14
+27A12*Desc_Buffer{string}<integer> 30r14
+29R9*Bounded_Desc 32e14 104r28 213r27
+30a7*Data{27A12}
+31i7*Len{26I12}
+35N4*Max_Bwg_File_Size
+36N4*Max_Stages 41r47 42r48
+37N4*Max_Voices_Per_Stage 43r47 44r48
+38N4*Max_Curve_Points 46r52 47r53
+39N4*Max_Catalog_Presets 128r48 129r49
+41I12*Stage_Count{natural} 105r28 125r20
+42I12*Stage_Index{positive} 97r35
+43I12*Voice_Count{natural} 81r32
+44I12*Voice_Index{positive} 78r35
+46I12*Curve_Point_Count{natural} 60r18
+47I12*Curve_Point_Index{positive} 57r35
+48I12*Curve_X{integer} 53r15
+49I12*Curve_Shape{integer} 54r15 140r36
+51R9*Bwg_Point 55e14 57r57
+52i7*Value{10I12}
+53i7*X{48I12}
+54i7*Shape{49I12}
+57A9*Bwg_Point_Array(51R9)<integer> 62r18
+59R9*Bwg_Curve 63e14 67r26 68r26 69r26 70r26 71r26 72r26 73r26 74r26 75r26
+. 84r32 85r32 86r32 87r32 88r32 89r32 90r32 91r32 92r32 93r32
+60i7*Count{46I12}
+61b7*Split_LR{boolean}
+62a7*Points{57A9}
+66R9*Bwg_Voice_Curves 76e14 78r51
+67r7*Beat_Freq{59R9}
+68r7*Pitch_Left{59R9}
+69r7*Pitch_Right{59R9}
+70r7*Vol_Left{59R9}
+71r7*Vol_Right{59R9}
+72r7*Mod_Depth_Left{59R9}
+73r7*Mod_Depth_Right{59R9}
+74r7*Mod_Period_Left{59R9}
+75r7*Mod_Period_Right{59R9}
+78A9*Bwg_Voice_Array(66R9)<integer> 94r32
+80R9*Bwg_Stage 95e14 97r51
+81i7*Num_Voices{43I12}
+82m7*Duration_Centimin{11M12}
+83m7*Repeat_Count{11M12}
+84r7*Bg_Vol_Left{59R9}
+85r7*Bg_Vol_Right{59R9}
+86r7*Noise_Vol_Left{59R9}
+87r7*Noise_Vol_Right{59R9}
+88r7*Noise_Smoothness_Left{59R9}
+89r7*Noise_Smoothness_Right{59R9}
+90r7*Noise_Mod_Depth_Left{59R9}
+91r7*Noise_Mod_Depth_Right{59R9}
+92r7*Noise_Mod_Period_Left{59R9}
+93r7*Noise_Mod_Period_Right{59R9}
+94a7*Voices{78A9}
+97A9*Bwg_Stage_Array(80R9)<integer> 109r28
+99m4*Bg_Id_None{11M12} 107r43
+100m4*Bg_Id_Wav{11M12}
+102R9*Bwg_Preset 110e14
+103r7*Name{21R9}
+104r7*Description{29R9}
+105i7*Num_Stages{41I12}
+106b7*Continue_After_End{boolean}
+107m7*Bg_Id{11M12}
+108r7*Bg_Name{21R9}
+109a7*Stages{97A9}
+113E9*Bwg_Version 113e46 116r23
+113n25*Version_2{113E9}
+113n36*Version_3{113E9} 116r38
+115R9*Bwg_Header 120e14
+116e7*Version{113E9}
+117m7*App_Version{11M12}
+118i7*Header_Size{natural}
+119b7*Crlf_Stripped{boolean}
+122R9*Preset_Catalog_Item 126e14 130r51
+123i7*Offset{natural}
+124r7*Name{21R9}
+125i7*Num_Stages{41I12}
+128I12*Catalog_Count{natural} 133r15
+129I12*Catalog_Index{positive} 130r33
+130A9*Catalog_Array(122R9)<integer> 134r15
+132R9*Preset_Catalog 135e14
+133i7*Count{128I12}
+134a7*Items{130A9}
+138I12*Shape_Step{integer} 140r49
+139I12*Shape_Percent{integer} 140r64
+140A9*Shape_Table_Type(139I12)<integer><integer> 142r27
+142a4*Shape_Table{140A9}
+166N4*Max_Gnaural_Voices 169r54 170r55
+167N4*Max_Entries_Per_Voice 171r54 172r55
+169I12*Gnaural_Voice_Count{natural} 216r27
+170I12*Gnaural_Voice_Index{positive} 209r39
+171I12*Gnaural_Entry_Count{natural} 205r21
+172I12*Gnaural_Entry_Index{positive} 199r39
+174I12*Volume_Bps{integer} 193r23 194r23
+175I12*Freq_MHz{12I12} 195r23
+176I12*Base_Freq_MHz_T{12I12} 196r23
+177I12*Duration_Ms_T{12I12} 192r23 214r27
+180E9*Gnaural_Voice_Kind 183e24 185r37 203r21
+181n7*Voice_Binaural{180E9} 187r15 203r44
+182n7*Voice_Pink_Noise{180E9} 188r15
+183n7*Voice_Audio_File{180E9} 189r15
+185V13*Voice_Kind_Code{natural} 185b13 185>30
+185e30 Kind{180E9} 186r12
+191R9*Gnaural_Entry 197e14 199r63
+192i7*Duration_Ms{177I12}
+193i7*Vol_Left_Bps{174I12}
+194i7*Vol_Right_Bps{174I12}
+195i7*Beat_Freq_MHz{175I12}
+196i7*Base_Freq_MHz{176I12}
+199A9*Gnaural_Entry_Array(191R9)<integer> 206r21
+201R9*Gnaural_Voice 207e14 209r63
+202i7*Id{natural}
+203e7*Kind{180E9}
+204r7*Description{21R9}
+205i7*Entry_Count{171I12}
+206a7*Entries{199A9}
+209A9*Gnaural_Voice_Array(201R9)<integer> 218r27
+211R9*Gnaural_Schedule 219e14
+212r7*Title{21R9}
+213r7*Description{29R9}
+214i7*Total_Time_Ms{177I12}
+215i7*Loops{positive}
+216i7*Voice_Count{169I12}
+217i7*Total_Entry_Count{natural}
+218a7*Voices{209A9}
+221E9*Parse_Status 229e25
+222n7*Status_Ok{221E9}
+223n7*Status_Too_Short{221E9}
+224n7*Status_Invalid_Header{221E9}
+225n7*Status_Unsupported_Version{221E9}
+226n7*Status_Corrupt_Record{221E9}
+227n7*Status_Corrupt_Curve{221E9}
+228n7*Status_Out_Of_Range{221E9}
+229n7*Status_Empty_File{221E9}
+231E9*Convert_Status 236e32
+232n7*Convert_Ok{231E9}
+233n7*Convert_No_Stages{231E9}
+234n7*Convert_No_Voices{231E9}
+235n7*Convert_Zero_Duration{231E9}
+236n7*Convert_Too_Many_Entries{231E9}
+X 2 interfac.ads
+47K9*Interfaces 1|3w6 3r22 2|247e15
+65I9*Integer_32<integer> 1|10r19
+68I9*Integer_64<long_long_integer> 1|12r19
+81M9*Unsigned_8 1|7r20
+92M9*Unsigned_32 1|11r19
+

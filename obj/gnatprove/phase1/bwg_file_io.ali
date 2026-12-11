@@ -1,0 +1,666 @@
+V "GNAT Lib v16"
+A -x
+A ada
+A -gnatA
+A -gnat2022
+A -O2
+A -gnata
+A -gnatwa
+A -gnatw.X
+A -gnatwC
+A -fstack-check
+A -gnatc
+A -gnatis
+P GP
+
+RN
+RV NO_ALLOCATORS
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTIONS
+RV NO_IO
+RV NO_LOCAL_ALLOCATORS
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_UNCHECKED_DEALLOCATION
+RV NO_DEFAULT_INITIALIZATION
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_ASPECT_SPECIFICATIONS
+RV NO_IMPLEMENTATION_PRAGMAS
+RV NO_ELABORATION_CODE
+
+U bwg_file_io%b		bwg_file_io.adb		ad3c6f7d OO PK
+W ada%s			ada.ads			ada.ali
+W ada.directories%s	a-direct.adb		a-direct.ali
+W ada.streams%s		a-stream.adb		a-stream.ali
+W ada.streams.stream_io%s  a-ststio.adb		a-ststio.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W ada.unchecked_deallocation%s  a-uncdea.ads	a-uncdea.ali
+W gnaural_xml%s		gnaural_xml.adb		gnaural_xml.ali
+W interfaces%s		interfac.ads		interfac.ali
+
+U bwg_file_io%s		bwg_file_io.ads		0c19977a OO PK
+W bwg_types%s		bwg_types.ads		bwg_types.ali
+W bwg_wav_synth%s	bwg_wav_synth.adb	bwg_wav_synth.ali
+
+D ada.ads		20260430083320 76789da1 ada%s
+D a-calend.ads		20260430083320 bf7f3cc9 ada.calendar%s
+D a-charac.ads		20260430083320 2d3ec45b ada.characters%s
+D a-chlat1.ads		20260430083320 e0d72e76 ada.characters.latin_1%s
+D a-direct.ads		20260430083320 467e87a1 ada.directories%s
+D a-finali.ads		20260430083320 099c16e4 ada.finalization%s
+D a-ioexce.ads		20260430083320 40018c65 ada.io_exceptions%s
+D a-stream.ads		20260430083320 cb01a8f8 ada.streams%s
+D a-ststio.ads		20260430083320 13ffc4d2 ada.streams.stream_io%s
+D a-string.ads		20260430083320 90ac6797 ada.strings%s
+D a-strmap.ads		20260430083320 f7e6ca10 ada.strings.maps%s
+D a-strsea.ads		20260430083320 18c3c634 ada.strings.search%s
+D a-sttebu.ads		20260430083320 f1ad67a2 ada.strings.text_buffers%s
+D a-strunb.ads		20260430083320 8d6ccba7 ada.strings.unbounded%s
+D a-stuten.ads		20260430083320 c6ced0ae ada.strings.utf_encoding%s
+D a-unccon.ads		20260430083320 0e9b276f ada.unchecked_conversion%s
+D a-uncdea.ads		20260430083320 c3a8ac65 ada.unchecked_deallocation%s
+D bwg_file_io.ads	20261125173810 36364ead bwg_file_io%s
+D bwg_file_io.adb	20261125173826 a3c4b084 bwg_file_io%b
+D bwg_types.ads		20261125173606 e4f50fed bwg_types%s
+D bwg_wav_synth.ads	20261125175316 dedad63a bwg_wav_synth%s
+D gnaural_xml.ads	20261123235032 f4f72f7b gnaural_xml%s
+D interfac.ads		20260430083320 9111f9c1 interfaces%s
+D i-cstrea.ads		20260430083320 ffd01b9d interfaces.c_streams%s
+D system.ads		20260430083320 898beeee system%s
+D s-atocou.ads		20260430083320 dc18efc3 system.atomic_counters%s
+D s-crtl.ads		20260430083320 823b6536 system.crtl%s
+D s-ficobl.ads		20260430083320 dc5161d4 system.file_control_block%s
+D s-finroo.ads		20260430083320 0a7c3ed4 system.finalization_root%s
+D s-parame.ads		20260430083320 a1aeab5c system.parameters%s
+D s-unstyp.ads		20260430083320 fa2a7f59 system.unsigned_types%s
+G a Z
+X 1 ada.ads
+18K9*Ada 22e8 19|3r6 4r6 5r6 6r6 12r32 27r11 28r11 29r16 32r19 33r28 38r14
+. 42r20 84r14 87r11 94r7 102r11 143r15 147r11 157r7 168r11
+X 5 a-direct.ads
+76K13*Directories 524e20 19|3w10 29r20 32r23 33r32 38r18 42r24
+307I9*File_Size<long_long_integer> 19|29r32 32r35 33r44
+310V13*Exists{boolean} 19|38s30
+321V13*Size{307I9} 19|42s36
+X 8 a-stream.ads
+36K13*Streams 90e16 19|4w10 5r10 27r15 28r15 84r18 87r15 94r11 102r15 143r19
+. 147r15 157r11 168r15
+42M9*Stream_Element 19|92r12 155r12
+44I9*Stream_Element_Offset<long_long_integer> 19|49r46 50r19 63r38 88r40
+. 91r15 148r44 154r19
+54A9*Stream_Element_Array(42M9)<44I9> 19|49r19 88r13 148r17
+X 9 a-ststio.ads
+39K21*Stream_IO 225e26 19|5w18 28r23 84r26 94r19 102r23 143r27 157r19 168r23
+44P9*File_Type 19|31r19 84r36 105r14 143r37 171r20
+48n23*In_File{48E9} 19|53r22
+48n32*Out_File{48E9} 19|110r21 182r21
+69U14*Create 19|110s7 182s7
+75U14*Open 19|53s10
+81U14*Close 19|55s10 71s16 132s7 137s13 197s7 202s13
+90V13*Is_Open{boolean} 19|70s16 136s13 201s13
+105U14*Read 19|54s10
+115U14*Write 19|94s29 157s29
+X 17 a-uncdea.ads
+20+9 Object 19|13r7
+21P9 Name(20+9) 19|13r29
+23u15*Unchecked_Deallocation 19|6w10 12r36
+X 18 bwg_file_io.ads
+6K9*Bwg_File_IO 33l5 33e16 19|10b14 207l5 207t16
+8P9*Byte_Array_Access(20|8A9) 10r39 15r21 19|13r37 15r39 24r21 51r19
+10U14*Free_Bytes 10=26 19|15b14 20l8 20t18
+10p26 Ptr{8P9} 19|15b26 17r10 18m22
+13U14*Read_File_Bytes 14>7 15<7 16<7 19|22b14 81l8 81t23
+14a7 Path{string} 19|23b7 38r38 42r42 53r31
+15p7 Data{8P9} 19|24b7 35m7 66m10 74m13 79m10
+16b7 Success{boolean} 19|25b7 36m7 67m10 75m13 80m10
+19U14*Write_Gnaural_File 20>7 21>7 22<7 19|97b14 140l8 140t26
+20a7 Path{string} 19|98b7 110r31
+21r7 Schedule{20|211R9} 19|99b7 112r31 115r22 116r31 119r25 121r29 122r29
+22b7 Success{boolean} 19|100b7 109m7 133m7 139m10
+25U14*Write_Wav_File 26>7 27>7 28>7 29>7 30<7 31<7 19|160b14 205l8 205t22
+26a7 Path{string} 19|161b7 182r31
+27r7 Preset{20|102R9} 19|162b7 177r24 192r28
+28b7 Normalize{boolean} 19|163b7 177r32
+29i7 Max_Seconds{natural} 19|164b7 177r43
+30r7 Plan{21|36R9} 19|165b7 177m56 178r10 184r59 191r39 192r36
+31b7 Success{boolean} 19|166b7 176m7 198m7 204m10
+X 19 bwg_file_io.adb
+12U14 Deallocate[17|23]
+12U14*Deallocate[17|23] 18s10 58s13 73s13
+31p7 File{9|44P9} 53m16 53r16 54r16 55m17 55r17 70r25 71m23 71r23
+32i7 File_Size{5|307I9} 42m7 43r10 43r32 48r48
+33i7 Max_Bytes{5|307I9} 43r44
+48i10 Len{natural} 49r69 51r61 62r24
+49a10 Buf{8|54A9} 54m22 57r21 63r33
+50i10 Last{8|44I9} 54m27 57r13
+51p10 Result{18|8P9} 58m25 58r25 63r13 66r21 73m25 73r25
+62i14 I{integer} 63r21 63r61
+83U14 Write_Chunk 95l8 95t19 113s7 117s10 125s13 128s10 131s7
+84p7 File{9|44P9} 94r36
+85a7 S{string} 88r63 90r16 91r42 92r43
+88a7 Buf{8|54A9} 91m10 94r42
+90i11 I{integer} 91r38 92r46
+104e7 LF{character} 128r44 128r62 131r42
+105p7 File{9|44P9} 110m15 110r15 113r20 117r23 125r26 128r23 131r20 132m14
+. 132r14 136r22 137m20 137r20
+106a7 Buf{22|9A12} 112m41 113r26 116m53 117r29 123m29 125r32
+107i7 Last{22|10I12} 112m46 113r36 116m58 117r39 124m29 125r42
+115i11 VI{integer} 116r48 119r42 121r46 122r46
+119i14 EI{integer} 122r59
+142U14 Write_Raw_Bytes 158l8 158t23 186s10 194s10
+143p7 File{9|44P9} 157r36
+144a7 Bytes{20|8A9} 155r28 155r35
+145i7 Count{natural} 148r67 150r10 153r21
+148a7 Out_Buf{8|54A9} 154m10 157r42
+153i11 I{integer} 154r42 155r49
+171p7 File{9|44P9} 182m15 182r15 186r27 194r27 197m14 197r14 201r22 202m20
+. 202r20
+172r7 State{21|48R9} 189m19 191r20 192m42 192r42
+173a7 Chunk_Buf{20|8A9} 192m49 194r33
+174i7 Byte_Count{natural} 192m60 193r20 194r44
+184a10 Header{20|8A9} 186r33 186r41
+21P9*Name{18|8P9} 23r50[12]
+23p39 X{18|8P9} 24r15[12] 25r23[12] 26r11[12]
+X 20 bwg_types.ads
+5K9*Bwg_Types 18|3w6 3r25 20|238e14
+7M12*Byte{23|81M9} 19|63r27
+8A9*Byte_Array(7M12)<integer> 18|8r37 19|13r17 51r44 144r15 173r20 184r28
+12I12*I64{23|68I9}
+102R9*Bwg_Preset 18|27r21 19|162r21 20|110e14
+169I12*Gnaural_Voice_Count{natural}
+171I12*Gnaural_Entry_Count{natural}
+199A9*Gnaural_Entry_Array(191R9)<integer>
+202i7*Id{natural} 19|121r50
+205i7*Entry_Count{171I12} 19|119r46
+206a7*Entries{199A9} 19|122r50
+209A9*Gnaural_Voice_Array(201R9)<integer>
+211R9*Gnaural_Schedule 18|21r18 19|99r18 20|219e14
+216i7*Voice_Count{169I12} 19|115r31
+218a7*Voices{209A9} 19|116r40 119r34 121r38 122r38
+X 21 bwg_wav_synth.ads
+6K9*Bwg_Wav_Synth 18|4w6 4r25 21|98e18
+14N4*Chunk_Max_Bytes 19|173r37
+18I12*Max_Frames_T{20|12I12}
+23n7*Wav_Ok{22E9} 19|178r25
+36R9*Wav_Render_Plan 18|30r25 19|165r25 21|44e14
+37e7*Status{22E9} 19|178r15
+39i7*Total_Frames{18I12} 19|184r64 191r44
+48R9*Synth_State 19|172r20 21|67e14
+49i7*Frame_Pos{18I12} 19|191r26
+69U14*Plan_Wav_Render 19|177s7
+75U14*Init_Synth 19|189s7
+79V13*Make_Wav_Header{20|8A9} 19|184s42
+83U14*Render_Wav_Chunk 19|192s10
+X 22 gnaural_xml.ads
+6K9*Gnaural_Xml 19|8w6 8r23 22|51e16
+9A12*Xml_Buffer{string}<integer> 19|106r14
+10I12*Xml_Length{natural} 19|107r14
+28U14*Format_Schedule_Header 19|112s7
+34U14*Format_Voice_Header 19|116s10
+40U14*Format_Entry 19|120s13
+X 23 interfac.ads
+47K9*Interfaces 19|7w6 169r11 23|247e15
+68I9*Integer_64<long_long_integer>
+81M9*Unsigned_8
+
+QQ SPARKVERSION FSF 16.1.0
+GG EK_DIRECT_CALLS bwg_file_io__free_bytes 0
+GG EK_PROOF_DEPENDENCIES bwg_file_io__free_bytes 0
+GG EK_GLOBALS bwg_file_io__free_bytes local FALSE E_PROCEDURE FALSE ORIGIN_FLOW 1 bwg_file_io proper_proof_in 0 proper_input 0 proper_output 0 refined_proof_in 0 refined_input 0 refined_output 0 calls_proof 0 calls 0 calls_conditional 0 FALSE FALSE FALSE FALSE FALSE FALSE ENTRY_CALLS 0 SUSPENDS_ON 0 UNSYNCH_ACCESSES 0
+GG EK_DIRECT_CALLS bwg_file_io__read_file_bytes 0
+GG EK_PROOF_DEPENDENCIES bwg_file_io__read_file_bytes 0
+GG EK_GLOBALS bwg_file_io__read_file_bytes local FALSE E_PROCEDURE FALSE ORIGIN_FLOW 1 bwg_file_io proper_proof_in 0 proper_input 1 __HEAP proper_output 1 __HEAP refined_proof_in 0 refined_input 1 __HEAP refined_output 1 __HEAP calls_proof 0 calls 0 calls_conditional 6 ada___ada__directories__exists ada___ada__directories__size ada___ada___ada__streams__stream_io__open ada___ada___ada__streams__stream_io__close ada___ada___ada__streams__stream_io__is_open ada___ada___ada__streams__stream_io__read__3 FALSE FALSE FALSE FALSE FALSE FALSE ENTRY_CALLS 0 SUSPENDS_ON 0 UNSYNCH_ACCESSES 0
+GG EK_DIRECT_CALLS bwg_file_io__write_gnaural_file 0
+GG EK_PROOF_DEPENDENCIES bwg_file_io__write_gnaural_file 0
+GG EK_GLOBALS bwg_file_io__write_gnaural_file local FALSE E_PROCEDURE FALSE ORIGIN_FLOW 1 bwg_file_io proper_proof_in 0 proper_input 0 proper_output 0 refined_proof_in 0 refined_input 0 refined_output 0 calls_proof 0 calls 0 calls_conditional 7 ada___ada___ada__streams__stream_io__create ada___ada___ada__streams__stream_io__close ada___ada___ada__streams__stream_io__is_open ada___ada___ada__streams__stream_io__write__2 gnaural_xml__format_schedule_header gnaural_xml__format_voice_header gnaural_xml__format_entry FALSE FALSE FALSE FALSE FALSE FALSE ENTRY_CALLS 0 SUSPENDS_ON 0 UNSYNCH_ACCESSES 0
+GG EK_DIRECT_CALLS bwg_file_io__write_wav_file 0
+GG EK_PROOF_DEPENDENCIES bwg_file_io__write_wav_file 0
+GG EK_GLOBALS bwg_file_io__write_wav_file local FALSE E_PROCEDURE FALSE ORIGIN_FLOW 1 bwg_file_io proper_proof_in 0 proper_input 0 proper_output 0 refined_proof_in 0 refined_input 0 refined_output 0 calls_proof 0 calls 0 calls_conditional 8 bwg_wav_synth__plan_wav_render bwg_wav_synth__init_synth bwg_wav_synth__make_wav_header bwg_wav_synth__render_wav_chunk ada___ada___ada__streams__stream_io__create ada___ada___ada__streams__stream_io__close ada___ada___ada__streams__stream_io__is_open ada___ada___ada__streams__stream_io__write__2 FALSE FALSE FALSE FALSE FALSE FALSE ENTRY_CALLS 0 SUSPENDS_ON 0 UNSYNCH_ACCESSES 0
+GG EK_DIRECT_CALLS bwg_file_io__deallocate 0
+GG EK_PROOF_DEPENDENCIES bwg_file_io__deallocate 0
+GG EK_GLOBALS bwg_file_io__deallocate local TRUE E_PROCEDURE FALSE ORIGIN_FLOW 1 bwg_file_io proper_proof_in 0 proper_input 0 proper_output 0 refined_proof_in 0 refined_input 0 refined_output 0 calls_proof 0 calls 0 calls_conditional 0 FALSE FALSE TRUE FALSE FALSE FALSE ENTRY_CALLS 0 SUSPENDS_ON 0 UNSYNCH_ACCESSES 0
+GG EK_DIRECT_CALLS bwg_file_io__write_chunk 0
+GG EK_PROOF_DEPENDENCIES bwg_file_io__write_chunk 0
+GG EK_GLOBALS bwg_file_io__write_chunk local TRUE E_PROCEDURE FALSE ORIGIN_FLOW 1 bwg_file_io proper_proof_in 0 proper_input 0 proper_output 0 refined_proof_in 0 refined_input 0 refined_output 0 calls_proof 0 calls 0 calls_conditional 1 ada___ada___ada__streams__stream_io__write__2 FALSE FALSE FALSE FALSE FALSE FALSE ENTRY_CALLS 0 SUSPENDS_ON 0 UNSYNCH_ACCESSES 0
+GG EK_DIRECT_CALLS bwg_file_io__write_raw_bytes 0
+GG EK_PROOF_DEPENDENCIES bwg_file_io__write_raw_bytes 0
+GG EK_GLOBALS bwg_file_io__write_raw_bytes local TRUE E_PROCEDURE FALSE ORIGIN_FLOW 1 bwg_file_io proper_proof_in 0 proper_input 0 proper_output 0 refined_proof_in 0 refined_input 0 refined_output 0 calls_proof 0 calls 0 calls_conditional 1 ada___ada___ada__streams__stream_io__write__2 FALSE FALSE FALSE FALSE FALSE FALSE ENTRY_CALLS 0 SUSPENDS_ON 0 UNSYNCH_ACCESSES 0
+GG EK_DIRECT_CALLS bwg_file_io 0
+GG EK_PROOF_DEPENDENCIES bwg_file_io 0
+GG EK_GLOBALS bwg_file_io local FALSE E_PACKAGE TRUE ORIGIN_FLOW 0 proper_proof_in 0 proper_input 0 proper_output 0 refined_proof_in 0 refined_input 0 refined_output 0 initializes 0 refined_initializes 0 calls_proof 0 calls 0 calls_conditional 0 local_packages 0 local_var 0 TRUE FALSE FALSE FALSE FALSE FALSE ENTRY_CALLS 0 SUSPENDS_ON 0 UNSYNCH_ACCESSES 0
+GG EK_FLOW_SCOPE ada___system__atomic_counters__decrement FALSE FALSE FALSE FALSE TRUE ada___system__atomic_counters VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__calendar__Osubtract__2 FALSE FALSE FALSE FALSE TRUE ada___ada__calendar VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__trim__2 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE interfaces__shift_left FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__set_unbounded_string FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__Omultiply FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE bwg_wav_synth__plan_wav_render FALSE FALSE FALSE FALSE TRUE bwg_wav_synth VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__streams__stream_io TRUE FALSE FALSE FALSE FALSE ada___ada__streams
+GG EK_FLOW_SCOPE ada___interfaces__c_streams__feof FALSE FALSE FALSE FALSE TRUE ada___interfaces__c_streams VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__index__4 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__atomic_counters__is_one FALSE FALSE FALSE FALSE TRUE ada___system__atomic_counters VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__crtl__strlen FALSE FALSE FALSE FALSE TRUE ada___system__crtl VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__crtl__write FALSE FALSE FALSE FALSE TRUE ada___system__crtl VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__calendar__Olt FALSE FALSE FALSE FALSE TRUE ada___ada__calendar VISIBLE_PART
+GG EK_FLOW_SCOPE ada___interfaces__c_streams__ferror FALSE FALSE FALSE FALSE TRUE ada___interfaces__c_streams VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__index_non_blank FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__Ole__2 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE interfaces__shift_right FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
+GG EK_FLOW_SCOPE bwg_wav_synth__init_synth FALSE FALSE FALSE FALSE TRUE bwg_wav_synth VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__atomic_counters__initialize FALSE FALSE FALSE FALSE TRUE ada___system__atomic_counters VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__append FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__maps__Oxor FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__maps VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__crtl__strncpy FALSE FALSE FALSE FALSE TRUE ada___system__crtl VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__calendar__Ole FALSE FALSE FALSE FALSE TRUE ada___ada__calendar VISIBLE_PART
+GG EK_FLOW_SCOPE bwg_file_io__write_raw_bytes FALSE FALSE FALSE FALSE TRUE bwg_file_io BODY_PART
+GG EK_FLOW_SCOPE interfaces__shift_right_arithmetic FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__parameters TRUE FALSE FALSE FALSE FALSE system
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__Omultiply__2 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE bwg_wav_synth__make_wav_header FALSE FALSE FALSE FALSE TRUE bwg_wav_synth VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__calendar__Ogt FALSE FALSE FALSE FALSE TRUE ada___ada__calendar VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__atomic_counters__increment__2 FALSE FALSE FALSE FALSE TRUE ada___system__atomic_counters VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__translate__2 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__Ole__3 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__crtl__atoi FALSE FALSE FALSE FALSE TRUE ada___system__crtl VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__atomic_counters__decrement__2 FALSE FALSE FALSE FALSE TRUE ada___system__atomic_counters VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__insert__2 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__calendar__Oge FALSE FALSE FALSE FALSE TRUE ada___ada__calendar VISIBLE_PART
+GG EK_FLOW_SCOPE interfaces__rotate_left FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__maps__Osubtract FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__maps VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__parameters__default_stack_size FALSE FALSE FALSE FALSE TRUE ada___system__parameters VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__atomic_counters__decrement__3 FALSE FALSE FALSE FALSE TRUE ada___system__atomic_counters VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__streams__stream_io__create FALSE FALSE FALSE FALSE TRUE ada___ada___ada__streams__stream_io VISIBLE_PART
+GG EK_FLOW_SCOPE ada___interfaces__c_streams__fileno FALSE FALSE FALSE FALSE TRUE ada___interfaces__c_streams VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__parameters__minimum_stack_size FALSE FALSE FALSE FALSE TRUE ada___system__parameters VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__crtl__clearerr FALSE FALSE FALSE FALSE TRUE ada___system__crtl VISIBLE_PART
+GG EK_FLOW_SCOPE bwg_wav_synth__render_wav_chunk FALSE FALSE FALSE FALSE TRUE bwg_wav_synth VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__parameters__adjust_storage_size FALSE FALSE FALSE FALSE TRUE ada___system__parameters VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__Ogt FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE bwg_file_io TRUE FALSE FALSE FALSE FALSE __standard
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__append__2 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__atomic_counters__Oadd FALSE FALSE FALSE FALSE TRUE ada___system__atomic_counters VISIBLE_PART
+GG EK_FLOW_SCOPE interfaces__rotate_right FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
+GG EK_FLOW_SCOPE bwg_file_io__free_bytes FALSE FALSE FALSE FALSE TRUE bwg_file_io VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__streams__stream_io__open FALSE FALSE FALSE FALSE TRUE ada___ada___ada__streams__stream_io VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__crtl__dup FALSE FALSE FALSE FALSE TRUE ada___system__crtl VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__atomic_counters__Osubtract FALSE FALSE FALSE FALSE TRUE ada___system__atomic_counters VISIBLE_PART
+GG EK_FLOW_SCOPE bwg_file_io__read_file_bytes FALSE FALSE FALSE FALSE TRUE bwg_file_io VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__text_buffers TRUE FALSE FALSE FALSE FALSE ada___ada__strings
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__trim__3 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__characters TRUE FALSE FALSE FALSE FALSE ada
+GG EK_FLOW_SCOPE ada___ada___ada__strings__maps__is_in FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__maps VISIBLE_PART
+GG EK_FLOW_SCOPE bwg_file_io__write_gnaural_file FALSE FALSE FALSE FALSE TRUE bwg_file_io VISIBLE_PART
+GG EK_FLOW_SCOPE interfaces__shift_left__2 FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__crtl__dup2 FALSE FALSE FALSE FALSE TRUE ada___system__crtl VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__streams__stream_io__close FALSE FALSE FALSE FALSE TRUE ada___ada___ada__streams__stream_io VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__Ogt__2 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__translate__3 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__utf_encoding__to_unsigned_8 FALSE FALSE FALSE TRUE ada___ada__unchecked_conversion TRUE ada___ada___ada__strings__utf_encoding__to_unsigned_8GP6060 VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__maps__is_subset FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__maps VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__streams__stream_io__delete FALSE FALSE FALSE FALSE TRUE ada___ada___ada__streams__stream_io VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__characters__latin_1 TRUE FALSE FALSE FALSE FALSE ada___ada__characters
+GG EK_FLOW_SCOPE ada___ada___ada__strings__search__index_non_blank FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__search VISIBLE_PART
+GG EK_FLOW_SCOPE bwg_file_io__write_wav_file FALSE FALSE FALSE FALSE TRUE bwg_file_io VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__streams__stream_io__reset FALSE FALSE FALSE FALSE TRUE ada___ada___ada__streams__stream_io VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__text_buffers__put FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__text_buffers VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__crtl__fclose FALSE FALSE FALSE FALSE TRUE ada___system__crtl VISIBLE_PART
+GG EK_FLOW_SCOPE interfaces__shift_right__2 FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__append__3 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__unsigned_types TRUE FALSE FALSE FALSE FALSE system
+GG EK_FLOW_SCOPE ada___ada___ada__streams__stream_io__reset__2 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__streams__stream_io VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__index_non_blank__2 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__Omultiply__3 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__text_buffers__wide_put FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__text_buffers VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__streams__stream_io__mode FALSE FALSE FALSE FALSE TRUE ada___ada___ada__streams__stream_io VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__Ogt__3 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__search__index__4 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__search VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__crtl__fdopen FALSE FALSE FALSE FALSE TRUE ada___system__crtl VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__text_buffers__wide_wide_put FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__text_buffers VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__streams__stream_io__name FALSE FALSE FALSE FALSE TRUE ada___ada___ada__streams__stream_io VISIBLE_PART
+GG EK_FLOW_SCOPE interfaces__shift_right_arithmetic__2 FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__utf_encoding__to_unsigned_8GP6060 TRUE FALSE FALSE FALSE TRUE ada___ada___ada__strings__utf_encoding PRIVATE_PART
+GG EK_FLOW_SCOPE ada___ada__calendar__epoch_offset FALSE FALSE FALSE FALSE TRUE ada___ada__calendar PRIVATE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__text_buffers__put_utf_8 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__text_buffers VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__streams__stream_io__form FALSE FALSE FALSE FALSE TRUE ada___ada___ada__streams__stream_io VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__utf_encoding__to_unsigned_16 FALSE FALSE FALSE TRUE ada___ada__unchecked_conversion TRUE ada___ada___ada__strings__utf_encoding__to_unsigned_16GP6160 VISIBLE_PART
+GG EK_FLOW_SCOPE ada___interfaces__c_streams__fread FALSE FALSE FALSE FALSE TRUE ada___interfaces__c_streams VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__streams__stream_io__is_open FALSE FALSE FALSE FALSE TRUE ada___ada___ada__streams__stream_io VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__crtl__fflush FALSE FALSE FALSE FALSE TRUE ada___system__crtl VISIBLE_PART
+GG EK_FLOW_SCOPE bwg_types TRUE FALSE FALSE FALSE FALSE __standard
+GG EK_FLOW_SCOPE ada TRUE FALSE FALSE FALSE FALSE __standard
+GG EK_FLOW_SCOPE ada___ada___ada__strings__maps__spark_proof_sorted_character_sequence FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__maps VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__text_buffers__wide_put_utf_16 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__text_buffers VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__Oge FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__streams__stream_io__end_of_file FALSE FALSE FALSE FALSE TRUE ada___ada___ada__streams__stream_io VISIBLE_PART
+GG EK_FLOW_SCOPE interfaces__rotate_left__2 FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__Oconcat FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__search TRUE FALSE FALSE FALSE FALSE ada___ada__strings
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__translate__4 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__streams__stream_io__stream FALSE FALSE FALSE FALSE TRUE ada___ada___ada__streams__stream_io VISIBLE_PART
+GG EK_FLOW_SCOPE ada___interfaces__c_streams__fread__2 FALSE FALSE FALSE FALSE TRUE ada___interfaces__c_streams VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__text_buffers__new_line FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__text_buffers VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__crtl__fgetc FALSE FALSE FALSE FALSE TRUE ada___system__crtl VISIBLE_PART
+GG EK_FLOW_SCOPE bwg_file_io__deallocate FALSE FALSE FALSE TRUE ada___ada__unchecked_deallocation TRUE bwg_file_io__deallocateGP222 VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__search__match FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__search VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__streams__stream_io__read__2 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__streams__stream_io VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__text_buffers__current_indent FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__text_buffers VISIBLE_PART
+GG EK_FLOW_SCOPE interfaces__rotate_right__2 FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__overwrite FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__utf_encoding__to_unsigned_16GP6160 TRUE FALSE FALSE FALSE TRUE ada___ada___ada__strings__utf_encoding PRIVATE_PART
+GG EK_FLOW_SCOPE ada___ada__calendar__is_leap FALSE FALSE FALSE FALSE TRUE ada___ada__calendar PRIVATE_PART
+GG EK_FLOW_SCOPE ada___system__crtl__fgets FALSE FALSE FALSE FALSE TRUE ada___system__crtl VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__text_buffers__increase_indent FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__text_buffers VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__Oge__2 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__maps__to_set__3 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__maps VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__utf_encoding__to_unsigned_32 FALSE FALSE FALSE TRUE ada___ada__unchecked_conversion TRUE ada___ada___ada__strings__utf_encoding__to_unsigned_32GP6267 VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__streams__stream_io__read__3 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__streams__stream_io VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__directories TRUE FALSE FALSE FALSE FALSE ada
+GG EK_FLOW_SCOPE ada___ada__directories__current_directory FALSE FALSE FALSE FALSE TRUE ada___ada__directories VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__calendar__arithmetic_operations TRUE FALSE FALSE FALSE TRUE ada___ada__calendar PRIVATE_PART
+GG EK_FLOW_SCOPE ada___ada__calendar__arithmetic_operations__add FALSE FALSE FALSE FALSE TRUE ada___ada__calendar__arithmetic_operations VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__directories__set_directory FALSE FALSE FALSE FALSE TRUE ada___ada__directories VISIBLE_PART
+GG EK_FLOW_SCOPE interfaces__shift_left__3 FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__streams__stream_io__write FALSE FALSE FALSE FALSE TRUE ada___ada___ada__streams__stream_io VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__directories__create_directory FALSE FALSE FALSE FALSE TRUE ada___ada__directories VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__calendar__arithmetic_operations__difference FALSE FALSE FALSE FALSE TRUE ada___ada__calendar__arithmetic_operations VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__Oconcat__2 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__crtl__fopen FALSE FALSE FALSE FALSE TRUE ada___system__crtl VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__search__index_non_blank__2 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__search VISIBLE_PART
+GG EK_FLOW_SCOPE gnaural_xml TRUE FALSE FALSE FALSE FALSE __standard
+GG EK_FLOW_SCOPE ada___ada__directories__delete_directory FALSE FALSE FALSE FALSE TRUE ada___ada__directories VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__trim__4 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__text_buffers__decrease_indent FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__text_buffers VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__Oge__3 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__streams__stream_io__write__2 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__streams__stream_io VISIBLE_PART
+GG EK_FLOW_SCOPE interfaces__shift_right__3 FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
+GG EK_FLOW_SCOPE bwg_file_io__deallocateGP222 TRUE FALSE FALSE FALSE TRUE bwg_file_io BODY_PART
+GG EK_FLOW_SCOPE ada___ada__directories__create_path FALSE FALSE FALSE FALSE TRUE ada___ada__directories VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__calendar__arithmetic_operations__subtract FALSE FALSE FALSE FALSE TRUE ada___ada__calendar__arithmetic_operations VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__replace_slice FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__utf_encoding__to_unsigned_32GP6267 TRUE FALSE FALSE FALSE TRUE ada___ada___ada__strings__utf_encoding PRIVATE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__streams__stream_io__set_index FALSE FALSE FALSE FALSE TRUE ada___ada___ada__streams__stream_io VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__crtl__fputc FALSE FALSE FALSE FALSE TRUE ada___system__crtl VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__directories__delete_tree FALSE FALSE FALSE FALSE TRUE ada___ada__directories VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__streams__stream_io__index FALSE FALSE FALSE FALSE TRUE ada___ada___ada__streams__stream_io VISIBLE_PART
+GG EK_FLOW_SCOPE gnaural_xml__format_scaled FALSE FALSE FALSE FALSE TRUE gnaural_xml VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__directories__delete_file FALSE FALSE FALSE FALSE TRUE ada___ada__directories VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__calendar__conversion_operations TRUE FALSE FALSE FALSE TRUE ada___ada__calendar PRIVATE_PART
+GG EK_FLOW_SCOPE interfaces__shift_right_arithmetic__3 FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__calendar__conversion_operations__to_ada_time FALSE FALSE FALSE FALSE TRUE ada___ada__calendar__conversion_operations VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__index FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__maps__to_set__4 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__maps VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__streams__stream_io__size FALSE FALSE FALSE FALSE TRUE ada___ada___ada__streams__stream_io VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__directories__rename FALSE FALSE FALSE FALSE TRUE ada___ada__directories VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__Oconcat__3 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__streams__stream_io__set_mode FALSE FALSE FALSE FALSE TRUE ada___ada___ada__streams__stream_io VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__crtl__fputwc FALSE FALSE FALSE FALSE TRUE ada___system__crtl VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__directories__copy_file FALSE FALSE FALSE FALSE TRUE ada___ada__directories VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__calendar__conversion_operations__to_ada_time_64 FALSE FALSE FALSE FALSE TRUE ada___ada__calendar__conversion_operations VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__streams__stream_io__flush FALSE FALSE FALSE FALSE TRUE ada___ada___ada__streams__stream_io VISIBLE_PART
+GG EK_FLOW_SCOPE interfaces__rotate_left__3 FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__text_buffers__set_trim_leading_spaces FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__text_buffers VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__calendar__conversion_operations__to_ada_time__2 FALSE FALSE FALSE FALSE TRUE ada___ada__calendar__conversion_operations VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__reference FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded PRIVATE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__search__match__2 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__search VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__crtl__fputs FALSE FALSE FALSE FALSE TRUE ada___system__crtl VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__directories__full_name FALSE FALSE FALSE FALSE TRUE ada___ada__directories VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__unreference FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded PRIVATE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__maps__to_sequence FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__maps VISIBLE_PART
+GG EK_FLOW_SCOPE interfaces__rotate_right__3 FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__directories__simple_name FALSE FALSE FALSE FALSE TRUE ada___ada__directories VISIBLE_PART
+GG EK_FLOW_SCOPE ada___interfaces__c_streams__fwrite FALSE FALSE FALSE FALSE TRUE ada___interfaces__c_streams VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__text_buffers__trim_leading_spaces FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__text_buffers VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__can_be_reused FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded PRIVATE_PART
+GG EK_FLOW_SCOPE ada___system__crtl__free FALSE FALSE FALSE FALSE TRUE ada___system__crtl VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__directories__containing_directory FALSE FALSE FALSE FALSE TRUE ada___ada__directories VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__calendar__conversion_operations__to_duration FALSE FALSE FALSE FALSE TRUE ada___ada__calendar__conversion_operations VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__Oconcat__4 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__index__5 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__directories__extension FALSE FALSE FALSE FALSE TRUE ada___ada__directories VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__allocate FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded PRIVATE_PART
+GG EK_FLOW_SCOPE gnaural_xml__format_schedule_header FALSE FALSE FALSE FALSE TRUE gnaural_xml VISIBLE_PART
+GG EK_FLOW_SCOPE interfaces__shift_left__4 FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__directories__base_name FALSE FALSE FALSE FALSE TRUE ada___ada__directories VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__crtl__freopen FALSE FALSE FALSE FALSE TRUE ada___system__crtl VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__calendar__conversion_operations__to_duration_64 FALSE FALSE FALSE FALSE TRUE ada___ada__calendar__conversion_operations VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__directories__compose FALSE FALSE FALSE FALSE TRUE ada___ada__directories VISIBLE_PART
+GG EK_FLOW_SCOPE gnaural_xml__format_voice_header FALSE FALSE FALSE FALSE TRUE gnaural_xml VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__calendar__conversion_operations__to_struct_timespec FALSE FALSE FALSE FALSE TRUE ada___ada__calendar__conversion_operations VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__unsigned_types__shift_left FALSE FALSE FALSE FALSE TRUE ada___system__unsigned_types VISIBLE_PART
+GG EK_FLOW_SCOPE interfaces__shift_right__4 FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__overwrite__2 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE gnaural_xml__format_entry FALSE FALSE FALSE FALSE TRUE gnaural_xml VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__directories__name_case_equivalence FALSE FALSE FALSE FALSE TRUE ada___ada__directories VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__unsigned_types__shift_right FALSE FALSE FALSE FALSE TRUE ada___system__unsigned_types VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__crtl__fseek FALSE FALSE FALSE FALSE TRUE ada___system__crtl VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__count FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__Oconcat__5 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__calendar__conversion_operations__to_struct_timespec_64 FALSE FALSE FALSE FALSE TRUE ada___ada__calendar__conversion_operations VISIBLE_PART
+GG EK_FLOW_SCOPE ada___interfaces__c_streams__setvbuf FALSE FALSE FALSE FALSE TRUE ada___interfaces__c_streams VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__head FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__unsigned_types__shift_right_arithmetic FALSE FALSE FALSE FALSE TRUE ada___system__unsigned_types VISIBLE_PART
+GG EK_FLOW_SCOPE interfaces__shift_right_arithmetic__4 FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
+GG EK_FLOW_SCOPE gnaural_xml__sanitize_filename FALSE FALSE FALSE FALSE TRUE gnaural_xml VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__put_image FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded PRIVATE_PART
+GG EK_FLOW_SCOPE ada___ada__calendar__conversion_operations__to_struct_tm FALSE FALSE FALSE FALSE TRUE ada___ada__calendar__conversion_operations VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__directories__exists FALSE FALSE FALSE FALSE TRUE ada___ada__directories VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__unsigned_types__rotate_left FALSE FALSE FALSE FALSE TRUE ada___system__unsigned_types VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__maps__spark_proof_model FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__maps VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__search__is_identity FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__search VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__crtl__fseek64 FALSE FALSE FALSE FALSE TRUE ada___system__crtl VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__directories__kind FALSE FALSE FALSE FALSE TRUE ada___ada__directories VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__unsigned_types__rotate_right FALSE FALSE FALSE FALSE TRUE ada___system__unsigned_types VISIBLE_PART
+GG EK_FLOW_SCOPE interfaces__rotate_left__4 FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__directories__size FALSE FALSE FALSE FALSE TRUE ada___ada__directories VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__count__2 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__maps__value FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__maps VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__unchecked_conversion FALSE FALSE FALSE FALSE FALSE ada
+GG EK_FLOW_SCOPE ada___system__unsigned_types__shift_left__2 FALSE FALSE FALSE FALSE TRUE ada___system__unsigned_types VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__directories__modification_time FALSE FALSE FALSE FALSE TRUE ada___ada__directories VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__calendar__conversion_operations__to_unix_time FALSE FALSE FALSE FALSE TRUE ada___ada__calendar__conversion_operations VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__element FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__crtl__ftell FALSE FALSE FALSE FALSE TRUE ada___system__crtl VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__initialize__2 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded PRIVATE_PART
+GG EK_FLOW_SCOPE interfaces__rotate_right__4 FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__unsigned_types__shift_right__2 FALSE FALSE FALSE FALSE TRUE ada___system__unsigned_types VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__adjust__2 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded PRIVATE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__text_buffers__root_buffer_typePartial_DIC FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__text_buffers VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__calendar__conversion_operations__to_unix_time_64 FALSE FALSE FALSE FALSE TRUE ada___ada__calendar__conversion_operations VISIBLE_PART
+GG EK_FLOW_SCOPE ada___interfaces__c_streams__unlink FALSE FALSE FALSE FALSE TRUE ada___interfaces__c_streams VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__finalize__2 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded PRIVATE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__search__index FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__search VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__crtl__ftell64 FALSE FALSE FALSE FALSE TRUE ada___system__crtl VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__unsigned_types__shift_right_arithmetic__2 FALSE FALSE FALSE FALSE TRUE ada___system__unsigned_types VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__search__count FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__search VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__directories__start_search FALSE FALSE FALSE FALSE TRUE ada___ada__directories VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__maps__to_mapping FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__maps VISIBLE_PART
+GG EK_FLOW_SCOPE ada___interfaces__c_streams__file_exists FALSE FALSE FALSE FALSE TRUE ada___interfaces__c_streams VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__count__3 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__calendar__delay_operations TRUE FALSE FALSE FALSE TRUE ada___ada__calendar PRIVATE_PART
+GG EK_FLOW_SCOPE interfaces__shift_left__5 FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__calendar__delay_operations__to_duration FALSE FALSE FALSE FALSE TRUE ada___ada__calendar__delay_operations VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__unsigned_types__rotate_left__2 FALSE FALSE FALSE FALSE TRUE ada___system__unsigned_types VISIBLE_PART
+GG EK_FLOW_SCOPE ada___interfaces__c_streams__is_regular_file FALSE FALSE FALSE FALSE TRUE ada___interfaces__c_streams VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__crtl__getenv FALSE FALSE FALSE FALSE TRUE ada___system__crtl VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__search__index__5 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__search VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__replace_element FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___interfaces__c_streams__set_binary_mode FALSE FALSE FALSE FALSE TRUE ada___interfaces__c_streams VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__calendar__formatting_operations TRUE FALSE FALSE FALSE TRUE ada___ada__calendar PRIVATE_PART
+GG EK_FLOW_SCOPE ada___system__unsigned_types__rotate_right__2 FALSE FALSE FALSE FALSE TRUE ada___system__unsigned_types VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__directories__end_search FALSE FALSE FALSE FALSE TRUE ada___ada__directories VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__calendar__formatting_operations__day_of_week FALSE FALSE FALSE FALSE TRUE ada___ada__calendar__formatting_operations VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__finalization_root TRUE FALSE FALSE FALSE FALSE system
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__find_token FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___interfaces__c_streams__set_text_mode FALSE FALSE FALSE FALSE TRUE ada___interfaces__c_streams VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__directories__more_entries FALSE FALSE FALSE FALSE TRUE ada___ada__directories VISIBLE_PART
+GG EK_FLOW_SCOPE interfaces__shift_right__5 FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__calendar__formatting_operations__split FALSE FALSE FALSE FALSE TRUE ada___ada__calendar__formatting_operations VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__unsigned_types__shift_left__3 FALSE FALSE FALSE FALSE TRUE ada___system__unsigned_types VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__search__count__2 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__search VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__crtl__isatty FALSE FALSE FALSE FALSE TRUE ada___system__crtl VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__directories__get_next_entry FALSE FALSE FALSE FALSE TRUE ada___ada__directories VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__streams__stream_io__afcb_allocate__2 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__streams__stream_io PRIVATE_PART
+GG EK_FLOW_SCOPE bwg_file_io__write_chunk FALSE FALSE FALSE FALSE TRUE bwg_file_io BODY_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__head__2 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__unsigned_types__shift_right__3 FALSE FALSE FALSE FALSE TRUE ada___system__unsigned_types VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__directories__search FALSE FALSE FALSE FALSE TRUE ada___ada__directories VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__streams__stream_io__afcb_close__2 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__streams__stream_io PRIVATE_PART
+GG EK_FLOW_SCOPE interfaces__shift_right_arithmetic__5 FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__crtl__lseek FALSE FALSE FALSE FALSE TRUE ada___system__crtl VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__text_buffers__output_mapping TRUE FALSE FALSE FALSE TRUE ada___ada___ada__strings__text_buffers PRIVATE_PART
+GG EK_FLOW_SCOPE ada___system__finalization_root__adjust FALSE FALSE FALSE FALSE TRUE ada___system__finalization_root VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__unsigned_types__shift_right_arithmetic__3 FALSE FALSE FALSE FALSE TRUE ada___system__unsigned_types VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__streams__stream_io__afcb_free__2 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__streams__stream_io PRIVATE_PART
+GG EK_FLOW_SCOPE ada___system__finalization_root__finalize FALSE FALSE FALSE FALSE TRUE ada___system__finalization_root VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__utf_encoding TRUE FALSE FALSE FALSE FALSE ada___ada__strings
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__slice FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__streams__stream_io__read__5 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__streams__stream_io PRIVATE_PART
+GG EK_FLOW_SCOPE ada___system__unsigned_types__rotate_left__3 FALSE FALSE FALSE FALSE TRUE ada___system__unsigned_types VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__finalization_root__initialize FALSE FALSE FALSE FALSE TRUE ada___system__finalization_root VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__index__2 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__search__count__3 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__search VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__unchecked_deallocation FALSE FALSE FALSE FALSE FALSE ada
+GG EK_FLOW_SCOPE ada___ada___ada__strings__maps TRUE FALSE FALSE FALSE FALSE ada___ada__strings
+GG EK_FLOW_SCOPE interfaces__rotate_left__5 FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__directories__simple_name__2 FALSE FALSE FALSE FALSE TRUE ada___ada__directories VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__crtl__malloc FALSE FALSE FALSE FALSE TRUE ada___system__crtl VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__unsigned_types__rotate_right__3 FALSE FALSE FALSE FALSE TRUE ada___system__unsigned_types VISIBLE_PART
+GG EK_FLOW_SCOPE ada___interfaces__c_streams__set_mode FALSE FALSE FALSE FALSE TRUE ada___interfaces__c_streams VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__directories__full_name__2 FALSE FALSE FALSE FALSE TRUE ada___ada__directories VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__streams__stream_io__write__4 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__streams__stream_io PRIVATE_PART
+GG EK_FLOW_SCOPE ada___ada__io_exceptions TRUE FALSE FALSE FALSE FALSE ada
+GG EK_FLOW_SCOPE ada___ada__calendar__formatting_operations__time_of FALSE FALSE FALSE FALSE TRUE ada___ada__calendar__formatting_operations VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__search__find_token FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__search VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__directories__kind__2 FALSE FALSE FALSE FALSE TRUE ada___ada__directories VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__unsigned_types__shift_left__4 FALSE FALSE FALSE FALSE TRUE ada___system__unsigned_types VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__delete FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___interfaces__c_streams__full_name FALSE FALSE FALSE FALSE TRUE ada___interfaces__c_streams VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__crtl__memcpy FALSE FALSE FALSE FALSE TRUE ada___system__crtl VISIBLE_PART
+GG EK_FLOW_SCOPE interfaces__rotate_right__5 FALSE FALSE FALSE FALSE TRUE interfaces VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__replace_slice__2 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__directories__size__2 FALSE FALSE FALSE FALSE TRUE ada___ada__directories VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__unsigned_types__shift_right__4 FALSE FALSE FALSE FALSE TRUE ada___system__unsigned_types VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__directories__modification_time__2 FALSE FALSE FALSE FALSE TRUE ada___ada__directories VISIBLE_PART
+GG EK_FLOW_SCOPE bwg_types__voice_kind_code FALSE FALSE FALSE FALSE TRUE bwg_types VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__unsigned_types__shift_right_arithmetic__4 FALSE FALSE FALSE FALSE TRUE ada___system__unsigned_types VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__maps__to_set FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__maps VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__maps__to_domain FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__maps VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__crtl__memmove FALSE FALSE FALSE FALSE TRUE ada___system__crtl VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__strings TRUE FALSE FALSE FALSE FALSE ada
+GG EK_FLOW_SCOPE ada___system__unsigned_types__rotate_left__4 FALSE FALSE FALSE FALSE TRUE ada___system__unsigned_types VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__file_control_block TRUE FALSE FALSE FALSE FALSE system
+GG EK_FLOW_SCOPE ada___system__unsigned_types__rotate_right__4 FALSE FALSE FALSE FALSE TRUE ada___system__unsigned_types VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__unbounded_slice FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__utf_encoding__encoding FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__utf_encoding VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__tail FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__unsigned_types__shift_left__5 FALSE FALSE FALSE FALSE TRUE ada___system__unsigned_types VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__crtl__mktemp FALSE FALSE FALSE FALSE TRUE ada___system__crtl VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__calendar__time_zones_operations TRUE FALSE FALSE FALSE TRUE ada___ada__calendar PRIVATE_PART
+GG EK_FLOW_SCOPE ada___ada__streams__stream_element_arraySR FALSE FALSE FALSE FALSE TRUE ada___ada__streams PRIVATE_PART
+GG EK_FLOW_SCOPE ada___ada__calendar__time_zones_operations__utc_time_offset FALSE FALSE FALSE FALSE TRUE ada___ada__calendar__time_zones_operations VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__unsigned_types__shift_right__5 FALSE FALSE FALSE FALSE TRUE ada___system__unsigned_types VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__crtl__pclose FALSE FALSE FALSE FALSE TRUE ada___system__crtl VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__unsigned_types__shift_right_arithmetic__5 FALSE FALSE FALSE FALSE TRUE ada___system__unsigned_types VISIBLE_PART
+GG EK_FLOW_SCOPE bwg_wav_synth TRUE FALSE FALSE FALSE FALSE __standard
+GG EK_FLOW_SCOPE ada___ada__streams__stream_element_arraySW FALSE FALSE FALSE FALSE TRUE ada___ada__streams PRIVATE_PART
+GG EK_FLOW_SCOPE ada___system__unsigned_types__rotate_left__5 FALSE FALSE FALSE FALSE TRUE ada___system__unsigned_types VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__crtl__popen FALSE FALSE FALSE FALSE TRUE ada___system__crtl VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__unsigned_types__rotate_right__5 FALSE FALSE FALSE FALSE TRUE ada___system__unsigned_types VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__maps__to_set__2 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__maps VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__unbounded_slice__2 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__finalization TRUE FALSE FALSE FALSE FALSE ada
+GG EK_FLOW_SCOPE ada___ada___ada__strings__maps__to_range FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__maps VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__unsigned_types__shift_left__6 FALSE FALSE FALSE FALSE TRUE ada___system__unsigned_types VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__index__6 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__finalization__initialize FALSE FALSE FALSE FALSE TRUE ada___ada__finalization VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__crtl__realloc FALSE FALSE FALSE FALSE TRUE ada___system__crtl VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__search__index__2 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__search VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__unsigned_types__shift_right__6 FALSE FALSE FALSE FALSE TRUE ada___system__unsigned_types VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__utf_encoding__from_utf_16 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__utf_encoding PRIVATE_PART
+GG EK_FLOW_SCOPE ada___ada__finalization__adjust FALSE FALSE FALSE FALSE TRUE ada___ada__finalization VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__delete__2 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__finalization__finalize FALSE FALSE FALSE FALSE TRUE ada___ada__finalization VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__unsigned_types__shift_right_arithmetic__6 FALSE FALSE FALSE FALSE TRUE ada___system__unsigned_types VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__utf_encoding__to_utf_16 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__utf_encoding PRIVATE_PART
+GG EK_FLOW_SCOPE ada___ada__directories__finalize__2 FALSE FALSE FALSE FALSE TRUE ada___ada__directories PRIVATE_PART
+GG EK_FLOW_SCOPE ada___system__crtl__rewind FALSE FALSE FALSE FALSE TRUE ada___system__crtl VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__unsigned_types__rotate_left__6 FALSE FALSE FALSE FALSE TRUE ada___system__unsigned_types VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__finalization__initialize__2 FALSE FALSE FALSE FALSE TRUE ada___ada__finalization VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__find_token__2 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__finalization__finalize__2 FALSE FALSE FALSE FALSE TRUE ada___ada__finalization VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__utf_encoding__raise_encoding_error FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__utf_encoding PRIVATE_PART
+GG EK_FLOW_SCOPE ada___system__unsigned_types__rotate_right__6 FALSE FALSE FALSE FALSE TRUE ada___system__unsigned_types VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__crtl__rmdir FALSE FALSE FALSE FALSE TRUE ada___system__crtl VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__Oeq FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__calendar TRUE FALSE FALSE FALSE FALSE ada
+GG EK_FLOW_SCOPE ada___ada___ada__strings__maps__to_ranges FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__maps VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__file_control_block__afcb_allocate FALSE FALSE FALSE FALSE TRUE ada___system__file_control_block VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__crtl__chdir FALSE FALSE FALSE FALSE TRUE ada___system__crtl VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__file_control_block__afcb_close FALSE FALSE FALSE FALSE TRUE ada___system__file_control_block VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded TRUE FALSE FALSE FALSE FALSE ada___ada__strings
+GG EK_FLOW_SCOPE interfaces TRUE FALSE FALSE FALSE FALSE __standard
+GG EK_FLOW_SCOPE ada___system__file_control_block__afcb_free FALSE FALSE FALSE FALSE TRUE ada___system__file_control_block VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__crtl__mkdir FALSE FALSE FALSE FALSE TRUE ada___system__crtl VISIBLE_PART
+GG EK_FLOW_SCOPE system TRUE FALSE FALSE FALSE FALSE __standard
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__Oeq__2 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__tail__2 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__index__3 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___interfaces__c_streams TRUE FALSE FALSE FALSE FALSE interfaces
+GG EK_FLOW_SCOPE ada___system__crtl__setvbuf FALSE FALSE FALSE FALSE TRUE ada___system__crtl VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__search__index__6 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__search VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__calendar__clock FALSE FALSE FALSE FALSE TRUE ada___ada__calendar VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__search__find_token__2 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__search VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__streams TRUE FALSE FALSE FALSE FALSE ada
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__Oeq__3 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__calendar__year FALSE FALSE FALSE FALSE TRUE ada___ada__calendar VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__length FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__calendar__month FALSE FALSE FALSE FALSE TRUE ada___ada__calendar VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__crtl__tmpnam FALSE FALSE FALSE FALSE TRUE ada___system__crtl VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__crtl TRUE FALSE FALSE FALSE FALSE system
+GG EK_FLOW_SCOPE ada___ada___ada__strings__maps__Oeq FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__maps VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__calendar__day FALSE FALSE FALSE FALSE TRUE ada___ada__calendar VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__Olt FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__free FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__calendar__seconds FALSE FALSE FALSE FALSE TRUE ada___ada__calendar VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__crtl__tmpfile FALSE FALSE FALSE FALSE TRUE ada___system__crtl VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__trim FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__calendar__split FALSE FALSE FALSE FALSE TRUE ada___ada__calendar VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__streams__read FALSE FALSE FALSE FALSE TRUE ada___ada__streams VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__to_unbounded_string FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__crtl__ungetc FALSE FALSE FALSE FALSE TRUE ada___system__crtl VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__streams__write FALSE FALSE FALSE FALSE TRUE ada___ada__streams VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__maps__Onot FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__maps VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__insert FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__calendar__time_of FALSE FALSE FALSE FALSE TRUE ada___ada__calendar VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__Olt__2 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__crtl__unlink FALSE FALSE FALSE FALSE TRUE ada___system__crtl VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__streams__read_sea FALSE FALSE FALSE FALSE TRUE ada___ada__streams PRIVATE_PART
+GG EK_FLOW_SCOPE ada___ada__calendar__Oadd FALSE FALSE FALSE FALSE TRUE ada___ada__calendar VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__to_unbounded_string__2 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE system__Olt FALSE FALSE FALSE FALSE TRUE system VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__streams__write_sea FALSE FALSE FALSE FALSE TRUE ada___ada__streams PRIVATE_PART
+GG EK_FLOW_SCOPE ada___interfaces__c_streams__stdin FALSE FALSE FALSE FALSE TRUE ada___interfaces__c_streams VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__maps__Oand FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__maps VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__crtl__open FALSE FALSE FALSE FALSE TRUE ada___system__crtl VISIBLE_PART
+GG EK_FLOW_SCOPE ada___interfaces__c_streams__stdout FALSE FALSE FALSE FALSE TRUE ada___interfaces__c_streams VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__Olt__3 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE system__Ole FALSE FALSE FALSE FALSE TRUE system VISIBLE_PART
+GG EK_FLOW_SCOPE ada___interfaces__c_streams__stderr FALSE FALSE FALSE FALSE TRUE ada___interfaces__c_streams VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__calendar__Oadd__2 FALSE FALSE FALSE FALSE TRUE ada___ada__calendar VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__to_string FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE system__Ogt FALSE FALSE FALSE FALSE TRUE system VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__crtl__close FALSE FALSE FALSE FALSE TRUE ada___system__crtl VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__unbounded_stringPartial_DIC FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__atomic_counters TRUE FALSE FALSE FALSE FALSE system
+GG EK_FLOW_SCOPE system__Oge FALSE FALSE FALSE FALSE TRUE system VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada__calendar__Osubtract FALSE FALSE FALSE FALSE TRUE ada___ada__calendar VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__search__index__3 FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__search VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__translate FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__atomic_counters__increment FALSE FALSE FALSE FALSE TRUE ada___system__atomic_counters VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__unbounded__Ole FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__unbounded VISIBLE_PART
+GG EK_FLOW_SCOPE system__Oeq FALSE FALSE FALSE FALSE TRUE system VISIBLE_PART
+GG EK_FLOW_SCOPE ada___ada___ada__strings__maps__Oor FALSE FALSE FALSE FALSE TRUE ada___ada___ada__strings__maps VISIBLE_PART
+GG EK_FLOW_SCOPE ada___system__crtl__read FALSE FALSE FALSE FALSE TRUE ada___system__crtl VISIBLE_PART
+GG EK_IGNORED_GHOST_ENTITIES 1 __HEAP
+GG EK_GHOST_ASSERTION_LEVEL __HEAP standard___default_assertion_level
+GG EK_PARENT_ASSERTION_LEVELS standard___default_assertion_level 0
+GG EK_END_MARKER

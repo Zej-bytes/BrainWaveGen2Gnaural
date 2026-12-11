@@ -1,0 +1,30 @@
+unsat
+(:added-eqs                 444
+ :arith-assert-diseq        1
+ :arith-assert-lower        17
+ :arith-assert-upper        16
+ :arith-conflicts           1
+ :arith-eq-adapter          31
+ :arith-num-rows            63
+ :arith-pivots              2
+ :arith-row-summations      7
+ :arith-tableau-max-columns 233
+ :arith-tableau-max-rows    63
+ :binary-propagations       1
+ :conflicts                 1
+ :datatype-accessor-ax      100
+ :datatype-constructor-ax   92
+ :elim-unconstrained        43
+ :max-memory                19.43
+ :memory                    18.00
+ :mk-bool-var               939
+ :mk-clause                 236
+ :mk-clause-binary          1003
+ :num-allocs                1982362
+ :num-checks                1
+ :propagations              1
+ :rlimit-count              120464
+ :solve-eqs-elim-vars       176
+ :solve-eqs-steps           355
+ :time                      0.01
+ :total-time                0.02)

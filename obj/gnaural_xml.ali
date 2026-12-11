@@ -1,0 +1,188 @@
+V "GNAT Lib v16"
+A -O2
+A -gnatA
+A -gnat2022
+A -gnata
+A -gnatwa
+A -gnatw.X
+A -gnatwC
+A -fstack-check=specific
+A -mtune=generic
+A -march=x86-64
+P ZX
+
+RN
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U gnaural_xml%b		gnaural_xml.adb		ba04b56d NE OO PK
+Z system.assertions%s	s-assert.adb		s-assert.ali
+
+U gnaural_xml%s		gnaural_xml.ads		8113d957 EE NE OO PK
+W bwg_types%s		bwg_types.ads		bwg_types.ali
+W interfaces%s		interfac.ads		interfac.ali
+
+D ada.ads		20260430083320 76789da1 ada%s
+D a-assert.ads		20260430083320 ba465f5c ada.assertions%s
+D a-unccon.ads		20260430083320 0e9b276f ada.unchecked_conversion%s
+D bwg_types.ads		20261125173606 e4f50fed bwg_types%s
+D gnaural_xml.ads	20261123235032 f4f72f7b gnaural_xml%s
+D gnaural_xml.adb	20261124000632 4ef39a16 gnaural_xml%b
+D interfac.ads		20260430083320 9111f9c1 interfaces%s
+D system.ads		20260430083320 898beeee system%s
+D s-assert.ads		20260430083320 9c4520c7 system.assertions%s
+D s-exctab.ads		20260430083320 91bef6ef system.exception_table%s
+D s-stalib.ads		20260430083320 1c9580f6 system.standard_library%s
+G a e
+G c Z s b [format_scaled gnaural_xml 14 14 none]
+G c Z s b [format_schedule_header gnaural_xml 28 14 none]
+G c Z s b [format_voice_header gnaural_xml 34 14 none]
+G c Z s b [format_entry gnaural_xml 40 14 none]
+G c Z s b [sanitize_filename gnaural_xml 47 14 none]
+G c Z b b [append_char gnaural_xml 7 14 none]
+G c Z b b [append_str gnaural_xml 21 14 none]
+G c Z b b [append_natural gnaural_xml 35 14 none]
+G c Z b b [append_xml_escaped gnaural_xml 71 14 none]
+G r c none [format_voice_header gnaural_xml 34 14 none] [voice_kind_code bwg_types 185 13 none]
+X 4 bwg_types.ads
+5K9*Bwg_Types 238e14 5|4w6 4r22
+12I12*I64{7|68I9} 5|15r15 6|38r14 46r20 105r49 114r15 120r28 121r28 121r39
+. 122r28 123r28 126r19 197r22 201r34 205r34 209r34 237r34 241r34 253r34 270r34
+. 272r22 274r22 276r22
+15N4*Max_Name_Len 6|293r44 303r29 309r29
+18I12*Name_Length{natural}
+19A12*Name_Buffer{string}<integer>
+21R9*Bounded_Name 24e14 5|48r14 49r18 6|285r14 286r18
+22a7*Data{19A12} 6|179r56 230r59 290m15 295r45 305m23 311m23 318r38 323m14
+23i7*Len{18I12} 6|178r25 179r82 229r28 230r88 290m40 292r26 293r37 303r23
+. 304m23 304r34 305r33 309r23 310m23 310r34 311r33 318r17 318r48 319m14 319r25
+. 322r14 324m14
+26I12*Desc_Length{natural}
+27A12*Desc_Buffer{string}<integer>
+30a7*Data{27A12} 6|188r45
+31i7*Len{26I12} 6|186r31 188r77
+169I12*Gnaural_Voice_Count{natural}
+171I12*Gnaural_Entry_Count{natural}
+174I12*Volume_Bps{integer}
+175I12*Freq_MHz{12I12}
+176I12*Base_Freq_MHz_T{12I12}
+177I12*Duration_Ms_T{12I12}
+185V13*Voice_Kind_Code{natural} 6|241s39
+191R9*Gnaural_Entry 197e14 5|42r19 6|261r19
+192i7*Duration_Ms{177I12} 6|272r32
+193i7*Vol_Left_Bps{174I12} 6|274r32
+194i7*Vol_Right_Bps{174I12} 6|276r32
+195i7*Beat_Freq_MHz{175I12} 6|278r27
+196i7*Base_Freq_MHz{176I12} 6|280r27
+201R9*Gnaural_Voice 207e14 5|35r15 6|219r15
+202i7*Id{natural} 6|237r45 245r44
+203e7*Kind{180E9} 6|241r62
+204r7*Description{21R9} 6|229r16 230r47 230r76
+205i7*Entry_Count{171I12} 6|253r45
+211R9*Gnaural_Schedule 219e14 5|29r18 6|162r18
+212r7*Title{21R9} 6|178r19 179r50 179r76
+213r7*Description{29R9} 6|186r19 188r33 188r65
+214i7*Total_Time_Ms{177I12} 6|197r36
+215i7*Loops{positive} 6|209r48
+216i7*Voice_Count{169I12} 6|201r48
+217i7*Total_Entry_Count{natural} 6|205r48
+X 5 gnaural_xml.ads
+6K9*Gnaural_Xml 51l5 51e16 6|3b14 328l5 328t16
+8N4*Max_Xml_Chunk 9r39 10r45
+9A12*Xml_Buffer{string}<integer> 30r22 36r19 43r23 6|163r22 220r19 262r23
+10I12*Xml_Length{natural} 31r22 37r19 44r23 6|164r22 221r19 263r23
+14U14*Format_Scaled 15>7 16>7 17=7 18=7 6|113b14 197s7 272s7 274s7 276s7
+. 278s7 280s7
+15i7 Value{4|12I12} 23r25 24r25 6|114b7 119r39 120r53 120r64
+16i7 Scale{positive} 19r17 19r39 6|115b7 121r44 124r43
+17a7 Buf{string} 20r25 21r33 22r25 25r25 6|116b7 130m23 133m23 152m26 154r47
+. 155m29
+18i7 Last{natural} 21r25 25r17 6|117b7 130m28 133m28 152m31 154r39 155m34
+28U14*Format_Schedule_Header 29>7 30<7 31<7 6|161b14 216l8 216t30
+29r7 Schedule{4|211R9} 6|162b7 178r10 179r41 179r67 186r10 188r24 188r56
+. 197r27 201r39 205r39 209r39
+30a7 Buf{9A12} 6|163b7 167m7 170m19 171m19 172m19 173m19 174m19 175m19 177m19
+. 179m30 181m22 183m19 185m19 188m13 190m22 192m19 194m19 196m19 197m59 198m19
+. 200m19 201m23 202m19 204m19 205m23 206m19 208m19 209m23 210m19 212m19 213m19
+. 214m19 215m19
+31i7 Last{10I12} 6|164b7 168m7 170m24 171m24 172m24 173m24 174m24 175m24
+. 177m24 179m35 181m27 183m24 185m24 188m18 190m27 192m24 194m24 196m24 197m64
+. 198m24 200m24 201m28 202m24 204m24 205m28 206m24 208m24 209m28 210m24 212m24
+. 213m24 214m24 215m24
+34U14*Format_Voice_Header 35>7 36<7 37<7 6|218b14 257l8 257t27
+35r7 Voice{4|201R9} 6|219b7 229r10 230r41 230r70 237r39 241r56 245r38 253r39
+36a7 Buf{9A12} 6|220b7 224m7 227m19 228m19 230m30 232m22 234m19 236m19 237m23
+. 238m19 240m19 241m23 242m19 244m19 245m23 246m19 248m19 249m19 250m19 252m19
+. 253m23 254m19 256m19
+37i7 Last{10I12} 6|221b7 225m7 227m24 228m24 230m35 232m27 234m24 236m24
+. 237m28 238m24 240m24 241m28 242m24 244m24 245m28 246m24 248m24 249m24 250m24
+. 252m24 253m28 254m24 256m24
+40U14*Format_Entry 41>7 42>7 43<7 44<7 6|259b14 282l8 282t20
+41i7 Parent_Id{natural} 6|260b7 270r39
+42r7 Item{4|191R9} 6|261b7 272r27 274r27 276r27 278r22 280r22
+43a7 Buf{9A12} 6|262b7 266m7 269m19 270m23 271m19 272m53 273m19 274m55 275m19
+. 276m56 277m19 278m49 279m19 280m49 281m19
+44i7 Last{10I12} 6|263b7 267m7 269m24 270m28 271m24 272m58 273m24 274m60
+. 275m24 276m61 277m24 278m54 279m24 280m54 281m24
+47U14*Sanitize_Filename 48>7 49<7 6|284b14 326l8 326t25
+48r7 Name{4|21R9} 6|285b7 292r21 295r40
+49r7 Dst{4|21R9} 6|286b7 290m7 293r33 303r19 304m19 304r30 305m19 305r29
+. 309r19 310m19 310r30 311m19 311r29 318r13 318r34 318r44 319m10 319r21 322r10
+. 323m10 324m10
+X 6 gnaural_xml.adb
+5e4 LF{character} 170r58 171r100 172r45 173r88 174r82 175r72 183r43 192r58
+. 194r85 198r47 202r48 206r53 210r43 212r77 213r79 214r61 215r59 227r42 234r49
+. 238r40 242r42 246r49 248r61 249r61 250r61 254r48 256r44 281r51
+7U14 Append_Char 7b14 8=7 9=7 10>7 31s10 49s10 67s10 99s22 106s22 130s10
+. 152s13 155s16
+8a7 Buf{string} 11r17 11r48 12r25 15r17 17m10
+9i7 Last{natural} 11r40 12r17 15r10 16m10 16r18 17r15
+10e7 Ch{character} 17r24
+21U14 Append_Str 21b14 22=7 23=7 24>7 87s19 89s19 91s19 93s19 95s19 104s22
+. 170s7 171s7 172s7 173s7 174s7 175s7 177s7 181s10 183s7 185s7 190s10 192s7
+. 194s7 196s7 198s7 200s7 202s7 204s7 206s7 208s7 210s7 212s7 213s7 214s7
+. 215s7 227s7 228s7 232s10 234s7 236s7 238s7 240s7 242s7 244s7 246s7 248s7
+. 249s7 250s7 252s7 254s7 256s7 269s7 271s7 273s7 275s7 277s7 279s7 281s7
+22a7 Buf{string} 25r17 25r48 26r25 30r41 31m23
+23i7 Last{natural} 25r40 26r17 30r33 31m28
+24a7 S{string} 29r16 31r34
+29i11 I{integer} 31r37
+35U14 Append_Natural 35b14 36=7 37=7 38>7 105s22 133s7 201s7 205s7 209s7
+. 237s7 241s7 245s7 253s7 270s7
+36a7 Buf{string} 39r17 40r34 42r25 49m23 66r41 67m23
+37i7 Last{natural} 40r26 42r17 49m28 66r33 67m28
+38i7 Val{4|12I12} 41r26 46r27
+44a7 Digits_Buf{string} 60m13 67r34
+45i7 Len{natural} 53r30 55r33 59m13 59r20 60r25 65r29
+46i7 Cur{4|12I12} 48r10 53r13 54r33 57r46 61m13 61r20
+57i13 D{natural} 60r70
+65i11 I{integer} 67r46
+71U14 Append_Xml_Escaped 71b14 72=7 73=7 74>7 179s10 187s10 230s10
+72a7 Buf{string} 75r17 75r48 76r25 80r41 87m31 89m31 91m31 93m31 95m31 99m35
+. 104m34 105m38 106m35
+73i7 Last{natural} 75r40 76r17 80r33 87m36 89m36 91m36 93m36 95m36 99m40
+. 104m39 105m43 106m40
+74a7 S{string} 79r16 82r41
+79i11 I{integer} 82r44
+82e13 Ch{character} 83r56 85r18 99r46
+83i13 Pos{natural} 98r23 98r42 98r62 98r78 100r25 102r25 105r54
+119b7 Neg{boolean} 120r43 129r10
+120i7 Abs_Val{4|12I12} 122r39 123r39 129r23
+121i7 S64{4|12I12} 122r49 123r51
+122i7 Whole{4|12I12} 133r34
+123i7 Frac{4|12I12} 126r39 135r10
+124i7 Frac_Digs{natural} 127r39 136r32 147r48
+125a7 Frac_Str{string} 141m16 146r38 155r40
+126i7 Rem_F{4|12I12} 137r36 139r49 142m16 142r32
+127i7 Trim_End{natural} 146r16 146r48 147r36 148m13 148r25 151r13 153r27
+136i14 I{integer} 141r26
+139i16 D{natural} 141r69
+153i17 I{integer} 155r50
+288b7 Last_Was_Underscore{boolean} 306m19 308r23 312m19
+292i11 I{integer} 295r51
+295e13 Ch{character} 297r17 297r36 298r24 298r43 299r24 299r43 300r23 301r23
+. 305r41 306r43
+X 7 interfac.ads
+47K9*Interfaces 5|3w6 3r22 7|247e15
+68I9*Integer_64<long_long_integer>
+

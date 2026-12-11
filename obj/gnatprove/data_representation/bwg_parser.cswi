@@ -1,0 +1,17 @@
+              
+-c
+-x
+ada
+-gnatA
+-gnat2022
+-O2
+-gnata
+-gnatwa
+-gnatw.X
+-gnatwC
+-fstack-check
+-S
+-gnatR2js
+-gnatws
+-gnatx
+-gnatis

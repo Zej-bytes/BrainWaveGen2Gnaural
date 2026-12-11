@@ -1,0 +1,76 @@
+V "GNAT Lib v16"
+A -O2
+A -gnatA
+A -gnat2022
+A -gnata
+A -gnatwa
+A -gnatw.X
+A -gnatwC
+A -fstack-check=specific
+A -gnatR2js
+A -gnatws
+A -gnatx
+A -gnatis
+A -mtune=generic
+A -march=x86-64
+P SS ZX
+
+RN
+RV NO_IMPLICIT_CONDITIONALS
+RV NO_SECONDARY_STACK
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_PRAGMAS
+RV NO_IMPLICIT_LOOPS
+
+U bwg_wav_synth%b	bwg_wav_synth.adb	cf7a8d1a NE OO PK
+W bwg_curve_math%s	bwg_curve_math.adb	bwg_curve_math.ali
+W interfaces%s		interfac.ads		interfac.ali
+Z system.assertions%s	s-assert.adb		s-assert.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+
+U bwg_wav_synth%s	bwg_wav_synth.ads	ab3e2016 EE NE OO PK
+W bwg_types%s		bwg_types.ads		bwg_types.ali
+W interfaces%s		interfac.ads		interfac.ali
+
+D ada.ads		20260430083320 76789da1 ada%s
+D a-assert.ads		20260430083320 ba465f5c ada.assertions%s
+D a-unccon.ads		20260430083320 0e9b276f ada.unchecked_conversion%s
+D bwg_curve_math.ads	20261123235026 d17899db bwg_curve_math%s
+D bwg_types.ads		20261125173606 e4f50fed bwg_types%s
+D bwg_wav_synth.ads	20261125175316 dedad63a bwg_wav_synth%s
+D bwg_wav_synth.adb	20261125175318 51c93b3a bwg_wav_synth%b
+D interfac.ads		20260430083320 9111f9c1 interfaces%s
+D system.ads		20260430083320 898beeee system%s
+D s-assert.ads		20260430083320 9c4520c7 system.assertions%s
+D s-exctab.ads		20260430083320 91bef6ef system.exception_table%s
+D s-parame.ads		20260430083320 a1aeab5c system.parameters%s
+D s-secsta.ads		20260430083320 578279f5 system.secondary_stack%s
+D s-stalib.ads		20260430083320 1c9580f6 system.standard_library%s
+D s-stoele.ads		20260430083320 ccded4e8 system.storage_elements%s
+G a e
+G c Z s b [plan_wav_render bwg_wav_synth 69 14 none]
+G c Z s b [init_synth bwg_wav_synth 75 14 none]
+G c Z s b [make_wav_header bwg_wav_synth 79 13 none]
+G c Z s b [render_wav_chunk bwg_wav_synth 83 14 none]
+G c Z s s [stage_spanIP bwg_wav_synth 27 9 none]
+G c Z s s [Tstage_span_arrayBIP bwg_wav_synth 34 4 none]
+G c Z s s [wav_render_planIP bwg_wav_synth 36 9 none]
+G c Z s s [Tvoice_phase_arrayBIP bwg_wav_synth 46 4 none]
+G c Z s s [synth_stateIP bwg_wav_synth 48 9 none]
+G c Z b b [clamp_bps bwg_wav_synth 63 13 none]
+G c Z b b [clamp_i32 bwg_wav_synth 66 13 none]
+G c Z b b [clamp_freq bwg_wav_synth 69 13 none]
+G c Z b b [Tbps_voice_arrBIP bwg_wav_synth 60 4 none]
+G c Z b b [Tphase_inc_arrBIP bwg_wav_synth 61 4 none]
+G c Z b b [lookup_sine_2048 bwg_wav_synth 72 13 none]
+G c Z b b [sine_at bwg_wav_synth 90 13 none]
+G c Z b b [freq_to_inc bwg_wav_synth 103 13 none]
+G c Z b b [period_to_am_inc bwg_wav_synth 117 13 none]
+G c Z b b [step_channel_noise bwg_wav_synth 129 14 none]
+G c Z b b [put_u16_le bwg_wav_synth 357 14 none]
+G c Z b b [put_u32_le bwg_wav_synth 365 14 none]
+G c Z b b [put_i16_le bwg_wav_synth 376 14 none]
+G c Z b b [compute_fade_envelope bwg_wav_synth 422 13 none]
+G r c none [plan_wav_render bwg_wav_synth 69 14 none] [eval_curve bwg_curve_math 9 13 none]
+

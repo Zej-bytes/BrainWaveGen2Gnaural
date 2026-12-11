@@ -1,0 +1,184 @@
+ info: local subprogram "Make_Voice_Label" only analyzed in the context of calls [info-unrolling-inlining]
+--> gnaural_converter.adb:33:14
+      + add a contract to analyze it separately from calling contexts
+
+ info: local subprogram "Stage_Duration_Ms" only analyzed in the context of calls [info-unrolling-inlining]
+--> gnaural_converter.adb:44:13
+      + add a contract to analyze it separately from calling contexts
+
+ info: analyzing call to "Stage_Duration_Ms" in context
+--> gnaural_converter.adb:59:40
+
+ info: local subprogram "Insert_Sorted_Unique" only analyzed in the context of calls [info-unrolling-inlining]
+--> gnaural_converter.adb:78:14
+      + add a contract to analyze it separately from calling contexts
+
+ info: local subprogram "Collect_Curve_Breakpoints" only analyzed in the context of calls [info-unrolling-inlining]
+--> gnaural_converter.adb:115:14
+      + add a contract to analyze it separately from calling contexts
+
+ info: analyzing call to "Insert_Sorted_Unique" in context
+--> gnaural_converter.adb:123:10
+
+ info: analyzing call to "Insert_Sorted_Unique" in context
+--> gnaural_converter.adb:144:28
+
+ info: no contextual analysis of "Collect_Stage_Breakpoints" (object renaming)
+--> gnaural_converter.adb:154:04
+
+ info: analyzing call to "Insert_Sorted_Unique" in context
+--> gnaural_converter.adb:163:07
+
+ info: analyzing call to "Insert_Sorted_Unique" in context
+--> gnaural_converter.adb:164:07
+
+ info: analyzing call to "Collect_Curve_Breakpoints" in context
+--> gnaural_converter.adb:172:19
+
+ info: in inlined body at line 122
+--> gnaural_converter.adb:172:19
+      + cannot unroll loop (too many loop iterations) [info-unrolling-inlining]
+
+ info: in inlined body at line 128
+--> gnaural_converter.adb:172:19
+      + cannot unroll loop (too many loop iterations) [info-unrolling-inlining]
+
+ info: in inlined body at line 138
+--> gnaural_converter.adb:172:19
+      + unrolling loop [info-unrolling-inlining]
+
+ info: analyzing call to "Collect_Curve_Breakpoints" in context
+--> gnaural_converter.adb:173:19
+
+ info: in inlined body at line 122
+--> gnaural_converter.adb:173:19
+      + cannot unroll loop (too many loop iterations) [info-unrolling-inlining]
+
+ info: in inlined body at line 128
+--> gnaural_converter.adb:173:19
+      + cannot unroll loop (too many loop iterations) [info-unrolling-inlining]
+
+ info: in inlined body at line 138
+--> gnaural_converter.adb:173:19
+      + unrolling loop [info-unrolling-inlining]
+
+ info: analyzing call to "Collect_Curve_Breakpoints" in context
+--> gnaural_converter.adb:175:22
+
+ info: in inlined body at line 122
+--> gnaural_converter.adb:175:22
+      + cannot unroll loop (too many loop iterations) [info-unrolling-inlining]
+
+ info: in inlined body at line 128
+--> gnaural_converter.adb:175:22
+      + cannot unroll loop (too many loop iterations) [info-unrolling-inlining]
+
+ info: in inlined body at line 138
+--> gnaural_converter.adb:175:22
+      + unrolling loop [info-unrolling-inlining]
+
+ info: analyzing call to "Collect_Curve_Breakpoints" in context
+--> gnaural_converter.adb:177:19
+
+ info: in inlined body at line 122
+--> gnaural_converter.adb:177:19
+      + cannot unroll loop (too many loop iterations) [info-unrolling-inlining]
+
+ info: in inlined body at line 128
+--> gnaural_converter.adb:177:19
+      + cannot unroll loop (too many loop iterations) [info-unrolling-inlining]
+
+ info: in inlined body at line 138
+--> gnaural_converter.adb:177:19
+      + unrolling loop [info-unrolling-inlining]
+
+ info: analyzing call to "Collect_Curve_Breakpoints" in context
+--> gnaural_converter.adb:178:19
+
+ info: in inlined body at line 122
+--> gnaural_converter.adb:178:19
+      + cannot unroll loop (too many loop iterations) [info-unrolling-inlining]
+
+ info: in inlined body at line 128
+--> gnaural_converter.adb:178:19
+      + cannot unroll loop (too many loop iterations) [info-unrolling-inlining]
+
+ info: in inlined body at line 138
+--> gnaural_converter.adb:178:19
+      + unrolling loop [info-unrolling-inlining]
+
+ info: analyzing call to "Collect_Curve_Breakpoints" in context
+--> gnaural_converter.adb:183:13
+
+ info: in inlined body at line 122
+--> gnaural_converter.adb:183:13
+      + cannot unroll loop (too many loop iterations) [info-unrolling-inlining]
+
+ info: in inlined body at line 128
+--> gnaural_converter.adb:183:13
+      + cannot unroll loop (too many loop iterations) [info-unrolling-inlining]
+
+ info: in inlined body at line 138
+--> gnaural_converter.adb:183:13
+      + unrolling loop [info-unrolling-inlining]
+
+ info: analyzing call to "Collect_Curve_Breakpoints" in context
+--> gnaural_converter.adb:184:13
+
+ info: in inlined body at line 122
+--> gnaural_converter.adb:184:13
+      + cannot unroll loop (too many loop iterations) [info-unrolling-inlining]
+
+ info: in inlined body at line 128
+--> gnaural_converter.adb:184:13
+      + cannot unroll loop (too many loop iterations) [info-unrolling-inlining]
+
+ info: in inlined body at line 138
+--> gnaural_converter.adb:184:13
+      + unrolling loop [info-unrolling-inlining]
+
+ info: analyzing call to "Collect_Curve_Breakpoints" in context
+--> gnaural_converter.adb:187:13
+
+ info: in inlined body at line 122
+--> gnaural_converter.adb:187:13
+      + cannot unroll loop (too many loop iterations) [info-unrolling-inlining]
+
+ info: in inlined body at line 128
+--> gnaural_converter.adb:187:13
+      + cannot unroll loop (too many loop iterations) [info-unrolling-inlining]
+
+ info: in inlined body at line 138
+--> gnaural_converter.adb:187:13
+      + unrolling loop [info-unrolling-inlining]
+
+ info: analyzing call to "Collect_Curve_Breakpoints" in context
+--> gnaural_converter.adb:188:13
+
+ info: in inlined body at line 122
+--> gnaural_converter.adb:188:13
+      + cannot unroll loop (too many loop iterations) [info-unrolling-inlining]
+
+ info: in inlined body at line 128
+--> gnaural_converter.adb:188:13
+      + cannot unroll loop (too many loop iterations) [info-unrolling-inlining]
+
+ info: in inlined body at line 138
+--> gnaural_converter.adb:188:13
+      + unrolling loop [info-unrolling-inlining]
+
+ info: unrolling loop [info-unrolling-inlining]
+--> gnaural_converter.adb:300:41
+
+ info: analyzing call to "Stage_Duration_Ms" in context
+--> gnaural_converter.adb:378:27
+
+ info: analyzing call to "Stage_Duration_Ms" in context
+--> gnaural_converter.adb:384:43
+
+ info: analyzing call to "Make_Voice_Label" in context
+--> gnaural_converter.adb:425:19
+
+ info: analyzing call to "Stage_Duration_Ms" in context
+--> gnaural_converter.adb:440:56
+

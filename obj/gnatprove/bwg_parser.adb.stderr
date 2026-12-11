@@ -1,0 +1,14 @@
+ info: local subprogram "U32_To_I32" only analyzed in the context of calls [info-unrolling-inlining]
+--> bwg_parser.adb:50:13
+      + add a contract to analyze it separately from calling contexts
+
+ info: analyzing call to "U32_To_I32" in context
+--> bwg_parser.adb:66:14
+
+ info: local subprogram "Clamp_Curve_X" only analyzed in the context of calls [info-unrolling-inlining]
+--> bwg_parser.adb:154:13
+      + add a contract to analyze it separately from calling contexts
+
+ info: analyzing call to "Clamp_Curve_X" in context
+--> bwg_parser.adb:297:28
+

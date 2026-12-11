@@ -1,0 +1,9 @@
+unsat
+(:max-memory          18.12
+ :memory              17.91
+ :num-allocs          462361
+ :rlimit-count        211819
+ :solve-eqs-elim-vars 81
+ :solve-eqs-steps     142
+ :time                0.01
+ :total-time          0.02)

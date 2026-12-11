@@ -1,0 +1,158 @@
+[
+{
+  "name": "Bwg_Curve_Math.Safe_Val",
+  "location": "bwg_curve_math.adb:7:12",
+  "Object_Size": 64,
+  "Value_Size": 35,
+  "Alignment": 8
+}
+,
+{
+  "name": "Bwg_Curve_Math.Safe_Num",
+  "location": "bwg_curve_math.adb:8:12",
+  "Object_Size": 64,
+  "Value_Size": 14,
+  "Alignment": 8
+}
+,
+{
+  "name": "Bwg_Curve_Math.Safe_Den",
+  "location": "bwg_curve_math.adb:9:12",
+  "Object_Size": 64,
+  "Value_Size": 14,
+  "Alignment": 8
+}
+,
+{
+  "name": "Bwg_Curve_Math.Lerp_Scaled.D",
+  "location": "bwg_curve_math.adb:18:7",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Bwg_Curve_Math.Eval_Curve.Last_Idx",
+  "location": "bwg_curve_math.adb:35:7",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Bwg_Curve_Math.Eval_Curve.B_2.X0",
+  "location": "bwg_curve_math.adb:57:13",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Bwg_Curve_Math.Eval_Curve.B_2.X1",
+  "location": "bwg_curve_math.adb:58:13",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Bwg_Curve_Math.Eval_Curve.B_2.B_3.Dx",
+  "location": "bwg_curve_math.adb:62:19",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Bwg_Curve_Math.Eval_Curve.B_2.B_3.Rel",
+  "location": "bwg_curve_math.adb:63:19",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Bwg_Curve_Math.Eval_Curve.B_2.B_3.Bin",
+  "location": "bwg_curve_math.adb:64:19",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Bwg_Curve_Math.Eval_Curve.B_2.B_3.Y0",
+  "location": "bwg_curve_math.adb:65:19",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Bwg_Curve_Math.Eval_Curve.B_2.B_3.Y1",
+  "location": "bwg_curve_math.adb:66:19",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Bwg_Curve_Math.Eval_Curve.B_2.B_3.Sh",
+  "location": "bwg_curve_math.adb:67:19",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Bwg_Curve_Math.Eval_Curve.B_2.B_3.B_Idx",
+  "location": "bwg_curve_math.adb:68:19",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Bwg_Curve_Math.Eval_Curve.B_2.B_3.P0",
+  "location": "bwg_curve_math.adb:72:19",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Bwg_Curve_Math.Eval_Curve.B_2.B_3.P1",
+  "location": "bwg_curve_math.adb:73:19",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Bwg_Curve_Math.Eval_Curve.B_2.B_3.V0",
+  "location": "bwg_curve_math.adb:74:19",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Bwg_Curve_Math.Eval_Curve.B_2.B_3.V1",
+  "location": "bwg_curve_math.adb:75:19",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Bwg_Curve_Math.Eval_Curve.B_2.B_3.Bin_X0",
+  "location": "bwg_curve_math.adb:76:19",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Bwg_Curve_Math.Eval_Curve.B_2.B_3.Bin_X1",
+  "location": "bwg_curve_math.adb:77:19",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Bwg_Curve_Math.Eval_Curve.B_2.B_3.Bin_W",
+  "location": "bwg_curve_math.adb:78:19",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Bwg_Curve_Math.Eval_Curve.B_2.B_3.Res",
+  "location": "bwg_curve_math.adb:79:19",
+  "Size": 64,
+  "Alignment": 8
+}
+]

@@ -1,0 +1,10 @@
+ info: local subprogram "Compute_Fade_Envelope" only analyzed in the context of calls [info-unrolling-inlining]
+--> bwg_wav_synth.adb:422:13
+      + add a contract to analyze it separately from calling contexts
+
+ info: unrolling loop [info-unrolling-inlining]
+--> bwg_wav_synth.adb:531:36
+
+ info: analyzing call to "Compute_Fade_Envelope" in context
+--> bwg_wav_synth.adb:581:21
+

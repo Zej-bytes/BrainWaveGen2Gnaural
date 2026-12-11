@@ -1,0 +1,51 @@
+V "GNAT Lib v16"
+A -O2
+A -gnatA
+A -gnat2022
+A -gnata
+A -gnatwa
+A -gnatw.X
+A -gnatwC
+A -fstack-check=specific
+A -gnatR2js
+A -gnatws
+A -gnatx
+A -gnatis
+A -mtune=generic
+A -march=x86-64
+P ZX
+
+RN
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U gnaural_xml%b		gnaural_xml.adb		ba04b56d NE OO PK
+Z system.assertions%s	s-assert.adb		s-assert.ali
+
+U gnaural_xml%s		gnaural_xml.ads		8113d957 EE NE OO PK
+W bwg_types%s		bwg_types.ads		bwg_types.ali
+W interfaces%s		interfac.ads		interfac.ali
+
+D ada.ads		20260430083320 76789da1 ada%s
+D a-assert.ads		20260430083320 ba465f5c ada.assertions%s
+D a-unccon.ads		20260430083320 0e9b276f ada.unchecked_conversion%s
+D bwg_types.ads		20261125173606 e4f50fed bwg_types%s
+D gnaural_xml.ads	20261123235032 f4f72f7b gnaural_xml%s
+D gnaural_xml.adb	20261124000632 4ef39a16 gnaural_xml%b
+D interfac.ads		20260430083320 9111f9c1 interfaces%s
+D system.ads		20260430083320 898beeee system%s
+D s-assert.ads		20260430083320 9c4520c7 system.assertions%s
+D s-exctab.ads		20260430083320 91bef6ef system.exception_table%s
+D s-stalib.ads		20260430083320 1c9580f6 system.standard_library%s
+G a e
+G c Z s b [format_scaled gnaural_xml 14 14 none]
+G c Z s b [format_schedule_header gnaural_xml 28 14 none]
+G c Z s b [format_voice_header gnaural_xml 34 14 none]
+G c Z s b [format_entry gnaural_xml 40 14 none]
+G c Z s b [sanitize_filename gnaural_xml 47 14 none]
+G c Z b b [append_char gnaural_xml 7 14 none]
+G c Z b b [append_str gnaural_xml 21 14 none]
+G c Z b b [append_natural gnaural_xml 35 14 none]
+G c Z b b [append_xml_escaped gnaural_xml 71 14 none]
+G r c none [format_voice_header gnaural_xml 34 14 none] [voice_kind_code bwg_types 185 13 none]
+

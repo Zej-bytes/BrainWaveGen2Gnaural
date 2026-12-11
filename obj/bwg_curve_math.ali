@@ -1,0 +1,119 @@
+V "GNAT Lib v16"
+A -O2
+A -gnatA
+A -gnat2022
+A -gnata
+A -gnatwa
+A -gnatw.X
+A -gnatwC
+A -fstack-check=specific
+A -mtune=generic
+A -march=x86-64
+P ZX
+
+RN
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U bwg_curve_math%b	bwg_curve_math.adb	b6d2791d NE OO PK
+W interfaces%s		interfac.ads		interfac.ali
+Z system.assertions%s	s-assert.adb		s-assert.ali
+
+U bwg_curve_math%s	bwg_curve_math.ads	358d9636 EE NE OO PK
+W bwg_types%s		bwg_types.ads		bwg_types.ali
+
+D ada.ads		20260430083320 76789da1 ada%s
+D a-assert.ads		20260430083320 ba465f5c ada.assertions%s
+D a-unccon.ads		20260430083320 0e9b276f ada.unchecked_conversion%s
+D bwg_curve_math.ads	20261123235026 d17899db bwg_curve_math%s
+D bwg_curve_math.adb	20261124001438 f6bb1907 bwg_curve_math%b
+D bwg_types.ads		20261125173606 e4f50fed bwg_types%s
+D interfac.ads		20260430083320 9111f9c1 interfaces%s
+D system.ads		20260430083320 898beeee system%s
+D s-assert.ads		20260430083320 9c4520c7 system.assertions%s
+D s-exctab.ads		20260430083320 91bef6ef system.exception_table%s
+D s-stalib.ads		20260430083320 1c9580f6 system.standard_library%s
+G a e
+G c Z s b [eval_curve bwg_curve_math 9 13 none]
+G c Z s b [curve_has_nonzero bwg_curve_math 12 13 none]
+G c Z s b [clamp_volume bwg_curve_math 15 13 none]
+G c Z s b [clamp_base_freq bwg_curve_math 18 13 none]
+G c Z s b [clamp_beat_freq bwg_curve_math 21 13 none]
+G c Z b b [lerp_scaled bwg_curve_math 11 13 none]
+G c Z b b [clamp_i32 bwg_curve_math 23 13 none]
+X 4 bwg_curve_math.ads
+5K9*Bwg_Curve_Math 23l5 23e19 5|5b14 138l5 138t19
+9V13*Eval_Curve{6|10I12} 9>25 9>44 5|34b13 93l8 93t18
+9r25 Curve{6|59R9} 5|34b25 37r10 41r10 42r17 45r19 47r15 48r17 51r15 52r17
+. 57r38 58r38 65r53 66r53 67r51 92r14
+9i44 X{6|48I12} 5|34b44 47r10 51r10 60r22 60r33 63r48
+12V13*Curve_Has_Nonzero{boolean} 12>32 5|95b13 103l8 103t25
+12r32 Curve{6|59R9} 5|95b32 97r21 98r13
+15V13*Clamp_Volume{6|174I12} 15>27 5|105b13 114l8 114t20
+15i27 V{6|12I12} 5|105b27 107r10 109r13 112r29
+18V13*Clamp_Base_Freq{6|176I12} 18>30 5|116b13 125l8 125t23
+18i30 V{6|12I12} 5|116b30 118r10 120r13 123r34
+21V13*Clamp_Beat_Freq{6|175I12} 21>30 5|127b13 136l8 136t23
+21i30 V{6|12I12} 5|127b30 129r10 131r13 134r27
+X 5 bwg_curve_math.adb
+7I12 Safe_Val{6|12I12} 12r13 13r13 15r30 65r36 66r36 74r36 75r36
+8I12 Safe_Num{6|12I12} 14r13 72r36 73r36
+9I12 Safe_Den{6|12I12} 15r13
+11V13 Lerp_Scaled{7I12} 11b13 12>7 13>7 14>7 15>7 21l8 21t19 74s48 75s48
+. 82s29
+12i7 A{7I12} 18r31 20r14
+13i7 B{7I12} 18r27
+14i7 Num{8I12} 16r16 20r23
+15i7 Den{9I12} 16r23 20r30
+18i7 D{6|12I12} 20r19
+23V13 Clamp_I32{6|10I12} 23b13 23>24 32l8 32t17 86s26
+23i24 V{6|12I12} 25r10 27r13 30r22
+35i7 Last_Idx{6|47I12} 45m7 51r29 52r31 55r45 92r28
+55i11 I{integer} 57r52 58r52 65r67 66r67 67r65
+57i13 X0{6|48I12} 60r16 62r59 63r58
+58i13 X1{6|48I12} 60r37 62r48
+62i19 DX{6|12I12} 64r56 76r45 77r45
+63i19 Rel{6|12I12} 64r44 81r41 81r64 82r50
+64i19 Bin{6|12I12} 69r25 70r28 71r39
+65i19 Y0{7I12} 74r61 75r61
+66i19 Y1{7I12} 74r65 75r65
+67i19 Sh{6|49I12} 72r66 73r66
+68i19 B_Idx{6|138I12} 72r70 73r70 76r55 77r55
+72i19 P0{8I12} 74r69
+73i19 P1{8I12} 75r69
+74i19 V0{7I12} 82r42 84r29
+75i19 V1{7I12} 82r46
+76i19 Bin_X0{6|12I12} 78r53 81r48 81r70 82r56
+77i19 Bin_X1{6|12I12} 78r44
+78i19 Bin_W{6|12I12} 81r22 81r80 82r64
+79i19 Res{6|12I12} 82m22 84m22 86r37
+97i11 I{integer} 98r27
+X 6 bwg_types.ads
+5K9*Bwg_Types 4|3w6 3r21 6|238e14
+10I12*I32{7|65I9} 4|9r64 5|23r40 25r19 26r17 27r22 28r17 30r17 34r64
+12I12*I64{7|68I9} 4|15r31 18r34 21r34 5|7r24 8r24 9r24 18r20 23r28 25r14
+. 27r17 62r36 62r43 62r54 63r36 63r43 63r53 64r36 65r48 66r48 72r48 73r48
+. 76r37 76r50 77r37 77r50 78r37 79r28 105r31 116r34 127r34
+46I12*Curve_Point_Count{natural}
+47I12*Curve_Point_Index{positive} 5|35r18 55r16
+48I12*Curve_X{integer} 4|9r48 5|34r48 57r27 58r27
+49I12*Curve_Shape{integer} 5|67r36
+52i7*Value{10I12} 5|42r34 48r34 52r41 65r70 66r74 92r38 98r30
+53i7*X{48I12} 5|47r32 51r39 57r55 58r59
+54i7*Shape{49I12} 5|67r68
+57A9*Bwg_Point_Array(51R9)<integer>
+59R9*Bwg_Curve 4|9r33 12r40 5|34r33 95r40 6|63e14
+60i7*Count{46I12} 5|37r16 41r16 45r25 97r27
+62a7*Points{57A9} 5|42r23 47r21 48r23 51r21 52r23 57r44 58r44 65r59 66r59
+. 67r57 92r20 98r19
+138I12*Shape_Step{integer} 5|68r36 71r27
+139I12*Shape_Percent{integer}
+140A9*Shape_Table_Type(139I12)<integer><integer>
+142a4*Shape_Table{140A9} 5|72r53 73r53
+174I12*Volume_Bps{integer} 4|15r43 5|105r43 112r17
+175I12*Freq_MHz{12I12} 4|21r46 5|127r46 129r15 130r17 131r18 132r17 134r17
+176I12*Base_Freq_MHz_T{12I12} 4|18r46 5|116r46 120r18 121r17 123r17
+X 7 interfac.ads
+47K9*Interfaces 5|3w6 3r22 7|247e15
+65I9*Integer_32<integer>
+68I9*Integer_64<long_long_integer>
+

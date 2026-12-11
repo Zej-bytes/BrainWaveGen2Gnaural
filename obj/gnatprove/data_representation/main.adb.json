@@ -1,0 +1,218 @@
+[
+{
+  "name": "Main.Preset_Access",
+  "location": "main.adb:21:9",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Main.Schedule_Access",
+  "location": "main.adb:22:9",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Main.Format_Duration.Total_Sec",
+  "location": "main.adb:60:7",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Main.Format_Duration.Mins",
+  "location": "main.adb:61:7",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Main.Format_Duration.Secs",
+  "location": "main.adb:62:7",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Main.Strip_Extension.Dot",
+  "location": "main.adb:84:7",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Main.Input_Idx",
+  "location": "main.adb:99:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Main.Output_Idx",
+  "location": "main.adb:100:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Main.List_Only",
+  "location": "main.adb:101:4",
+  "Size": 8,
+  "Alignment": 1
+}
+,
+{
+  "name": "Main.Force_All",
+  "location": "main.adb:102:4",
+  "Size": 8,
+  "Alignment": 1
+}
+,
+{
+  "name": "Main.Export_Wav",
+  "location": "main.adb:103:4",
+  "Size": 8,
+  "Alignment": 1
+}
+,
+{
+  "name": "Main.Max_Wav_Seconds",
+  "location": "main.adb:104:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Main.Normalize_Volume",
+  "location": "main.adb:105:4",
+  "Size": 8,
+  "Alignment": 1
+}
+,
+{
+  "name": "Main.Selected_Preset",
+  "location": "main.adb:106:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Main.Arg_I",
+  "location": "main.adb:107:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Main.Bytes",
+  "location": "main.adb:109:4",
+  "Size": 128,
+  "Alignment": 8
+}
+,
+{
+  "name": "Main.Read_Ok",
+  "location": "main.adb:110:4",
+  "Size": 8,
+  "Alignment": 1
+}
+,
+{
+  "name": "Main.Header",
+  "location": "main.adb:111:4",
+  "Size": 128,
+  "Alignment": 8
+}
+,
+{
+  "name": "Main.P_Status",
+  "location": "main.adb:112:4",
+  "Size": 8,
+  "Alignment": 1
+}
+,
+{
+  "name": "Main.Catalog",
+  "location": "main.adb:113:4",
+  "Size": 548896,
+  "Alignment": 4
+}
+,
+{
+  "name": "Main.Preset_Ptr",
+  "location": "main.adb:114:4",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Main.Schedule_Ptr",
+  "location": "main.adb:115:4",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Main.Next_Off",
+  "location": "main.adb:116:4",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Main.C_Status",
+  "location": "main.adb:117:4",
+  "Size": 8,
+  "Alignment": 1
+}
+,
+{
+  "name": "Main.W_Plan",
+  "location": "main.adb:118:4",
+  "Size": 6656,
+  "Alignment": 8
+}
+,
+{
+  "name": "Main.Write_Ok",
+  "location": "main.adb:119:4",
+  "Size": 8,
+  "Alignment": 1
+}
+,
+{
+  "name": "Main.B_6.B_8.Idx",
+  "location": "main.adb:255:13",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Main.B_6.B_8.Want_Wav",
+  "location": "main.adb:257:13",
+  "Size": 8,
+  "Alignment": 1
+}
+,
+{
+  "name": "Main.B_6.B_8.B_9.Rendered_Sec",
+  "location": "main.adb:310:19",
+  "Size": 64,
+  "Alignment": 8
+}
+,
+{
+  "name": "Main.B_6.B_10.Converted",
+  "location": "main.adb:359:13",
+  "Size": 32,
+  "Alignment": 4
+}
+,
+{
+  "name": "Main.B_6.B_10.Safe_Stem",
+  "location": "main.adb:360:13",
+  "Size": 2080,
+  "Alignment": 4
+}
+]
