@@ -1,0 +1,16 @@
+# GNAT / GPRbuild / GNATprove build and proof artifacts
+obj/
+bin/gnatprove/
+bin/test_*.exe
+*.ali
+*.o
+*.stderr
+*.stdout
+*.cswi
+*.spark
+
+# Test & atomic-write temporary files
+tests/tmp_verify_out/
+*.bwgtmp
+*.tmp
+*.bak
