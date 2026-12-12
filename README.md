@@ -1,4 +1,5 @@
 # bwg2gnaural
+![App Dashboard Screenshot](./Bin2GnaLogo.jpeg)
 
 A CLI tool and native Windows GUI application written in **Ada 2022 / SPARK 2014** for converting **BrainWave Generator** (`.bwg`) preset files into **Gnaural** (`.gnaural` XML) schedules or **16-bit 44.1 kHz stereo PCM WAV** (`.wav`) audio files.
 Create with AI assistance (Gemini 4 Neon).
