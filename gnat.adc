@@ -1,0 +1,4 @@
+--  Project-wide configuration pragmas for Bwg2Gnaural
+pragma Detect_Blocking;
+pragma Restrictions (No_Implicit_Dynamic_Code);
+pragma Restrictions (No_Anonymous_Allocators);

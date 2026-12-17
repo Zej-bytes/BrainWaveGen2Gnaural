@@ -1,0 +1,35 @@
+# GNAT / GPRbuild / GNATprove build and proof artifacts
+obj/
+bin/gnatprove/
+bin/test_*.exe
+*.ali
+*.o
+*.bexch
+*.cgpr
+b__*
+*.stderr
+*.stdout
+*.cswi
+*.spark
+
+# Test, audit, and atomic-write temporary files
+audit_reports/
+tests/tmp_verify_out/
+*.bwgtmp
+*.tmp
+*.bak
+
+# Local AI agent, skill, and IDE configs
+.gemini/
+.claude/
+.cursor/
+.codex/
+.vscode/
+.idea/
+skills/
+AGENTS.md
+GEMINI.md
+CLAUDE.md
+.env
+.env.*
+*.local.*
