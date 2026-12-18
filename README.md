@@ -1,4 +1,4 @@
-<img src="Gemini_Generated_Image.jpeg" alt="Logo" width="500">
+<img src="Bin2Gna-Logo.jpeg" alt="Logo" width="500">
 
 # bwg2gnaural
 
